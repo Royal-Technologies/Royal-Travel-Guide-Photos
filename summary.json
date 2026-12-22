@@ -1,0 +1,201 @@
+{
+ "last_updated": "2026-12-22",
+ "total_photos": 3142,
+ "total_entries_covered": 1754,
+ "unique_entries_after_dedupe": 4084,
+ "unique_entries_covered_after_dedupe": 1744,
+ "duplicate_groups_merged": 17,
+ "duplicate_entries_merged": 18,
+ "duplicates_review": [
+  {
+   "type": "hotels",
+   "core": "guest-house",
+   "district": "Mymensingh",
+   "slugs": [
+    "guest-house-5219414994-mymensingh",
+    "guest-house-14159877201-mymensingh"
+   ]
+  },
+  {
+   "type": "hotels",
+   "core": "guest-house",
+   "district": "Sylhet",
+   "slugs": [
+    "guest-house-9937556557-sylhet",
+    "guest-house-sylhet"
+   ]
+  },
+  {
+   "type": "hotels",
+   "core": "hostel",
+   "district": "Rangpur",
+   "slugs": [
+    "hostel-13102780001-rangpur",
+    "hostel-13102780101-rangpur"
+   ]
+  },
+  {
+   "type": "hotels",
+   "core": "hotel",
+   "district": "Bagerhat",
+   "slugs": [
+    "hotel-11773041157-bagerhat",
+    "hotel-11773053524-bagerhat",
+    "hotel-11773053528-bagerhat"
+   ]
+  },
+  {
+   "type": "hotels",
+   "core": "hotel",
+   "district": "Bogura",
+   "slugs": [
+    "hotel-5156715241-bogura",
+    "hotel-9530308233-bogura",
+    "hotel-529656139-bogura"
+   ]
+  },
+  {
+   "type": "hotels",
+   "core": "hotel",
+   "district": "Chattogram",
+   "slugs": [
+    "hotel-5158276582-chattogram",
+    "hotel-5631984881-chattogram",
+    "hotel-9838281336-chattogram",
+    "hotel-10145427512-chattogram",
+    "hotel-13337546101-chattogram",
+    "hotel-518170788-chattogram",
+    "hotel-529598511-chattogram"
+   ]
+  },
+  {
+   "type": "hotels",
+   "core": "hotel",
+   "district": "Lalmonirhat",
+   "slugs": [
+    "hotel-5239183487-lalmonirhat",
+    "hotel-5240574315-lalmonirhat"
+   ]
+  },
+  {
+   "type": "hotels",
+   "core": "hotel",
+   "district": "Panchagarh",
+   "slugs": [
+    "hotel-528447732-panchagarh",
+    "hotel-1485585567-panchagarh"
+   ]
+  },
+  {
+   "type": "places",
+   "core": "attraction",
+   "district": "Bagerhat",
+   "slugs": [
+    "attraction-4838603221-bagerhat",
+    "attraction-6821495785-bagerhat"
+   ]
+  },
+  {
+   "type": "places",
+   "core": "attraction",
+   "district": "Dinajpur",
+   "slugs": [
+    "attraction-2508513420-dinajpur",
+    "attraction-5901929093-dinajpur",
+    "attraction-5901966986-dinajpur",
+    "attraction-5902028387-dinajpur",
+    "attraction-5903911186-dinajpur",
+    "attraction-5909444285-dinajpur",
+    "attraction-5909867687-dinajpur",
+    "attraction-6033815385-dinajpur",
+    "attraction-6033815685-dinajpur",
+    "attraction-6200540185-dinajpur",
+    "attraction-6200566986-dinajpur"
+   ]
+  },
+  {
+   "type": "places",
+   "core": "attraction",
+   "district": "Khulna",
+   "slugs": [
+    "attraction-4818137926-khulna",
+    "attraction-4838602921-khulna"
+   ]
+  },
+  {
+   "type": "places",
+   "core": "hamid-line-park",
+   "district": "Chattogram",
+   "slugs": [
+    "hamid-line-park-1-chattogram",
+    "hamid-line-park-2-chattogram"
+   ]
+  }
+ ],
+ "total_entries_in_library_index": 4102,
+ "places": {
+  "entries_with_photos": 1095,
+  "photos": 2370,
+  "total_place_entries": 1725
+ },
+ "hotels": {
+  "entries_with_photos": 659,
+  "photos": 772,
+  "total_hotel_entries": 2377
+ },
+ "entries_by_photo_count": {
+  "0": 2348,
+  "1": 1316,
+  "2": 138,
+  "3": 44,
+  "4": 37,
+  "5": 44,
+  "6": 175
+ },
+ "per_repo": {
+  "Royal-Travel-Guide-Photos-Barishal": {
+   "photos": 154,
+   "entries": 102
+  },
+  "Royal-Travel-Guide-Photos-Chattogram-Hotel": {
+   "photos": 250,
+   "entries": 215
+  },
+  "Royal-Travel-Guide-Photos-Chattogram-Place": {
+   "photos": 634,
+   "entries": 274
+  },
+  "Royal-Travel-Guide-Photos-Dhaka-Hotel": {
+   "photos": 200,
+   "entries": 159
+  },
+  "Royal-Travel-Guide-Photos-Dhaka-Place": {
+   "photos": 724,
+   "entries": 321
+  },
+  "Royal-Travel-Guide-Photos-Khulna": {
+   "photos": 315,
+   "entries": 193
+  },
+  "Royal-Travel-Guide-Photos-Mymensingh": {
+   "photos": 113,
+   "entries": 71
+  },
+  "Royal-Travel-Guide-Photos-Rajshahi": {
+   "photos": 298,
+   "entries": 151
+  },
+  "Royal-Travel-Guide-Photos-Rangpur": {
+   "photos": 183,
+   "entries": 114
+  },
+  "Royal-Travel-Guide-Photos-Sylhet": {
+   "photos": 271,
+   "entries": 154
+  }
+ },
+ "unique_source_photos": 3086,
+ "wikimedia_commons_photos": 1712,
+ "photos_with_license": 1687,
+ "photos_with_author_credit": 1681
+}

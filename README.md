@@ -6,6 +6,36 @@ Bangladesh, maintained by
 **Royal Travel Guide** plugin — and reusable by any website, app,
 or service that needs place and hotel photos with stable URLs.
 
+## Library summary
+
+Last updated: 2026-12-22
+
+- **Total photos:** 3142
+- **Entries with photos:** 1754 of 4102
+- **Places:** 1095 entries, 2370 photos
+- **Hotels:** 659 entries, 772 photos
+- **Photos per entry:** 0 photos: 2348 entries, 1 photos: 1316 entries, 2 photos: 138 entries, 3 photos: 44 entries, 4 photos: 37 entries, 5 photos: 44 entries, 6 photos: 175 entries
+- **Unique source photos:** 3086
+- **Wikimedia Commons photos:** 1712 (author credit recorded for 1681 photos)
+
+| Repository | Entries | Photos |
+|---|---:|---:|
+| [Royal-Travel-Guide-Photos-Barishal](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal) | 102 | 154 |
+| [Royal-Travel-Guide-Photos-Chattogram-Hotel](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel) | 215 | 250 |
+| [Royal-Travel-Guide-Photos-Chattogram-Place](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place) | 274 | 634 |
+| [Royal-Travel-Guide-Photos-Dhaka-Hotel](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel) | 159 | 200 |
+| [Royal-Travel-Guide-Photos-Dhaka-Place](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place) | 321 | 724 |
+| [Royal-Travel-Guide-Photos-Khulna](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna) | 193 | 315 |
+| [Royal-Travel-Guide-Photos-Mymensingh](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh) | 71 | 113 |
+| [Royal-Travel-Guide-Photos-Rajshahi](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi) | 151 | 298 |
+| [Royal-Travel-Guide-Photos-Rangpur](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur) | 114 | 183 |
+| [Royal-Travel-Guide-Photos-Sylhet](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet) | 154 | 271 |
+
+Machine-readable index files in this repository: `manifest.json` /
+`manifest.csv` (every photo), `places.json` (place entries with their
+photos), `hotels.json` (hotel entries with their photos) and
+`summary.json` (the numbers above).
+
 Every photo is optimized WebP, organized by division, district, and
 place/hotel name, and described in a machine-readable manifest with
 its source and license. No hotlinking, no broken images, no guessing
