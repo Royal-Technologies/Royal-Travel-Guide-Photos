@@ -20,8 +20,13 @@ asset library, Royal Travel Guide প্লাগইনের জন্য।
 - `Royal-Travel-Guide-Photos-Rangpur` — রংপুর বিভাগ
 - `Royal-Travel-Guide-Photos-Mymensingh` — ময়মনসিংহ বিভাগ
 
-কোনো বিভাগে ৫০০টার বেশি place/hotel হলে বাড়তি repo খুলবে,
-যেমন `Royal-Travel-Guide-Photos-Dhaka-02`।
+কোনো বিভাগে ৫০০টার বেশি place/hotel হলে সেই বিভাগ place ও hotel
+অনুযায়ী দুই repo-তে ভাগ হবে, যেমন
+`Royal-Travel-Guide-Photos-Dhaka-Place` ও
+`Royal-Travel-Guide-Photos-Dhaka-Hotel`।
+ঢাকা (places-ই ৫০২টা) ও চট্টগ্রাম (places ৪১৬টা, hotels যোগ হলে
+৫০০ ছাড়ানোর সম্ভাবনা) শুরু থেকেই এভাবে ভাগ করা হতে পারে,
+যাতে পরে ছবি সরাতে গিয়ে URL না বদলায়।
 
 ## বিভাগের repo-র ভেতরের গঠন
 
@@ -72,7 +77,8 @@ URL বানানো হবে একটাই জায়গা থেকে
 ## নিয়ম
 
 - একটা বিভাগের repo-তে ৫০০টার বেশি entry নয়
-  (আকার ~৫৮৬ MB-এর মধ্যে রাখতে), বেশি হলে `-02` repo
+  (আকার ~৫৮৬ MB-এর মধ্যে রাখতে), বেশি হলে
+  `<বিভাগ>-Place` ও `<বিভাগ>-Hotel` repo-তে ভাগ
 - এক commit-এ সর্বোচ্চ ~৫০০ ফাইল
 - Git LFS নয়
 - প্রতিটা ছবির source ও license manifest-এ থাকবে
