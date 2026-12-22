@@ -65,10 +65,10 @@ Inside each division repository, photos are grouped by type, then
 district, then the place or hotel slug:
 
 ```
-places/cox-s-bazar/patuartek-sea-beach/01-1200.webp
-places/cox-s-bazar/patuartek-sea-beach/01-600.webp
-hotels/cox-s-bazar/sayeman-beach-resort-cox-s-bazar/01-1200.webp
-hotels/cox-s-bazar/sayeman-beach-resort-cox-s-bazar/01-600.webp
+places/kishoreganj/nikli-haor-kishoreganj/01-1200.webp
+places/kishoreganj/nikli-haor-kishoreganj/01-600.webp
+hotels/barguna/hotel-sundarban-barguna-barguna/01-1200.webp
+hotels/barguna/hotel-sundarban-barguna-barguna/01-600.webp
 manifest.csv
 manifest.json
 ```
@@ -89,7 +89,7 @@ Serve any photo through the jsDelivr CDN using its repository name
 and path:
 
 ```
-https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/patuartek-sea-beach/01-1200.webp
+https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-kishoreganj/01-1200.webp
 ```
 
 The URLs work anywhere: websites, the Royal Travel Guide plugin,
@@ -101,8 +101,8 @@ Don't store full URLs in your database. Store only the repository
 and the relative path, and build URLs from one base-URL setting:
 
 ```
-repo: Royal-Travel-Guide-Photos-Chattogram-Place
-path: places/cox-s-bazar/patuartek-sea-beach/01-1200.webp
+repo: Royal-Travel-Guide-Photos-Dhaka-Place
+path: places/kishoreganj/nikli-haor-kishoreganj/01-1200.webp
 ```
 
 That way the CDN or domain can change later without updating
