@@ -1,87 +1,112 @@
-# Royal Travel Guide Photos — মূল repo
+# Royal Travel Guide Photos
 
-Rafin Tours (https://www.rafintours.com) places ও hotels-এর ছবির
-asset library, Royal Travel Guide প্লাগইনের জন্য।
+A curated photo asset library of tourist places and hotels across
+Bangladesh, maintained by
+[Royal Technologies](https://www.royaltechbd.com) for the
+**Royal Travel Guide** plugin — and reusable by any website, app,
+or service that needs place and hotel photos with stable URLs.
 
-**এটি মূল (index) repo।** এখানে ছবি থাকবে না, থাকবে সব বিভাগের
-মিলিত manifest (`manifest.json` / `manifest.csv`) আর নিয়মকানুন।
-প্লাগইন এই repo-র manifest পড়েই জানবে কোন ছবি কোন repo-তে আছে।
+Every photo is optimized WebP, organized by division, district, and
+place/hotel name, and described in a machine-readable manifest with
+its source and license. No hotlinking, no broken images, no guessing
+where a photo lives.
 
-## বিভাগ অনুযায়ী ছবির repo (১০টা)
+## How this library is organized
 
-ছবি থাকবে বিভাগ অনুযায়ী আলাদা repo-তে, একই organization-এ:
+This repository is the **main index**. It holds no photos — only the
+combined manifest (`manifest.json` / `manifest.csv`) and the rules
+below. The photos themselves live in division repositories:
 
-- `Royal-Travel-Guide-Photos-Dhaka-Place` — ঢাকা বিভাগের places
-- `Royal-Travel-Guide-Photos-Dhaka-Hotel` — ঢাকা বিভাগের hotels
-- `Royal-Travel-Guide-Photos-Chattogram-Place` — চট্টগ্রাম বিভাগের places
-- `Royal-Travel-Guide-Photos-Chattogram-Hotel` — চট্টগ্রাম বিভাগের hotels
-- `Royal-Travel-Guide-Photos-Khulna` — খুলনা বিভাগ
-- `Royal-Travel-Guide-Photos-Rajshahi` — রাজশাহী বিভাগ
-- `Royal-Travel-Guide-Photos-Barishal` — বরিশাল বিভাগ
-- `Royal-Travel-Guide-Photos-Sylhet` — সিলেট বিভাগ
-- `Royal-Travel-Guide-Photos-Rangpur` — রংপুর বিভাগ
-- `Royal-Travel-Guide-Photos-Mymensingh` — ময়মনসিংহ বিভাগ
+| Repository | Coverage |
+| --- | --- |
+| `Royal-Travel-Guide-Photos-Dhaka-Place` | Dhaka division — places |
+| `Royal-Travel-Guide-Photos-Dhaka-Hotel` | Dhaka division — hotels |
+| `Royal-Travel-Guide-Photos-Chattogram-Place` | Chattogram division — places |
+| `Royal-Travel-Guide-Photos-Chattogram-Hotel` | Chattogram division — hotels |
+| `Royal-Travel-Guide-Photos-Khulna` | Khulna division |
+| `Royal-Travel-Guide-Photos-Rajshahi` | Rajshahi division |
+| `Royal-Travel-Guide-Photos-Barishal` | Barishal division |
+| `Royal-Travel-Guide-Photos-Sylhet` | Sylhet division |
+| `Royal-Travel-Guide-Photos-Rangpur` | Rangpur division |
+| `Royal-Travel-Guide-Photos-Mymensingh` | Mymensingh division |
 
-কোনো বিভাগে ৫০০টার বেশি place/hotel হলে সেই বিভাগ place ও hotel
-অনুযায়ী দুই repo-তে ভাগ হবে, যেমন
-`Royal-Travel-Guide-Photos-Dhaka-Place` ও
-`Royal-Travel-Guide-Photos-Dhaka-Hotel`।
-ঢাকা (places-ই ৫০২টা) ও চট্টগ্রাম (places ৪১৬টা, hotels যোগ হলে
-৫০০ ছাড়ানোর সম্ভাবনা) শুরু থেকেই এভাবে ভাগ করা হতে পারে,
-যাতে পরে ছবি সরাতে গিয়ে URL না বদলায়।
+If a division grows beyond ~500 entries, it splits into
+`<Division>-Place` and `<Division>-Hotel` repositories, so existing
+URLs never have to move.
 
-## বিভাগের repo-র ভেতরের গঠন
+## Folder structure
 
-প্রতিটা place/hotel-এর ছবি থাকবে তার নিজের নামের (slug) ফোল্ডারে:
+Inside each division repository, photos are grouped by type, then
+district, then the place or hotel slug:
 
 ```
-places/patuartek-sea-beach/01-a1b2c3-1200.webp
-places/patuartek-sea-beach/01-a1b2c3-600.webp
-hotels/sayeman-beach-resort/01-d4e5f6-1200.webp
-hotels/sayeman-beach-resort/01-d4e5f6-600.webp
+places/coxs-bazar/patuartek-sea-beach/01-a1b2c3-1200.webp
+places/coxs-bazar/patuartek-sea-beach/01-a1b2c3-600.webp
+hotels/coxs-bazar/sayeman-beach-resort/01-d4e5f6-1200.webp
+hotels/coxs-bazar/sayeman-beach-resort/01-d4e5f6-600.webp
 manifest.csv
 manifest.json
 ```
 
-- বড় ছবি: সবচেয়ে বড় দিক সর্বোচ্চ 1200px, WebP optimize করা —
-  detail page-এর gallery-র জন্য। আসল ছবি 1200px-এর বেশি হলে
-  অনুপাত ঠিক রেখে ছোট করে নেওয়া হবে, ছোট ছবি বড় করা হবে না।
-- Thumbnail: সবচেয়ে বড় দিক সর্বোচ্চ 600px, WebP — listing/card-এর জন্য
-- ফাইলের নামে ছোট hash; ছবি বদলালে overwrite নয়, নতুন hash-এ নতুন ফাইল
-- প্রতিটা বিভাগের repo-তে নিজের manifest থাকবে, আর এই মূল repo-তে
-  থাকবে সব বিভাগের মিলিত manifest
+- **Large** (`-1200.webp`): longest side at most 1200px, WebP —
+  for detail pages and galleries. Larger originals are shrunk
+  keeping aspect ratio; smaller ones are never upscaled.
+- **Thumbnail** (`-600.webp`): longest side at most 600px, WebP —
+  for listing cards and grids.
+- Up to **6 photos per place/hotel**, numbered `01`–`06`.
+- File names carry a short content hash. A changed photo gets a new
+  hash and a new file — files are never overwritten in place, so
+  cached URLs stay correct.
 
-## ওয়েবসাইটে ব্যবহার
+## Using the photos
 
-jsDelivr CDN দিয়ে, বিভাগের repo-র নামসহ:
+Serve any photo through the jsDelivr CDN using its repository name
+and path:
 
 ```
-https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/patuartek-sea-beach/01-a1b2c3-1200.webp
+https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/coxs-bazar/patuartek-sea-beach/01-a1b2c3-1200.webp
 ```
 
-## প্লাগইনে ও অন্য কোথাও ব্যবহার
+The URLs work anywhere: websites, the Royal Travel Guide plugin,
+mobile apps, and social sharing (`og:image`).
 
-ছবির URL প্লাগইনে, অন্য ওয়েবসাইটে, অ্যাপে বা সোশ্যাল শেয়ারে
-(og:image) সরাসরি ব্যবহার করা যাবে।
+### Integration tip
 
-তবে প্লাগইনের ডাটাবেসে পুরো URL না রেখে শুধু repo-র নাম আর
-relative path রাখতে হবে, যেমন:
+Don't store full URLs in your database. Store only the repository
+and the relative path, and build URLs from one base-URL setting:
 
 ```
 repo: Royal-Travel-Guide-Photos-Chattogram-Place
-path: places/patuartek-sea-beach/01-a1b2c3-1200.webp
+path: places/coxs-bazar/patuartek-sea-beach/01-a1b2c3-1200.webp
 ```
 
-URL বানানো হবে একটাই জায়গা থেকে (base URL setting/filter দিয়ে)।
-তাহলে পরে CDN বা domain বদলালেও (যেমন images.rafintours.com)
-ডাটাবেসের হাজার হাজার URL বদলাতে হবে না।
+That way the CDN or domain can change later without updating
+thousands of stored URLs.
 
-## নিয়ম
+## The manifest
 
-- একটা বিভাগের repo-তে ৫০০টার বেশি entry নয়
-  (আকার ~৫৮৬ MB-এর মধ্যে রাখতে), বেশি হলে
-  `<বিভাগ>-Place` ও `<বিভাগ>-Hotel` repo-তে ভাগ
-- এক commit-এ সর্বোচ্চ ~৫০০ ফাইল
-- Git LFS নয়
-- প্রতিটা ছবির source ও license manifest-এ থাকবে
-- আসল ছবির backup GitHub-এর বাইরে রাখা হয়
+`manifest.json` in this repository is the single entry point. It
+lists every division repository and every photo with:
+
+- entry ID, type (`place` / `hotel`), slug, district, division
+- repository, large and thumbnail paths, ready-made CDN URLs
+- alt text, original source URL, and license
+
+Each division repository also carries its own manifest covering
+only its photos. Sync from the manifest instead of scraping folders.
+
+## Rules of the library
+
+- One division repository stays under ~500 entries; overflow splits
+  into `-Place` / `-Hotel` repositories.
+- Photos are added in batches of at most ~500 files per commit.
+- No Git LFS — files are served directly.
+- Every photo records its source and license in the manifest.
+  Photos are only added when the place/hotel and district match the
+  source — a missing photo is better than a wrong one.
+- Originals are backed up outside GitHub.
+
+## About
+
+Maintained by **Royal Technologies**, Kushtia, Bangladesh —
+[www.royaltechbd.com](https://www.royaltechbd.com).
