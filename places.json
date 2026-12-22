@@ -3716,18 +3716,6 @@
    },
    {
     "image_no": 4,
-    "path_large": "places/chattogram/butterfly-park-chattogram/02-1200.webp",
-    "path_thumb": "places/chattogram/butterfly-park-chattogram/02-600.webp",
-    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/butterfly-park-chattogram/02-1200.webp",
-    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/butterfly-park-chattogram/02-600.webp",
-    "credit": "Finetooth",
-    "credit_url": "https://commons.wikimedia.org/wiki/File:Butterfly_Park_Portland.jpg",
-    "license": "CC BY-SA 3.0",
-    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Butterfly_Park_Portland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "alt": "বাটারফ্লাই পার্ক"
-   },
-   {
-    "image_no": 5,
     "path_large": "places/chattogram/butterfly-park-chittagong/03-1200.webp",
     "path_thumb": "places/chattogram/butterfly-park-chittagong/03-600.webp",
     "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/butterfly-park-chittagong/03-1200.webp",
@@ -23208,18 +23196,6 @@
     "license": "",
     "source_url": "https://lh5.googleusercontent.com/p/AF1QipM9A6KEWaEWe0UTjPaB4jl5OCQhdbIn48AB48TS=w400-h400-k-no",
     "alt": ""
-   },
-   {
-    "image_no": 2,
-    "path_large": "places/dhaka/upside-down-dhaka/02-1200.webp",
-    "path_thumb": "places/dhaka/upside-down-dhaka/02-600.webp",
-    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/upside-down-dhaka/02-1200.webp",
-    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/upside-down-dhaka/02-600.webp",
-    "credit": "Andrew Gnias",
-    "credit_url": "https://commons.wikimedia.org/wiki/File:Berlin_Bear_-_Brown,_Upside-down.jpg",
-    "license": "CC BY-SA 4.0",
-    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Berlin_Bear_-_Brown%2C_Upside-down.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "alt": "আপসাইড ডাউন"
    }
   ]
  },

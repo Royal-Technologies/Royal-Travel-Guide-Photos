@@ -1,6 +1,6 @@
 {
  "last_updated": "2026-12-22",
- "total_photos": 3142,
+ "total_photos": 3137,
  "total_entries_covered": 1754,
  "unique_entries_after_dedupe": 4084,
  "unique_entries_covered_after_dedupe": 1744,
@@ -135,20 +135,20 @@
  "total_entries_in_library_index": 4102,
  "places": {
   "entries_with_photos": 1095,
-  "photos": 2370,
+  "photos": 2368,
   "total_place_entries": 1725
  },
  "hotels": {
   "entries_with_photos": 659,
-  "photos": 772,
+  "photos": 769,
   "total_hotel_entries": 2377
  },
  "entries_by_photo_count": {
   "0": 2348,
-  "1": 1316,
-  "2": 138,
+  "1": 1319,
+  "2": 136,
   "3": 44,
-  "4": 37,
+  "4": 36,
   "5": 44,
   "6": 175
  },
@@ -162,15 +162,15 @@
    "entries": 215
   },
   "Royal-Travel-Guide-Photos-Chattogram-Place": {
-   "photos": 634,
+   "photos": 633,
    "entries": 274
   },
   "Royal-Travel-Guide-Photos-Dhaka-Hotel": {
-   "photos": 200,
+   "photos": 197,
    "entries": 159
   },
   "Royal-Travel-Guide-Photos-Dhaka-Place": {
-   "photos": 724,
+   "photos": 723,
    "entries": 321
   },
   "Royal-Travel-Guide-Photos-Khulna": {
@@ -194,8 +194,8 @@
    "entries": 154
   }
  },
- "unique_source_photos": 3086,
- "wikimedia_commons_photos": 1712,
- "photos_with_license": 1687,
- "photos_with_author_credit": 1681
+ "unique_source_photos": 3081,
+ "wikimedia_commons_photos": 1707,
+ "photos_with_license": 1682,
+ "photos_with_author_credit": 1676
 }
