@@ -150,3 +150,11 @@ the terms of its license. Example credit line:
 
 Maintained by **Royal Technologies**, Kushtia, Bangladesh —
 [www.royaltechbd.com](https://www.royaltechbd.com).
+
+
+## WordPress plugin
+
+A ready-to-install sync plugin lives in
+[`plugin/`](plugin/README.md): it reads `places.json` / `hotels.json`,
+matches place/hotel posts by slug, and stores repo + path + credit in
+post meta. Anyone can download the ZIP from that folder and use it.
