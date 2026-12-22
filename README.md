@@ -19,16 +19,16 @@ below. The photos themselves live in division repositories:
 
 | Repository | Coverage |
 | --- | --- |
-| `Royal-Travel-Guide-Photos-Dhaka-Place` | Dhaka division — places |
-| `Royal-Travel-Guide-Photos-Dhaka-Hotel` | Dhaka division — hotels |
-| `Royal-Travel-Guide-Photos-Chattogram-Place` | Chattogram division — places |
-| `Royal-Travel-Guide-Photos-Chattogram-Hotel` | Chattogram division — hotels |
-| `Royal-Travel-Guide-Photos-Khulna` | Khulna division |
-| `Royal-Travel-Guide-Photos-Rajshahi` | Rajshahi division |
-| `Royal-Travel-Guide-Photos-Barishal` | Barishal division |
-| `Royal-Travel-Guide-Photos-Sylhet` | Sylhet division |
-| `Royal-Travel-Guide-Photos-Rangpur` | Rangpur division |
-| `Royal-Travel-Guide-Photos-Mymensingh` | Mymensingh division |
+| [Royal-Travel-Guide-Photos-Dhaka-Place](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place) | Dhaka division — places |
+| [Royal-Travel-Guide-Photos-Dhaka-Hotel](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel) | Dhaka division — hotels |
+| [Royal-Travel-Guide-Photos-Chattogram-Place](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place) | Chattogram division — places |
+| [Royal-Travel-Guide-Photos-Chattogram-Hotel](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel) | Chattogram division — hotels |
+| [Royal-Travel-Guide-Photos-Khulna](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna) | Khulna division |
+| [Royal-Travel-Guide-Photos-Rajshahi](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi) | Rajshahi division |
+| [Royal-Travel-Guide-Photos-Barishal](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal) | Barishal division |
+| [Royal-Travel-Guide-Photos-Sylhet](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet) | Sylhet division |
+| [Royal-Travel-Guide-Photos-Rangpur](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur) | Rangpur division |
+| [Royal-Travel-Guide-Photos-Mymensingh](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh) | Mymensingh division |
 
 If a division grows beyond ~500 entries, it splits into
 `<Division>-Place` and `<Division>-Hotel` repositories, so existing
@@ -54,9 +54,9 @@ manifest.json
 - **Thumbnail** (`-600.webp`): longest side at most 600px, WebP —
   for listing cards and grids.
 - Up to **6 photos per place/hotel**, numbered `01`–`06`.
-- File names carry a short content hash. A changed photo gets a new
-  hash and a new file — files are never overwritten in place, so
-  cached URLs stay correct.
+- File names are simple and predictable: `01-1200.webp`,
+  `01-600.webp`, `02-1200.webp`, and so on — URLs can be built
+  from the slug alone.
 
 ## Using the photos
 
