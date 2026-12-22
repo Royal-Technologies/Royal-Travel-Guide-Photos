@@ -1,0 +1,8 @@
+# আসল (original) ছবি এই repo-তে নয়, শুধু optimize করা WebP
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+.DS_Store
+Thumbs.db
