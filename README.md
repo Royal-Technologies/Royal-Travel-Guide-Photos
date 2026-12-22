@@ -7,12 +7,14 @@ asset library, Royal Travel Guide প্লাগইনের জন্য।
 মিলিত manifest (`manifest.json` / `manifest.csv`) আর নিয়মকানুন।
 প্লাগইন এই repo-র manifest পড়েই জানবে কোন ছবি কোন repo-তে আছে।
 
-## বিভাগ অনুযায়ী ছবির repo (৮টা)
+## বিভাগ অনুযায়ী ছবির repo (১০টা)
 
 ছবি থাকবে বিভাগ অনুযায়ী আলাদা repo-তে, একই organization-এ:
 
-- `Royal-Travel-Guide-Photos-Dhaka` — ঢাকা বিভাগ
-- `Royal-Travel-Guide-Photos-Chattogram` — চট্টগ্রাম বিভাগ
+- `Royal-Travel-Guide-Photos-Dhaka-Place` — ঢাকা বিভাগের places
+- `Royal-Travel-Guide-Photos-Dhaka-Hotel` — ঢাকা বিভাগের hotels
+- `Royal-Travel-Guide-Photos-Chattogram-Place` — চট্টগ্রাম বিভাগের places
+- `Royal-Travel-Guide-Photos-Chattogram-Hotel` — চট্টগ্রাম বিভাগের hotels
 - `Royal-Travel-Guide-Photos-Khulna` — খুলনা বিভাগ
 - `Royal-Travel-Guide-Photos-Rajshahi` — রাজশাহী বিভাগ
 - `Royal-Travel-Guide-Photos-Barishal` — বরিশাল বিভাগ
@@ -54,7 +56,7 @@ manifest.json
 jsDelivr CDN দিয়ে, বিভাগের repo-র নামসহ:
 
 ```
-https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram@main/places/patuartek-sea-beach/01-a1b2c3-1200.webp
+https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/patuartek-sea-beach/01-a1b2c3-1200.webp
 ```
 
 ## প্লাগইনে ও অন্য কোথাও ব্যবহার
@@ -66,7 +68,7 @@ https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattog
 relative path রাখতে হবে, যেমন:
 
 ```
-repo: Royal-Travel-Guide-Photos-Chattogram
+repo: Royal-Travel-Guide-Photos-Chattogram-Place
 path: places/patuartek-sea-beach/01-a1b2c3-1200.webp
 ```
 
