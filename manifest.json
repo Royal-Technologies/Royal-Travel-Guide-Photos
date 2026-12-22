@@ -4,7 +4,7 @@
  "repo": "Royal-Travel-Guide-Photos",
  "role": "main-index",
  "cdn_base": "https://cdn.jsdelivr.net/gh/Royal-Technologies",
- "count": 1890,
+ "count": 1886,
  "repos": [
   "Royal-Travel-Guide-Photos-Barishal",
   "Royal-Travel-Guide-Photos-Chattogram-Hotel",
@@ -235,8 +235,8 @@
    "credit": "Jo Turner",
    "credit_url": "https://commons.wikimedia.org/wiki/File:The_Eight_Bells_Park_Street_-_geograph.org.uk_-_3425268.jpg",
    "alt_bn": "বঙ্গবন্ধু উদ্যান বেলস পার্ক",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000134",
@@ -411,8 +411,8 @@
    "credit": "Kowshik &lt;onlykowshik (at) yahoo _dot_ com&gt;",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Bibir_Pukur_Barisal.jpg",
    "alt_bn": "বিবির পুকুর",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000138",
@@ -851,8 +851,8 @@
    "credit": "Shahnoor Habib Munmun",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Kuakata_Sea_Beach_Patuakhali_Bangladesh.JPG",
    "alt_bn": "কুয়াকাটা সমুদ্র সৈকত",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000408",
@@ -1115,8 +1115,8 @@
    "credit": "Tuhin",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AE%E0%A6%9C%E0%A6%BF%E0%A6%A6%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0_%E0%A6%85%E0%A6%AD%E0%A7%8D%E0%A6%AF%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%87.jpg",
    "alt_bn": "মজিদবাড়িয়া শাহী মসজিদ",
-   "width": 1200,
-   "height": 675
+   "width": "1200",
+   "height": "675"
   },
   {
    "entry_id": "p000456",
@@ -1467,8 +1467,8 @@
    "credit": "ANKAN",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Lakutia_Zamindar_Bari_-_Front_View_(3).jpg",
    "alt_bn": "লাকুটিয়া জমিদার বাড়ি",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p001231",
@@ -1907,8 +1907,8 @@
    "credit": "মাহিদুল ইসলাম নকীব / Mahidul Islam Nakib",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6%E0%A7%87%E0%A6%B0_%E0%A6%A8%E0%A7%8C%E0%A6%95%E0%A6%BE,_%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A7%87%E0%A6%87%E0%A6%A1_%E0%A6%AC%E0%A6%BF%E0%A6%9A_%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F,_%E0%A6%95%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_(%E0%A7%A9).jpg",
    "alt_bn": "মারমেইড বিচ রিসোর্ট",
-   "width": 1200,
-   "height": 675
+   "width": "1200",
+   "height": "675"
   },
   {
    "entry_id": "h001745",
@@ -2171,8 +2171,8 @@
    "credit": "Moheen Reeyad",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Bata_Store,_Peninsula_Plaza_(114702).jpg",
    "alt_bn": "দ্য পেনিনসুলা চট্টগ্রাম",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "h001840",
@@ -2391,8 +2391,8 @@
    "credit": "Press Information Department",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Md_Nahid_Islam_Guard_of_Honor_Lakshmipur_Circuit_House_2024-09-20_(PID-0006303).jpg",
    "alt_bn": "লক্ষ্মীপুর সার্কিট হাউস",
-   "width": 1200,
-   "height": 504
+   "width": "1200",
+   "height": "504"
   },
   {
    "entry_id": "h002167",
@@ -2501,8 +2501,8 @@
    "credit": "Ferdous",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_nurjahan.jpg",
    "alt_bn": "হোটেল নূরজাহান কুমিল্লা",
-   "width": 1200,
-   "height": 734
+   "width": "1200",
+   "height": "734"
   },
   {
    "entry_id": "h002496",
@@ -2853,8 +2853,8 @@
    "credit": "Moheen Reeyad",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Guest_House,_Chittagong_Boat_Club_(02).jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 798
+   "width": "1200",
+   "height": "798"
   },
   {
    "entry_id": "h002982",
@@ -2985,8 +2985,8 @@
    "credit": "Salim_Khandoker",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Coral_.jpg",
    "alt_bn": "",
-   "width": 900,
-   "height": 1200
+   "width": "900",
+   "height": "1200"
   },
   {
    "entry_id": "h003209",
@@ -3139,8 +3139,8 @@
    "credit": "NahalAhmed",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Abi_River_Park.jpg",
    "alt_bn": "আবি রিভার পার্ক",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000042",
@@ -3909,8 +3909,8 @@
    "credit": "অভি সিকদার",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9D%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A7%8D%E0%A6%A4_%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%81_,_%E0%A6%AC%E0%A6%BE%E0%A6%81%E0%A6%B6%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%87%E0%A6%95%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95.jpg",
    "alt_bn": "বাঁশখালী ইকোপার্ক",
-   "width": 800,
-   "height": 1200
+   "width": "800",
+   "height": "1200"
   },
   {
    "entry_id": "p000106",
@@ -3953,8 +3953,8 @@
    "credit": "রহিম সৈকত",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BE%E0%A6%81%E0%A6%B6%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%B0_%E0%A6%B8%E0%A7%88%E0%A6%95%E0%A6%A4,_%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%9A%E0%A6%B0%E0%A6%BE_%E0%A6%AA%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F.jpg",
    "alt_bn": "বাঁশখালী সমুদ্র সৈকত",
-   "width": 1200,
-   "height": 675
+   "width": "1200",
+   "height": "675"
   },
   {
    "entry_id": "p000107",
@@ -4195,8 +4195,8 @@
    "credit": "Tanvir Anjum Adib",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%B2%E0%A6%BF_%E0%A6%B9%E0%A6%BF%E0%A6%B2%E0%A7%87_%E0%A6%97%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A6%BF_%E0%A6%AB%E0%A7%81%E0%A6%B2.jpg",
    "alt_bn": "বাটালি হিল",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000116",
@@ -4327,8 +4327,8 @@
    "credit": "Owais Al Qarni",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhatiary_Lake_06.jpg",
    "alt_bn": "ভাটিয়ারী লেক",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000141",
@@ -4397,40 +4397,40 @@
    "height": "900"
   },
   {
-   "entry_id": "p000161",
-   "wp_id": "645",
+   "entry_id": "p001400",
+   "wp_id": "5532",
    "type": "places",
-   "slug": "bogalake",
+   "slug": "boga-lake-bandarban",
    "district": "Bandarban",
    "division": "Chattogram",
-   "image_no": 1,
+   "image_no": 5,
    "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
-   "path_large": "places/bandarban/bogalake/01-1200.webp",
-   "path_thumb": "places/bandarban/bogalake/01-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/bogalake/01-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/bogalake/01-600.webp",
+   "path_large": "places/bandarban/boga-lake-bandarban/05-1200.webp",
+   "path_thumb": "places/bandarban/boga-lake-bandarban/05-600.webp",
+   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/boga-lake-bandarban/05-1200.webp",
+   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/boga-lake-bandarban/05-600.webp",
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E0%A6%AC%E0%A6%AE_%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE_%28%E0%A6%AC%E0%A6%97%E0%A6%BE%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE%29%2C_%E0%A6%AC%E0%A6%97%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%95%2C_%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A8_%E0%A5%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "source_domain": "upload.wikimedia.org",
    "license": "CC BY-SA 4.0",
    "credit": "Najmul Islam",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%AE_%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE_(%E0%A6%AC%E0%A6%97%E0%A6%BE%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE),_%E0%A6%AC%E0%A6%97%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%95,_%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A8_%E0%A5%A4.jpg",
    "alt_bn": "বগালেক",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
-   "entry_id": "p000161",
-   "wp_id": "645",
+   "entry_id": "p001400",
+   "wp_id": "5532",
    "type": "places",
-   "slug": "bogalake",
+   "slug": "boga-lake-bandarban",
    "district": "Bandarban",
    "division": "Chattogram",
-   "image_no": 2,
+   "image_no": 6,
    "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
-   "path_large": "places/bandarban/bogalake/02-1200.webp",
-   "path_thumb": "places/bandarban/bogalake/02-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/bogalake/02-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/bogalake/02-600.webp",
+   "path_large": "places/bandarban/boga-lake-bandarban/06-1200.webp",
+   "path_thumb": "places/bandarban/boga-lake-bandarban/06-600.webp",
+   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/boga-lake-bandarban/06-1200.webp",
+   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/boga-lake-bandarban/06-600.webp",
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Bogalake-_Bandarban-_Biplob_Rahman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "source_domain": "upload.wikimedia.org",
    "license": "CC BY 2.5",
@@ -4547,8 +4547,8 @@
    "credit": "Moheen Reeyad",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Artificial_waterfall_in_Butterfly_Park_Bangladesh_(01).jpg",
    "alt_bn": "প্রজাপতি পার্ক",
-   "width": 1200,
-   "height": 798
+   "width": "1200",
+   "height": "798"
   },
   {
    "entry_id": "p000175",
@@ -4877,8 +4877,8 @@
    "credit": "Redmin",
    "credit_url": "https://commons.wikimedia.org/wiki/File:View_of_Char_Alexander_from_Alexander_Meghna_Beach_01.jpg",
    "alt_bn": "চর আলেকজান্ডার",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000188",
@@ -5207,8 +5207,8 @@
    "credit": "Md. T Mahtab",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Chittagong_War_Cemetery,_Chattogram,_Bangladesh_(4).jpg",
    "alt_bn": "চট্টগ্রাম ওয়ার সিমেট্রি",
-   "width": 1200,
-   "height": 641
+   "width": "1200",
+   "height": "641"
   },
   {
    "entry_id": "p000197",
@@ -5405,8 +5405,8 @@
    "credit": "Hasnain Mahmood",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Hasnain_01858563628_Chunati_Wildlife_Sanctuary_-1.jpg",
    "alt_bn": "চুনতি বন্যপ্রাণী অভয়ারণ্য",
-   "width": 909,
-   "height": 1200
+   "width": "909",
+   "height": "1200"
   },
   {
    "entry_id": "p000202",
@@ -5625,8 +5625,8 @@
    "credit": "ARIF HOSSAIN SHAKIL",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%A6%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%B0_%E0%A6%AA%E0%A6%BF%E0%A6%9B%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%85%E0%A6%82%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%9B%E0%A6%AC%E0%A6%BF%E0%A5%A4.jpg",
    "alt_bn": "দালাল বাজার জমিদার বাড়ি লক্ষ্মীপুর",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000207",
@@ -6021,8 +6021,8 @@
    "credit": "Konjiki1",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Dino_Park_Guatemala,_Amargasaurus.jpg",
    "alt_bn": "ডাইনো পার্ক",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000242",
@@ -6043,8 +6043,8 @@
    "credit": "Salim Khandoker",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangabandhu_Sheikh_Mujib_Safari_Park_(_Also_known_as_Dulahazara_Safari_Park)_Cox%27s_Bazar..jpg",
    "alt_bn": "ডুলাহাজারা সাফারি পার্ক",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000242",
@@ -6505,8 +6505,8 @@
    "credit": "Owais Al Qarni",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Gunners_Training_Area_14.jpg",
    "alt_bn": "গানার্স ট্রেনিং এরিয়া –",
-   "width": 1200,
-   "height": 678
+   "width": "1200",
+   "height": "678"
   },
   {
    "entry_id": "p000294",
@@ -6879,8 +6879,8 @@
    "credit": "Mendizon",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Himchari_National_Park_123.jpg",
    "alt_bn": "হিমছড়ি",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000314",
@@ -7385,8 +7385,8 @@
    "credit": "চিত্রকথক",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Kalurghat_Bridge(10).jpg",
    "alt_bn": "কালুরঘাট ব্রিজ",
-   "width": 1200,
-   "height": 898
+   "width": "1200",
+   "height": "898"
   },
   {
    "entry_id": "p000371",
@@ -8001,8 +8001,8 @@
    "credit": "CAPTAIN RAJU",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Magic_Paradise_Park_(Cumilla)_in_2022.01.jpg",
    "alt_bn": "ম্যাজিক প্যারাডাইস পার্ক",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000450",
@@ -8045,8 +8045,8 @@
    "credit": "Partha Jyoti Chaudhuri",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Mahamuni_Buddhist_Vihara_in_Raozan_Chattogram_Bangladesh.jpg",
    "alt_bn": "মহামুনি বৌদ্ধ বিহার",
-   "width": 1080,
-   "height": 1080
+   "width": "1080",
+   "height": "1080"
   },
   {
    "entry_id": "p000455",
@@ -8067,8 +8067,8 @@
    "credit": "CAPTAIN RAJU",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Mainamati_Museum_in_2022.01.jpg",
    "alt_bn": "ময়নামতি জাদুঘর",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000455",
@@ -8287,8 +8287,8 @@
    "credit": "Mayaseer 14",
    "credit_url": "https://commons.wikimedia.org/wiki/File:A_Sunny_Day_at_Meghla_Tourism_Complex,Bandarban.png",
    "alt_bn": "মেঘলা পর্যটন কেন্দ্র",
-   "width": 919,
-   "height": 612
+   "width": "919",
+   "height": "612"
   },
   {
    "entry_id": "p000481",
@@ -8617,8 +8617,8 @@
    "credit": "Syed Sajidul Islam",
    "credit_url": "https://commons.wikimedia.org/wiki/File:New_Jetty_road_of_Moheshkhali_island_(Moheshkhali_Terminal)_-_02.jpg",
    "alt_bn": "মহেশখালী",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000494",
@@ -8749,8 +8749,8 @@
    "credit": "Nibid Anowar",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Wind_electricity-Muhuri_Project.jpg",
    "alt_bn": "মুহুরী প্রজেক্ট",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000506",
@@ -9233,8 +9233,8 @@
    "credit": "Mahjuja Islam",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Nilgiri,_Bandarban.jpg",
    "alt_bn": "নীলগিরি",
-   "width": 1200,
-   "height": 904
+   "width": "1200",
+   "height": "904"
   },
   {
    "entry_id": "p000542",
@@ -9365,8 +9365,8 @@
    "credit": "Abir266",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE_%E0%A6%A8%E0%A6%AC_%E0%A6%B6%E0%A6%BE%E0%A6%B2%E0%A6%AC%E0%A6%A8_%E0%A6%AC%E0%A6%BF%E0%A6%B9%E0%A6%BE%E0%A6%B0,_%E0%A6%AC%E0%A7%8C%E0%A6%A6%E0%A7%8D%E0%A6%A7_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0.jpg",
    "alt_bn": "নব শালবন বিহার",
-   "width": 1200,
-   "height": 879
+   "width": "1200",
+   "height": "879"
   },
   {
    "entry_id": "p000571",
@@ -9387,8 +9387,8 @@
    "credit": "CAPTAIN RAJU",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Palace_Of_Queen_Mainamati_in_2022.11.jpg",
    "alt_bn": "রানী ময়নামতির প্রাসাদ",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000571",
@@ -9519,8 +9519,8 @@
    "credit": "Rumman Alam Chowdhury",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Parki_Sea_Beach_(Partial_View_2).JPG",
    "alt_bn": "পারকি সমুদ্র সৈকত",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000579",
@@ -9783,8 +9783,8 @@
    "credit": "Fahad Faisal",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%AC%E0%A6%A8_%E0%A6%AC%E0%A6%BF%E0%A6%B9%E0%A6%BE%E0%A6%B0_03.JPG",
    "alt_bn": "রাজবন বিহার",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000627",
@@ -9871,8 +9871,8 @@
    "credit": "AsikBinRahim",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Rupsha_Jomidar_Bari.jpg",
    "alt_bn": "রূপসা জমিদার বাড়ি",
-   "width": 1200,
-   "height": 816
+   "width": "1200",
+   "height": "816"
   },
   {
    "entry_id": "p000639",
@@ -10157,8 +10157,8 @@
    "credit": "Shahidul Hasan Roman",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Replica_of_Paharpur_Buddhist_Bihar_at_Shadhinata_Complex,_Chattogram.jpg",
    "alt_bn": "স্বাধীনতা কমপ্লেক্স",
-   "width": 1200,
-   "height": 642
+   "width": "1200",
+   "height": "642"
   },
   {
    "entry_id": "p000665",
@@ -10443,8 +10443,8 @@
    "credit": "Al Riaz Uddin",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B6%E0%A7%81%E0%A6%AD%E0%A6%B2%E0%A6%82_%E0%A6%9B%E0%A7%8B%E0%A6%9F_%E0%A6%9D%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A6%BE_(3).jpg",
    "alt_bn": "শুভলং ঝর্ণা",
-   "width": 675,
-   "height": 1200
+   "width": "675",
+   "height": "1200"
   },
   {
    "entry_id": "p000702",
@@ -10465,8 +10465,8 @@
    "credit": "Owais Al Qarni",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Botanical_Garden_and_Eco-Park,_Sitakunda,_Chittagong_24.jpg",
    "alt_bn": "সীতাকুণ্ড ইকো পার্ক",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000703",
@@ -10619,8 +10619,8 @@
    "credit": "Tanvir Rahat",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Sukhiya_Valley,_Lama_upazila,_Bandarban_district,_Bangladesh_9.jpg",
    "alt_bn": "সুখিয়া ভ্যালি",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000725",
@@ -10751,8 +10751,8 @@
    "credit": "Mayeenul Islam",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Tindu_paRa_(Bandarban)_2013_by_Mayeenul_Islam.jpg",
    "alt_bn": "তিন্দু",
-   "width": 1200,
-   "height": 859
+   "width": "1200",
+   "height": "859"
   },
   {
    "entry_id": "p000752",
@@ -10817,8 +10817,8 @@
    "credit": "Moheen Reeyad",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Faculty_of_Biological_Science_at_University_of_Chittagong_(08).jpg",
    "alt_bn": "চট্টগ্রাম বিশ্ববিদ্যালয়",
-   "width": 1200,
-   "height": 798
+   "width": "1200",
+   "height": "798"
   },
   {
    "entry_id": "p000767",
@@ -11213,8 +11213,8 @@
    "credit": "Press Information Department",
    "credit_url": "https://commons.wikimedia.org/wiki/File:2026-04-06_Bengali_New_Year_and_Boisabi_Festival_Fair_inauguration,_Rangamati_Small_Ethnic_Group_Cultural_Institute.jpg",
    "alt_bn": "ক্ষুদ্র নৃগোষ্ঠী সাংস্কৃতিক ইনস্টিটিউট জাদুঘর",
-   "width": 1200,
-   "height": 898
+   "width": "1200",
+   "height": "898"
   },
   {
    "entry_id": "p001003",
@@ -11895,8 +11895,8 @@
    "credit": "Tanvir Anjum Adib",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Sheikh_Russel_Aviary_and_Eco-park_ropeway_terminal_01.jpg",
    "alt_bn": "শেখ রাসেল এভিয়ারী ইকো পার্ক",
-   "width": 1200,
-   "height": 890
+   "width": "1200",
+   "height": "890"
   },
   {
    "entry_id": "p001233",
@@ -11917,8 +11917,8 @@
    "credit": "Imrul.kader",
    "credit_url": "https://commons.wikimedia.org/wiki/File:View_from_Tiger_Hill_2.jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 698
+   "width": "1200",
+   "height": "698"
   },
   {
    "entry_id": "p001241",
@@ -11939,8 +11939,8 @@
    "credit": "Foysal Mehedi",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Monsoon_on_Kaptai_Lake.jpg",
    "alt_bn": "কাপ্তাই জাতীয় উদ্যান",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p001241",
@@ -12071,8 +12071,8 @@
    "credit": "Shauncuier",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80_%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AE%E0%A7%8D%E0%A6%AD,_%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE_%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC.jpg",
    "alt_bn": "বুদ্ধিজীবী স্মৃতিস্তম্ভ",
-   "width": 900,
-   "height": 1200
+   "width": "900",
+   "height": "1200"
   },
   {
    "entry_id": "p001283",
@@ -12467,8 +12467,8 @@
    "credit": "Owais Al Qarni",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Mrinmoy_Art_Gallery_06.jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p001346",
@@ -12643,8 +12643,8 @@
    "credit": "Intakhab",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Ruins_of_Shalban_Bihar_1.jpg",
    "alt_bn": "শালবন বিহার",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p001399",
@@ -12775,8 +12775,8 @@
    "credit": "Rocky Masum  \n \n \n\n  \n      \n \n   This work   was made by   Masum-al-Hasan Rocky   and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit  Masum-al-Hasan Rocky  as author and follow the terms of the chosen license. If you use this work  outside  of the Wikimedia projects, I would very much like to get   a note   from you. Thanks!",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Boga_lake_01.jpg",
    "alt_bn": "বগা লেক",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p001400",
@@ -12843,50 +12843,6 @@
    "alt_bn": "বগা লেক",
    "width": "1200",
    "height": "900"
-  },
-  {
-   "entry_id": "p001400",
-   "wp_id": "5532",
-   "type": "places",
-   "slug": "boga-lake-bandarban",
-   "district": "Bandarban",
-   "division": "Chattogram",
-   "image_no": 5,
-   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
-   "path_large": "places/bandarban/boga-lake-bandarban/05-1200.webp",
-   "path_thumb": "places/bandarban/boga-lake-bandarban/05-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/boga-lake-bandarban/05-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/boga-lake-bandarban/05-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Boga_Lake_at_Bandarban_3_by_Masum_Ibn_Musa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source_domain": "upload.wikimedia.org",
-   "license": "CC BY-SA 4.0",
-   "credit": "Masum Ibn Musa",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Boga_Lake_at_Bandarban_3_by_Masum_Ibn_Musa.JPG",
-   "alt_bn": "বগা লেক",
-   "width": "1200",
-   "height": "900"
-  },
-  {
-   "entry_id": "p001400",
-   "wp_id": "5532",
-   "type": "places",
-   "slug": "boga-lake-bandarban",
-   "district": "Bandarban",
-   "division": "Chattogram",
-   "image_no": 6,
-   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
-   "path_large": "places/bandarban/boga-lake-bandarban/06-1200.webp",
-   "path_thumb": "places/bandarban/boga-lake-bandarban/06-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/boga-lake-bandarban/06-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/boga-lake-bandarban/06-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Bat_in_the_tree_at_Boga_Lake%2C_Bangladesh.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source_domain": "upload.wikimedia.org",
-   "license": "CC BY-SA 4.0",
-   "credit": "Masum Ibn Musa",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Bat_in_the_tree_at_Boga_Lake,_Bangladesh.JPG",
-   "alt_bn": "বগা লেক",
-   "width": "1200",
-   "height": "815"
   },
   {
    "entry_id": "p001411",
@@ -13039,8 +12995,8 @@
    "credit": "Owais Al Qarni",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Inside_view_of_Butterfly_Park_Bangladesh_10.jpg",
    "alt_bn": "বাটারফ্লাই পার্ক",
-   "width": 1200,
-   "height": 904
+   "width": "1200",
+   "height": "904"
   },
   {
    "entry_id": "p001613",
@@ -13391,8 +13347,8 @@
    "credit": "S.M.Tanim",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Lighthouse(Batighar),Kutubdia.jpg",
    "alt_bn": "কুতুবদিয়া বাতিঘর",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "h001733",
@@ -13545,8 +13501,8 @@
    "credit": "Emdadul hasan",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Faridpur_circuit_house_(2).jpg",
    "alt_bn": "ফরিদপুর সার্কিট হাউস",
-   "width": 1024,
-   "height": 768
+   "width": "1024",
+   "height": "768"
   },
   {
    "entry_id": "h001871",
@@ -13677,8 +13633,8 @@
    "credit": "Nurunnaby Chowdhury (Hasive)",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhawal_Resort_%26_Spa_(4).jpg",
    "alt_bn": "ভাওয়াল রিসোর্ট অ্যান্ড স্পা",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "h002055",
@@ -13831,8 +13787,8 @@
    "credit": "Wasiul Bahar",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_InterContinental_Dhaka_41.jpg",
    "alt_bn": "ইন্টারকন্টিনেন্টাল ঢাকা",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "h002353",
@@ -14007,8 +13963,8 @@
    "credit": "Tanvir Rahat",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Radisson_blu_hotel,_Dhaka,_Bangladesh_4.jpg",
    "alt_bn": "রেডিসন ব্লু ঢাকা ওয়াটার গার্ডেন",
-   "width": 900,
-   "height": 1200
+   "width": "900",
+   "height": "1200"
   },
   {
    "entry_id": "h002355",
@@ -14557,8 +14513,8 @@
    "credit": "Press Information Department",
    "credit_url": "https://commons.wikimedia.org/wiki/File:President_Md_Abdul_Hamid_meets_government_officials_and_distinguished_persons_Kishoreganj_Circuit_House_2016-01-24_(PID-0056250).jpg",
    "alt_bn": "কিশোরগঞ্জ সার্কিট হাউস",
-   "width": 1200,
-   "height": 513
+   "width": "1200",
+   "height": "513"
   },
   {
    "entry_id": "h002618",
@@ -14601,8 +14557,8 @@
    "credit": "Press Information Department",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Hasan_Mahmud_speaks_with_journalists_at_Officers_Club_Dhaka_October_13_2021_(PID-0027195).jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 799
+   "width": "1200",
+   "height": "799"
   },
   {
    "entry_id": "h003022",
@@ -14623,8 +14579,8 @@
    "credit": "Press Information Department",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Syeda_Rizwana_Hasan,_Chief_Guest_at_NORDIC_DAY_event,_Radisson_Blu_Dhaka,_2026-01-15.jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 839
+   "width": "1200",
+   "height": "839"
   },
   {
    "entry_id": "h003142",
@@ -14667,8 +14623,8 @@
    "credit": "Press Information Department",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Alexander_Soros_and_Muhammad_Yunus_at_Hayat_Grand_Central_Hotel_New_York_2024-09-27_(PID-0006126).jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 830
+   "width": "1200",
+   "height": "830"
   },
   {
    "entry_id": "h004068",
@@ -14689,8 +14645,8 @@
    "credit": "Press Information Department",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Turkey_Ambassador_Ramis_Sen_Meets_Muhammad_Fouzul_Kabir_Khan_Dhaka_2025-04-28_(PID-0002153).jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 692
+   "width": "1200",
+   "height": "692"
   },
   {
    "entry_id": "p000006",
@@ -14843,8 +14799,8 @@
    "credit": "Md. Ahsanul Haque Nayem",
    "credit_url": "https://commons.wikimedia.org/wiki/File:DJI_0760_(_Ahsan_Manzil).jpg",
    "alt_bn": "আহসান মঞ্জিল",
-   "width": 1200,
-   "height": 799
+   "width": "1200",
+   "height": "799"
   },
   {
    "entry_id": "p000007",
@@ -14975,8 +14931,8 @@
    "credit": "Saifulislam007",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC_%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A7%8C%E0%A6%A7_%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0_%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%A4%E0%A7%87.jpg",
    "alt_bn": "জাতীয় স্মৃতিসৌধ",
-   "width": 675,
-   "height": 1200
+   "width": "675",
+   "height": "1200"
   },
   {
    "entry_id": "p000010",
@@ -15085,44 +15041,44 @@
    "credit": "Generalrafiq",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3_%E0%A6%B8%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%B0_%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF.jpg",
    "alt_bn": "লক্ষণ সাহার জমিদার বাড়ি",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
-   "entry_id": "p000020",
-   "wp_id": "498",
+   "entry_id": "p000540",
+   "wp_id": "1056",
    "type": "places",
-   "slug": "nikli-haor-ttyjw",
+   "slug": "nikli-haor-kishoreganj",
    "district": "Kishoreganj",
    "division": "Dhaka",
-   "image_no": 1,
+   "image_no": 5,
    "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
-   "path_large": "places/kishoreganj/nikli-haor-ttyjw/01-1200.webp",
-   "path_thumb": "places/kishoreganj/nikli-haor-ttyjw/01-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-ttyjw/01-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-ttyjw/01-600.webp",
+   "path_large": "places/kishoreganj/nikli-haor-kishoreganj/05-1200.webp",
+   "path_thumb": "places/kishoreganj/nikli-haor-kishoreganj/05-600.webp",
+   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-kishoreganj/05-1200.webp",
+   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-kishoreganj/05-600.webp",
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Nikli_Haor_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "source_domain": "upload.wikimedia.org",
    "license": "CC BY-SA 4.0",
    "credit": "Frameofashik",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Nikli_Haor_14.jpg",
    "alt_bn": "নিকলী হাওর",
-   "width": 1200,
-   "height": 901
+   "width": "1200",
+   "height": "901"
   },
   {
-   "entry_id": "p000020",
-   "wp_id": "498",
+   "entry_id": "p000540",
+   "wp_id": "1056",
    "type": "places",
-   "slug": "nikli-haor-ttyjw",
+   "slug": "nikli-haor-kishoreganj",
    "district": "Kishoreganj",
    "division": "Dhaka",
-   "image_no": 2,
+   "image_no": 6,
    "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
-   "path_large": "places/kishoreganj/nikli-haor-ttyjw/02-1200.webp",
-   "path_thumb": "places/kishoreganj/nikli-haor-ttyjw/02-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-ttyjw/02-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-ttyjw/02-600.webp",
+   "path_large": "places/kishoreganj/nikli-haor-kishoreganj/06-1200.webp",
+   "path_thumb": "places/kishoreganj/nikli-haor-kishoreganj/06-600.webp",
+   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-kishoreganj/06-1200.webp",
+   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-kishoreganj/06-600.webp",
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Nikli_Haor_Ayon_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "source_domain": "upload.wikimedia.org",
    "license": "CC BY-SA 4.0",
@@ -15195,8 +15151,8 @@
    "credit": "Asif Zaman",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Teota_Zamindar_Bari_Inside.jpg",
    "alt_bn": "তেওতা জমিদার বাড়ি",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000025",
@@ -15701,8 +15657,8 @@
    "credit": "ShazidSharif2001",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Shokuni_Lake_02.jpg",
    "alt_bn": "শকুনি লেক",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000078",
@@ -15855,8 +15811,8 @@
    "credit": "Zaheed Sarwer Khan",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Bahadur_Shah_Park,_Dhaka.jpg",
    "alt_bn": "বাহাদুর শাহ পার্ক",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000082",
@@ -15987,8 +15943,8 @@
    "credit": "Frameofashik",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Baitul_Mukarram_National_Mosque,Dhaka_165.jpg",
    "alt_bn": "বায়তুল মোকাররম মসজিদ",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000084",
@@ -16317,8 +16273,8 @@
    "credit": "NayeebNafee",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Red-and-green_macaw_with_a_blue-and-yellow_macaw_at_Bangabandhu_Safari_Park.jpg",
    "alt_bn": "বঙ্গবন্ধু সাফারি পার্ক",
-   "width": 1200,
-   "height": 863
+   "width": "1200",
+   "height": "863"
   },
   {
    "entry_id": "p000095",
@@ -16449,8 +16405,8 @@
    "credit": "ArifHossain.ED",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangladesh_Air_Force_Museum_Photo.jpg",
    "alt_bn": "বাংলাদেশ বিমান বাহিনী জাদুঘর",
-   "width": 1200,
-   "height": 675
+   "width": "1200",
+   "height": "675"
   },
   {
    "entry_id": "p000100",
@@ -16471,8 +16427,8 @@
    "credit": "Press Information Department",
    "credit_url": "https://commons.wikimedia.org/wiki/File:2026-05-20_Demonstration_at_Bangladesh_Ansar_and_VDP_Academy,_Shafipur,_Gazipur,_46th_National_Assembly_commemoration.jpg",
    "alt_bn": "সফিপুর আনসার একাডেমী",
-   "width": 1200,
-   "height": 448
+   "width": "1200",
+   "height": "448"
   },
   {
    "entry_id": "p000102",
@@ -17087,8 +17043,8 @@
    "credit": "শাহাদাত সায়েম",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhawal_National_Park_01.jpg",
    "alt_bn": "ভাওয়াল জাতীয় উদ্যান",
-   "width": 1200,
-   "height": 675
+   "width": "1200",
+   "height": "675"
   },
   {
    "entry_id": "p000129",
@@ -18539,8 +18495,8 @@
    "credit": "Rayhan9d",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%87%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97_17.jpg",
    "alt_bn": "হাজীগঞ্জ দুর্গ",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000290",
@@ -18715,8 +18671,8 @@
    "credit": "Moheen Reeyad",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Hatirjhil_Project_(03).jpg",
    "alt_bn": "হাতিরঝিল",
-   "width": 1200,
-   "height": 798
+   "width": "1200",
+   "height": "798"
   },
   {
    "entry_id": "p000307",
@@ -19089,8 +19045,8 @@
    "credit": "Press Information Department",
    "credit_url": "https://commons.wikimedia.org/wiki/File:A_K_M_Mozammel_Haque_presents_Jahanara_Imam_Memorial_Medal_to_Ramendu_Majumdar_2019-06-26_(PID-0038067).jpg",
    "alt_bn": "জাহানারা ইমাম স্মৃতি জাদুঘর",
-   "width": 1200,
-   "height": 498
+   "width": "1200",
+   "height": "498"
   },
   {
    "entry_id": "p000334",
@@ -19133,8 +19089,8 @@
    "credit": "Frameofashik",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Omor_Ekuse_at_JahangirNagar_University.jpg",
    "alt_bn": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000335",
@@ -19265,8 +19221,8 @@
    "credit": "FaysaLBinDaruL",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Jalladkhana_Killing_field_November,2015_11.jpg",
    "alt_bn": "জল্লাদখানা বধ্যভূমি",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000338",
@@ -19397,8 +19353,8 @@
    "credit": "CAPTAIN RAJU",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Jamuna_Future_Park_in_2021.02.jpg",
    "alt_bn": "যমুনা ফিউচার পার্ক",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000344",
@@ -19529,8 +19485,8 @@
    "credit": "SuvadipSanyal",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Jor_Bangla_or_Keshta_Raya_temple_of_Bishnupur._Built_by_Raghunath_Singha_in_1655_AD._21.jpg",
    "alt_bn": "জোড় বাংলা মন্দির",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000373",
@@ -19551,8 +19507,8 @@
    "credit": "Emdadul hasan",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Shikdar_bari,kanaipur,_faridpur..jpg",
    "alt_bn": "কানাইপুর জমিদার বাড়ি",
-   "width": 800,
-   "height": 600
+   "width": "800",
+   "height": "600"
   },
   {
    "entry_id": "p000373",
@@ -19837,8 +19793,8 @@
    "credit": "Nahid.rajbd",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Rajshahi_College_-_First_Shaheed_Minar_for_Language_Movement_Martyrs_details.jpg",
    "alt_bn": "ভাষা আন্দোলন জাদুঘর",
-   "width": 1200,
-   "height": 675
+   "width": "1200",
+   "height": "675"
   },
   {
    "entry_id": "p000442",
@@ -19881,8 +19837,8 @@
    "credit": "George achik",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Gorai-Madhumati_River_by_George_achik.jpg",
    "alt_bn": "মধুমতি নদী",
-   "width": 1200,
-   "height": 674
+   "width": "1200",
+   "height": "674"
   },
   {
    "entry_id": "p000447",
@@ -19991,8 +19947,8 @@
    "credit": "Miryousuf199",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Madhupur_National_Park,_Tangail,_Dhaka.jpg",
    "alt_bn": "মধুপুর জাতীয় উদ্যান",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000448",
@@ -20079,8 +20035,8 @@
    "credit": "Press Information Department",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_at_Bangabandhu_Mausoleum_Tungipara_floral_tribute_2023-07-01_(PID-0015105).jpg",
    "alt_bn": "বঙ্গবন্ধুর সমাধি সৌধ",
-   "width": 1200,
-   "height": 824
+   "width": "1200",
+   "height": "824"
   },
   {
    "entry_id": "p000472",
@@ -20321,8 +20277,8 @@
    "credit": "Ismail Hosen Meskat",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AE%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BE%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF_%E0%A6%93_%E0%A6%AE%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BE%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C_%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%AA%E0%A7%81%E0%A6%95%E0%A7%81%E0%A6%B0.jpg",
    "alt_bn": "মুড়াপাড়া জমিদার বাড়ি",
-   "width": 900,
-   "height": 1200
+   "width": "900",
+   "height": "1200"
   },
   {
    "entry_id": "p000513",
@@ -20607,8 +20563,8 @@
    "credit": "Ali Morshed noton",
    "credit_url": "https://commons.wikimedia.org/wiki/File:National_Parliament_House,Dhaka,Bangladesh.jpg",
    "alt_bn": "জাতীয় সংসদ ভবন",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000531",
@@ -20739,8 +20695,8 @@
    "credit": "Frameofashik",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Nikli_Haor_75.jpg",
    "alt_bn": "নিকলী হাওর",
-   "width": 1200,
-   "height": 901
+   "width": "1200",
+   "height": "901"
   },
   {
    "entry_id": "p000540",
@@ -20804,50 +20760,6 @@
    "license": "CC BY-SA 4.0",
    "credit": "Frameofashik",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Nikli_Haor_78.jpg",
-   "alt_bn": "নিকলী হাওর",
-   "width": "1200",
-   "height": "901"
-  },
-  {
-   "entry_id": "p000540",
-   "wp_id": "1056",
-   "type": "places",
-   "slug": "nikli-haor-kishoreganj",
-   "district": "Kishoreganj",
-   "division": "Dhaka",
-   "image_no": 5,
-   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
-   "path_large": "places/kishoreganj/nikli-haor-kishoreganj/05-1200.webp",
-   "path_thumb": "places/kishoreganj/nikli-haor-kishoreganj/05-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-kishoreganj/05-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-kishoreganj/05-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Nikli_Haor_67.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source_domain": "upload.wikimedia.org",
-   "license": "CC BY-SA 4.0",
-   "credit": "Frameofashik",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Nikli_Haor_67.jpg",
-   "alt_bn": "নিকলী হাওর",
-   "width": "1200",
-   "height": "901"
-  },
-  {
-   "entry_id": "p000540",
-   "wp_id": "1056",
-   "type": "places",
-   "slug": "nikli-haor-kishoreganj",
-   "district": "Kishoreganj",
-   "division": "Dhaka",
-   "image_no": 6,
-   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
-   "path_large": "places/kishoreganj/nikli-haor-kishoreganj/06-1200.webp",
-   "path_thumb": "places/kishoreganj/nikli-haor-kishoreganj/06-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-kishoreganj/06-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-kishoreganj/06-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Nikli_Haor_32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source_domain": "upload.wikimedia.org",
-   "license": "CC BY-SA 4.0",
-   "credit": "Frameofashik",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Nikli_Haor_32.jpg",
    "alt_bn": "নিকলী হাওর",
    "width": "1200",
    "height": "901"
@@ -20937,8 +20849,8 @@
    "credit": "Salim_Khandoker",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Mermaid_in_Nuhash_Polli_.jpg",
    "alt_bn": "নুহাশ পল্লী",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000555",
@@ -21069,8 +20981,8 @@
    "credit": "স্বরুপ চক্রবর্তী",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AA%E0%A6%BE%E0%A6%97%E0%A6%B2%E0%A6%BE_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6,_%E0%A6%A6%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A3_%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C.jpg",
    "alt_bn": "পাগলা মসজিদ",
-   "width": 1200,
-   "height": 674
+   "width": "1200",
+   "height": "674"
   },
   {
    "entry_id": "p000565",
@@ -21333,8 +21245,8 @@
    "credit": "Wasiul Bahar",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Panam_Nagar,_Narayanganj_09.jpg",
    "alt_bn": "পানাম নগর",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000572",
@@ -21531,8 +21443,8 @@
    "credit": "Muntasir du",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Rose_Garden,_Dhaka.jpg",
    "alt_bn": "রোজ গার্ডেন প্যালেস",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000632",
@@ -21795,8 +21707,8 @@
    "credit": "Md. Ekram Hossain Bhuiyan",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Buriganga_River,_Sadarghat,_Dhaka_2020.jpg",
    "alt_bn": "সদরঘাট",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000643",
@@ -21927,8 +21839,8 @@
    "credit": "Shuvo017",
    "credit_url": "https://commons.wikimedia.org/wiki/File:The_landscape_picture_of_Sagardighi.jpg",
    "alt_bn": "সাগরদীঘি",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000652",
@@ -21949,8 +21861,8 @@
    "credit": "Kritzolina",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Evening_in_Sharighat_(%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%98%E0%A6%BE%E0%A6%9F)_13.jpg",
    "alt_bn": "সারিঘাট",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000653",
@@ -22015,8 +21927,8 @@
    "credit": "Amdadul Hasan",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A6%BE%E0%A6%A4%E0%A7%88%E0%A6%B0_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_2.jpg",
    "alt_bn": "সাতৈর মসজিদ",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000656",
@@ -22851,8 +22763,8 @@
    "credit": "Thartberg",
    "credit_url": "https://commons.wikimedia.org/wiki/File:West_Berkshire_-_St_Nicolas_Church,_Newbury_-_2025-09-15.JPG",
    "alt_bn": "সেইন্ট নিকোলাস চার্চ",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000719",
@@ -22895,8 +22807,8 @@
    "credit": "Biswarup Ganguly",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Northern_Gallery_Approach_-_Museum_of_Independence_-_Suhrawardy_Udyan_-_Dhaka_2015-05-31_2159.JPG",
    "alt_bn": "সোহরাওয়ার্দী উদ্যান",
-   "width": 1200,
-   "height": 798
+   "width": "1200",
+   "height": "798"
   },
   {
    "entry_id": "p000720",
@@ -23577,8 +23489,8 @@
    "credit": "Biswarup Ganguly",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Department_of_Chemistry_Building_-_Northern_Facade_-_University_of_Dhaka_-_Dhaka_2015-05-31_2008.JPG",
    "alt_bn": "ঢাকা বিশ্ববিদ্যালয়",
-   "width": 1200,
-   "height": 798
+   "width": "1200",
+   "height": "798"
   },
   {
    "entry_id": "p000768",
@@ -23929,8 +23841,8 @@
    "credit": "Ilham hossain",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Mohera_Jamidar_Bari.jpg",
    "alt_bn": "মহেরা জমিদার বাড়ি",
-   "width": 1200,
-   "height": 798
+   "width": "1200",
+   "height": "798"
   },
   {
    "entry_id": "p000886",
@@ -24061,8 +23973,8 @@
    "credit": "Azim Khan Ronnie",
    "credit_url": "https://commons.wikimedia.org/wiki/File:SAARC_Fountain_02.jpg",
    "alt_bn": "সার্ক ফোয়ারা",
-   "width": 1200,
-   "height": 762
+   "width": "1200",
+   "height": "762"
   },
   {
    "entry_id": "p000897",
@@ -24193,8 +24105,8 @@
    "credit": "Peter J. Park",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Ornithological_collection_at_the_Museum_of_Comparative_Zoology_-_journal.pbio.1001466.g002.png",
    "alt_bn": "",
-   "width": 756,
-   "height": 1200
+   "width": "756",
+   "height": "1200"
   },
   {
    "entry_id": "p000914",
@@ -24237,8 +24149,8 @@
    "credit": "Wasiul Bahar",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Baatighar_at_Bishwo_Shahitto_Kendro_at_45_years_anniversary_04.jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000923",
@@ -24259,44 +24171,44 @@
    "credit": "Press Information Department",
    "credit_url": "https://commons.wikimedia.org/wiki/File:2023-02-21_Sheikh_Hasina_inaugurates_and_visits_language_museum_at_International_Mother_Language_Institute_Dhaka_(PID-0017821).jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 694
+   "width": "1200",
+   "height": "694"
   },
   {
-   "entry_id": "p000958",
-   "wp_id": "4239",
+   "entry_id": "p000102",
+   "wp_id": "584",
    "type": "places",
-   "slug": "bangladesh-military-museum-dhaka",
+   "slug": "bangabandhu-military-museum-dhaka",
    "district": "Dhaka",
    "division": "Dhaka",
-   "image_no": 1,
+   "image_no": 5,
    "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
-   "path_large": "places/dhaka/bangladesh-military-museum-dhaka/01-1200.webp",
-   "path_thumb": "places/dhaka/bangladesh-military-museum-dhaka/01-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-military-museum-dhaka/01-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-military-museum-dhaka/01-600.webp",
+   "path_large": "places/dhaka/bangabandhu-military-museum-dhaka/05-1200.webp",
+   "path_thumb": "places/dhaka/bangabandhu-military-museum-dhaka/05-600.webp",
+   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangabandhu-military-museum-dhaka/05-1200.webp",
+   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangabandhu-military-museum-dhaka/05-600.webp",
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Star_Cineplex_Hall%2C_Military_Museum%2C_Dhaka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "source_domain": "upload.wikimedia.org",
    "license": "CC BY-SA 4.0",
    "credit": "Niasoh",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Star_Cineplex_Hall,_Military_Museum,_Dhaka.jpg",
    "alt_bn": "বাংলাদেশ সামরিক যাদুঘর",
-   "width": 1200,
-   "height": 898
+   "width": "1200",
+   "height": "898"
   },
   {
-   "entry_id": "p000958",
-   "wp_id": "4239",
+   "entry_id": "p000102",
+   "wp_id": "584",
    "type": "places",
-   "slug": "bangladesh-military-museum-dhaka",
+   "slug": "bangabandhu-military-museum-dhaka",
    "district": "Dhaka",
    "division": "Dhaka",
-   "image_no": 2,
+   "image_no": 6,
    "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
-   "path_large": "places/dhaka/bangladesh-military-museum-dhaka/02-1200.webp",
-   "path_thumb": "places/dhaka/bangladesh-military-museum-dhaka/02-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-military-museum-dhaka/02-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-military-museum-dhaka/02-600.webp",
+   "path_large": "places/dhaka/bangabandhu-military-museum-dhaka/06-1200.webp",
+   "path_thumb": "places/dhaka/bangabandhu-military-museum-dhaka/06-600.webp",
+   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangabandhu-military-museum-dhaka/06-1200.webp",
+   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangabandhu-military-museum-dhaka/06-600.webp",
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Bangabandhu_Military_Museum_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "source_domain": "upload.wikimedia.org",
    "license": "CC BY-SA 4.0",
@@ -24347,8 +24259,8 @@
    "credit": "Faizul Latif Chowdhury",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Jasimuddin_Museum_Faridpur.jpg",
    "alt_bn": "ফরিদপুর জাদুঘর",
-   "width": 1200,
-   "height": 654
+   "width": "1200",
+   "height": "654"
   },
   {
    "entry_id": "p001096",
@@ -24391,8 +24303,8 @@
    "credit": "Press Information Department",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Alain_Berset_signing_visitor_book_Bangabandhu_Memorial_Museum_Dhaka_2018-02-05_(PID-0045813).jpg",
    "alt_bn": "বঙ্গবন্ধুর স্মৃতি জাদুঘর",
-   "width": 1200,
-   "height": 799
+   "width": "1200",
+   "height": "799"
   },
   {
    "entry_id": "p001117",
@@ -24413,8 +24325,8 @@
    "credit": "Tanvir Rahat",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangladesh_Folk_Art_%26_Craft_Foundation,_Narayanganj.jpg",
    "alt_bn": "",
-   "width": 900,
-   "height": 1200
+   "width": "900",
+   "height": "1200"
   },
   {
    "entry_id": "p001124",
@@ -24435,8 +24347,8 @@
    "credit": "MubinuddoulaArefin",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Zebras_in_Bangabandhu_Mujib_Safari_Park,_Gazipur,_Dhaka.jpg",
    "alt_bn": "গাজীপুর সাফারি পার্ক",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p001124",
@@ -24633,8 +24545,8 @@
    "credit": "CAPTAIN RAJU",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Balaka_Chattar_in_2022.03.jpg",
    "alt_bn": "",
-   "width": 900,
-   "height": 1200
+   "width": "900",
+   "height": "1200"
   },
   {
    "entry_id": "p001168",
@@ -24941,8 +24853,8 @@
    "credit": "NahidHossain",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Tangail_DC_Lake_03.jpg",
    "alt_bn": "টাঙ্গাইল ডিসি লেক",
-   "width": 1200,
-   "height": 675
+   "width": "1200",
+   "height": "675"
   },
   {
    "entry_id": "p001205",
@@ -25073,8 +24985,8 @@
    "credit": "Wasiul Bahar",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Memory_eternal.jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p001215",
@@ -25117,8 +25029,8 @@
    "credit": "Sarah.1001022",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Ruplal_House.jpg",
    "alt_bn": "রূপলাল হাউস",
-   "width": 900,
-   "height": 1200
+   "width": "900",
+   "height": "1200"
   },
   {
    "entry_id": "p001228",
@@ -25139,8 +25051,8 @@
    "credit": "Saeed Ahmad",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Khan_Mohammad_Mridha_Mosque20.jpg",
    "alt_bn": "খান মোহাম্মদ মৃধা মসজিদ",
-   "width": 1200,
-   "height": 799
+   "width": "1200",
+   "height": "799"
   },
   {
    "entry_id": "p001228",
@@ -25293,8 +25205,8 @@
    "credit": "Nurunnaby Chowdhury (Hasive)",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Kazi_Nazrul_Islam,_Dhaka_(8).jpg",
    "alt_bn": "কাজী নজরুল ইসলামের সমাধি",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p001289",
@@ -25425,8 +25337,8 @@
    "credit": "Belayet Hasan Limon",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Back_view_of_Nimtoli_deuri-2.jpg",
    "alt_bn": "নিমতলী দেউড়ী",
-   "width": 1200,
-   "height": 832
+   "width": "1200",
+   "height": "832"
   },
   {
    "entry_id": "p001295",
@@ -25909,8 +25821,8 @@
    "credit": "NahidSultan",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Gulshan_Baridhara_Lake_(22).jpg",
    "alt_bn": "গুলশান বারিধারা হ্রদ",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p001388",
@@ -26195,8 +26107,8 @@
    "credit": "Tahmid Hasan Prince",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Hatirjheel_Lake_View_From_Moghbazar_Road.jpg",
    "alt_bn": "হাতিরঝিল হ্রদ",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p001408",
@@ -26239,8 +26151,8 @@
    "credit": "Cusack5239",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Cresent_Lake_002.JPG",
    "alt_bn": "ক্রিসেন্ট হ্রদ",
-   "width": 1200,
-   "height": 894
+   "width": "1200",
+   "height": "894"
   },
   {
    "entry_id": "p001469",
@@ -26371,8 +26283,8 @@
    "credit": "Shourav.hunter",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%BE_%E0%A6%B9%E0%A6%B0%E0%A6%BF%E0%A6%B6%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A7%AF.jpg",
    "alt_bn": "রাজা হরিশচন্দ্রের প্রাসাদ",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p001720",
@@ -26393,8 +26305,8 @@
    "credit": "Aashaa",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Sher-e-bangla_Stadium_Dhaka_Gate.jpg",
    "alt_bn": "ঢাকা গেট",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p001720",
@@ -27163,8 +27075,8 @@
    "credit": "Jamirul071",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhatpara_neelkuthi-2.jpg",
    "alt_bn": "নীলকুঠি ও ডিসি ইকোপার্ক",
-   "width": 1200,
-   "height": 637
+   "width": "1200",
+   "height": "637"
   },
   {
    "entry_id": "p000136",
@@ -27185,8 +27097,8 @@
    "credit": "Muktafarzana",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Frontal_view_of_Bibi_Begni_mosque.jpg",
    "alt_bn": "বিবি বেগনী মসজিদ",
-   "width": 1200,
-   "height": 695
+   "width": "1200",
+   "height": "695"
   },
   {
    "entry_id": "p000136",
@@ -27383,8 +27295,8 @@
    "credit": "Diego Tirira  from Quito, Ecuador",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Chuna_Khola_Mosque,_2009_(17210880885).jpg",
    "alt_bn": "চুনাখোলা মসজিদ",
-   "width": 800,
-   "height": 535
+   "width": "800",
+   "height": "535"
   },
   {
    "entry_id": "p000201",
@@ -27691,8 +27603,8 @@
    "credit": "Press Information Department",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Khulna_City_Corporation_Mayor_Distributes_Relief_Supplies_to_Disabled_People,_Shahid_Hadis_Park,_2021-05-05_(PID-0029377).jpg",
    "alt_bn": "শহীদ হাদিস পার্ক",
-   "width": 1200,
-   "height": 767
+   "width": "1200",
+   "height": "767"
   },
   {
    "entry_id": "p000316",
@@ -27867,8 +27779,8 @@
    "credit": "Soumava2002",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Jessore_Road,_Dum_Dum.jpg",
    "alt_bn": "যশোর রোড",
-   "width": 1200,
-   "height": 898
+   "width": "1200",
+   "height": "898"
   },
   {
    "entry_id": "p000349",
@@ -28131,8 +28043,8 @@
    "credit": "Shahriar Amin Fahim247",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Khan_Jahan_Ali_Bridge_10.jpg",
    "alt_bn": "খান জাহান আলী সেতু",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000388",
@@ -28615,8 +28527,8 @@
    "credit": "Yahya",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Miyar_Dalan_5.jpg",
    "alt_bn": "মিয়ার দালান",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000499",
@@ -28637,8 +28549,8 @@
    "credit": "Press Information Department",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Mongla_Port_Authority_Bangladesh_Navy_Pasur_Channel_Dredging_MoU_Signing_2025-08-14_(PID-0000329).jpg",
    "alt_bn": "মোংলা বন্দর",
-   "width": 1200,
-   "height": 629
+   "width": "1200",
+   "height": "629"
   },
   {
    "entry_id": "p000499",
@@ -28989,8 +28901,8 @@
    "credit": "North Charleston  from North Charleston, SC, United States",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Police_-_Park_Circle_Children%27s_Festival_(14122939635).jpg",
    "alt_bn": "পুলিশ পার্ক",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000589",
@@ -29033,8 +28945,8 @@
    "credit": "Ifteebd10",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Mural_of_Rabindranath_Tagore,_Shilaidaha_Kuthibari,_Kushtia_2.jpg",
    "alt_bn": "শিলাইদহ রবীন্দ্র কুঠিবাড়ি",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000601",
@@ -29187,8 +29099,8 @@
    "credit": "Dosseman",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Haseki_Sultan_Complex_mosque_interior_in_2015_9942.jpg",
    "alt_bn": "সুলতান কমপ্লেক্স",
-   "width": 1200,
-   "height": 799
+   "width": "1200",
+   "height": "799"
   },
   {
    "entry_id": "p000670",
@@ -29341,8 +29253,8 @@
    "credit": "Zaheed Sarwer Khan",
    "credit_url": "https://commons.wikimedia.org/wiki/File:The_Singair_mosque.jpg",
    "alt_bn": "সিঙ্গাইর মসজিদ",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000700",
@@ -29517,8 +29429,8 @@
    "credit": "Nazmin Sultana Smrity",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Tagore_Lodge_back_side_in_Kushtia,_Bangladesh.jpg",
    "alt_bn": "টেগর লজ",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000734",
@@ -29583,8 +29495,8 @@
    "credit": "Prince Jihad",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A7%87_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
    "alt_bn": "ঠাকুরপুর জামে মসজিদ",
-   "width": 1200,
-   "height": 901
+   "width": "1200",
+   "height": "901"
   },
   {
    "entry_id": "p000814",
@@ -29737,8 +29649,8 @@
    "credit": "Redmin",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Sixty_Dome_Mosque,_Bagerhat,_Bangladesh_05.jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p001099",
@@ -30001,8 +29913,8 @@
    "credit": "Salim_Khandoker",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Mango_Garden_in_Amjhupi_Neelkuthi_.jpg",
    "alt_bn": "আমঝুপি নীলকুঠি",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p001227",
@@ -30111,8 +30023,8 @@
    "credit": "BadhonCR",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%8F%E0%A6%97%E0%A6%BE%E0%A6%B0%E0%A7%8B_%E0%A6%B6%E0%A6%BF%E0%A6%AC_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_20240308_162237.jpg",
    "alt_bn": "এগারো শিব মন্দির",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p001306",
@@ -30309,8 +30221,8 @@
    "credit": "ROCKY",
    "credit_url": "https://commons.wikimedia.org/wiki/File:A_sculpture_at_Crack_International_Art_Camp.jpg",
    "alt_bn": "",
-   "width": 904,
-   "height": 1200
+   "width": "904",
+   "height": "1200"
   },
   {
    "entry_id": "p001698",
@@ -30507,8 +30419,8 @@
    "credit": "Raiyan",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Charcoaled_tree_branch_birishiri.jpg",
    "alt_bn": "বিরিশিরি",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000032",
@@ -30639,8 +30551,8 @@
    "credit": "Sajid Reza Karim",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Front_view_of_Alexander_Castle.jpg",
    "alt_bn": "আলেকজান্ডার ক্যাসেল",
-   "width": 1200,
-   "height": 904
+   "width": "1200",
+   "height": "904"
   },
   {
    "entry_id": "p000048",
@@ -30705,8 +30617,8 @@
    "credit": "Ibrahim Husain Meraj",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Clear_sky_in_Bangladesh_Agricultural_University_01.JPG",
    "alt_bn": "বাংলাদেশ কৃষি বিশ্ববিদ্যালয়",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000098",
@@ -30881,8 +30793,8 @@
    "credit": "Tarek 28Mahmud",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%95%E0%A6%BE%E0%A6%87%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%B2_%E0%A6%AC%E0%A7%83%E0%A6%95%E0%A7%8D%E0%A6%B7,_%E0%A6%AC%E0%A7%8B%E0%A6%9F%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2_%E0%A6%97%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A7%87%E0%A6%A8,_%E0%A6%AE%E0%A6%AF%E0%A6%BC%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9.jpg",
    "alt_bn": "বোটানিক্যাল গার্ডেন, ময়মনসিংহ",
-   "width": 900,
-   "height": 1200
+   "width": "900",
+   "height": "1200"
   },
   {
    "entry_id": "p000171",
@@ -30903,8 +30815,8 @@
    "credit": "Raenshs",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B6%E0%A7%80%E0%A6%A4%E0%A7%87%E0%A6%B0_%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%AA%E0%A7%81%E0%A6%A4%E0%A7%8D%E0%A6%B0.jpg",
    "alt_bn": "ব্রহ্মপুত্র নদ",
-   "width": 1200,
-   "height": 527
+   "width": "1200",
+   "height": "527"
   },
   {
    "entry_id": "p000171",
@@ -30991,8 +30903,8 @@
    "credit": "Anup Sadi",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Doyamoyee_Temple,_Jamalpur_(21).jpg",
    "alt_bn": "দয়াময়ী মন্দির",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000237",
@@ -31035,8 +30947,8 @@
    "credit": "Rayhan Mahmud",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%B8%E0%A6%BE%E0%A6%B9%E0%A7%87%E0%A6%AC%E0%A6%BE_%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A7%87_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
    "alt_bn": "মাইসাহেবা জামে মসজিদ",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000454",
@@ -31167,8 +31079,8 @@
    "credit": "Rayhan Mahmud",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%86%E0%A6%9F%E0%A6%86%E0%A6%A8%E0%A7%80_%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF_%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%B0_%E0%A6%A6%E0%A6%BF%E0%A6%95.jpg",
    "alt_bn": "মুক্তাগাছা জমিদার বাড়ি",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000508",
@@ -31299,8 +31211,8 @@
    "credit": "Badal Chandra Sarker",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Sontoshpur_Rubber_Garden.jpg",
    "alt_bn": "সন্তোষপুর রাবার বাগান",
-   "width": 1200,
-   "height": 675
+   "width": "1200",
+   "height": "675"
   },
   {
    "entry_id": "p000692",
@@ -31321,8 +31233,8 @@
    "credit": "Farruk Ahmed Bhuiyan",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Shoshi_Lodge_(%E0%A6%B6%E0%A6%B6%E0%A7%80_%E0%A6%B2%E0%A6%9C).jpg",
    "alt_bn": "শশী লজ",
-   "width": 1200,
-   "height": 799
+   "width": "1200",
+   "height": "799"
   },
   {
    "entry_id": "p000692",
@@ -31519,8 +31431,8 @@
    "credit": "Nahian",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Shrine_of_Hazrat_Shah_Jamal,_Jamalpur_(3).jpg",
    "alt_bn": "শাহ জামালের মাজার",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p001185",
@@ -31563,8 +31475,8 @@
    "credit": "Shariful Islam Masum",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Modhutila_eco_park_tower_view.jpg",
    "alt_bn": "মধুটিলা ইকোপার্ক",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p001612",
@@ -31871,8 +31783,8 @@
    "credit": "RockyMasum",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Rajshahi_Circuit_House,_Rajshahi.jpg",
    "alt_bn": "রাজশাহী সার্কিট হাউস",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "h002281",
@@ -31959,8 +31871,8 @@
    "credit": "Afifa Afrin",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Mahasthangarh,_Bogra,_September_2016_08.jpg",
    "alt_bn": "মহাস্থানগড়",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000008",
@@ -32399,8 +32311,8 @@
    "credit": "Najmul Huda",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%A6%E0%A6%BF%E0%A6%95_%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87_%E0%A6%9A%E0%A7%8B%E0%A6%96%E0%A7%87_%E0%A6%AA%E0%A6%A1%E0%A6%BC%E0%A7%87_%E0%A6%86%E0%A6%97%E0%A6%BE%E0%A6%9B%E0%A6%BE%E0%A6%B0_%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE_%E0%A6%86%E0%A6%B0_%E0%A6%AE%E0%A6%BE%E0%A6%9D%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A7%87_%E0%A6%A8%E0%A7%80%E0%A6%B0%E0%A6%AC_%E0%A6%B2%E0%A6%BE%E0%A6%9C%E0%A7%81%E0%A6%95_%E0%A6%AC%E0%A7%8C%E0%A6%B0_%E0%A6%AE%E0%A6%A4%E0%A7%8B_%E0%A6%AC%E0%A6%B2%E0%A6%BF%E0%A6%B9%E0%A6%BE%E0%A6%B0_%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF.jpg",
    "alt_bn": "বলিহার রাজবাড়ি",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000092",
@@ -32531,8 +32443,8 @@
    "credit": "Rangan Datta Wiki",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Bihar_Dhap_8.jpg",
    "alt_bn": "বিহার ধাপ",
-   "width": 1200,
-   "height": 795
+   "width": "1200",
+   "height": "795"
   },
   {
    "entry_id": "p000140",
@@ -32663,8 +32575,8 @@
    "credit": "Shahnoor Habib Munmun",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Chalan_Beel_Natore_Bangladesh_(7).JPG",
    "alt_bn": "চলন বিল",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000179",
@@ -32729,8 +32641,8 @@
    "credit": "Rangan Datta Wiki",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Choto_Sona_Masjid_Board_1.jpg",
    "alt_bn": "ছোট সোনা মসজিদ",
-   "width": 1200,
-   "height": 901
+   "width": "1200",
+   "height": "901"
   },
   {
    "entry_id": "p000200",
@@ -32883,8 +32795,8 @@
    "credit": "Kryesmin",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Topiary_at_Green_Valley_Park,_Lalpur,_Natore,_Bangladesh_09.jpg",
    "alt_bn": "গ্রীন ভ্যালী পার্ক",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000279",
@@ -33015,8 +32927,8 @@
    "credit": "Sheronamhin17",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A6%A4%E0%A6%BF%E0%A6%B0_%E0%A6%AC%E0%A6%BF%E0%A6%B2_%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A7%8B%E0%A6%B0.jpg",
    "alt_bn": "হালতির বিল",
-   "width": 1200,
-   "height": 716
+   "width": "1200",
+   "height": "716"
   },
   {
    "entry_id": "p000293",
@@ -33103,8 +33015,8 @@
    "credit": "Jusujon1980",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Hardinge_Bridge_05.jpg",
    "alt_bn": "হার্ডিঞ্জ ব্রীজ",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000297",
@@ -33345,8 +33257,8 @@
    "credit": "Shahriar Amin Fahim247",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangabandhu_Bridge_2.jpg",
    "alt_bn": "যমুনা সেতু",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000343",
@@ -33411,8 +33323,8 @@
    "credit": "Imdad Uddin",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%96%E0%A7%87%E0%A6%B0%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6,_%E0%A6%B6%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0,_%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BE.jpg",
    "alt_bn": "খেরুয়া মসজিদ শেরপুর বগুড়া",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000416",
@@ -33697,8 +33609,8 @@
    "credit": "Rangan Datta Wiki",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Paharpur_Museum_1.jpg",
    "alt_bn": "পাহাড়পুর জাদুঘর",
-   "width": 1200,
-   "height": 795
+   "width": "1200",
+   "height": "795"
   },
   {
    "entry_id": "p000566",
@@ -33785,8 +33697,8 @@
    "credit": "Musfiq munna",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AA%E0%A7%8B%E0%A6%A1%E0%A6%BC%E0%A6%BE%E0%A6%A6%E0%A6%B9_%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A6%B0_%E0%A6%97%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF_%E0%A6%96%E0%A7%87%E0%A6%B2%E0%A6%BE.jpg",
    "alt_bn": "পোড়াদহ মেলা",
-   "width": 927,
-   "height": 1200
+   "width": "927",
+   "height": "1200"
   },
   {
    "entry_id": "p000594",
@@ -33939,8 +33851,8 @@
    "credit": "Kazi Rashed Abdallah",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Shirajganj_Rabindra_Kachari_Bari.jpg",
    "alt_bn": "রবি ঠাকুরের কুঠিবাড়ী",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000600",
@@ -34071,8 +33983,8 @@
    "credit": "Kazi Faysal",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_Shaheed_A.H.M_Qamaruzzaman_Central_Park,_Rajshahi.jpg",
    "alt_bn": "রাজশাহী কেন্দ্রীয় উদ্যান ও চিড়িয়াখানা",
-   "width": 1200,
-   "height": 901
+   "width": "1200",
+   "height": "901"
   },
   {
    "entry_id": "p000614",
@@ -34995,8 +34907,8 @@
    "credit": "Nahid.rajbd",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Shahid_Zia_Shishu_Park_23.jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 675
+   "width": "1200",
+   "height": "675"
   },
   {
    "entry_id": "p000943",
@@ -35127,8 +35039,8 @@
    "credit": "ArifHossain.ED",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Gokul_Medh_Behula_Lakshindarer_Basar_Ghar.jpg",
    "alt_bn": "গোকুল মেধ",
-   "width": 1200,
-   "height": 516
+   "width": "1200",
+   "height": "516"
   },
   {
    "entry_id": "p000960",
@@ -35259,8 +35171,8 @@
    "credit": "Kazi Faysal",
    "credit_url": "https://commons.wikimedia.org/wiki/File:River_Padma_seen_from_top_of_the_Ferris_wheel_at_Shaheed_A.H.M_Qamaruzzaman_Central_Park,_Rajshahi.jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 901
+   "width": "1200",
+   "height": "901"
   },
   {
    "entry_id": "p001125",
@@ -35567,8 +35479,8 @@
    "credit": "Masum-al-hasan",
    "credit_url": "https://commons.wikimedia.org/wiki/File:River_padma_from_padma_garden.jpeg",
    "alt_bn": "পদ্মা গার্ডেন",
-   "width": 1200,
-   "height": 675
+   "width": "1200",
+   "height": "675"
   },
   {
    "entry_id": "p001207",
@@ -35611,8 +35523,8 @@
    "credit": "Nahid.rajbd",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Lalon_Shah_Park_7.jpg",
    "alt_bn": "লালন শাহ পার্ক",
-   "width": 1200,
-   "height": 787
+   "width": "1200",
+   "height": "787"
   },
   {
    "entry_id": "p001229",
@@ -36073,8 +35985,8 @@
    "credit": "IdParvezMedia",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Liberation_War_Memorial.jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 901
+   "width": "1200",
+   "height": "901"
   },
   {
    "entry_id": "p001664",
@@ -36095,8 +36007,8 @@
    "credit": "Wasiul Bahar",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Liberation_war_monument,_Bangladesh_Agricultural_University(BAU).jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 904
+   "width": "1200",
+   "height": "904"
   },
   {
    "entry_id": "p001666",
@@ -36205,8 +36117,8 @@
    "credit": "Anup Sadi",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Circuit_house,_Thakurgaon.jpg",
    "alt_bn": "ঠাকুরগাঁও সার্কিট হাউস",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000014",
@@ -36227,8 +36139,8 @@
    "credit": "Najmul Huda",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AD%E0%A7%82%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0_%E0%A6%AB%E0%A6%B2%E0%A7%87_%E0%A6%AC%E0%A6%B9%E0%A7%81%E0%A6%A6%E0%A6%BF%E0%A6%A8_%E0%A6%AE%E0%A6%BE%E0%A6%9F%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%AA%E0%A6%BE_%E0%A6%9B%E0%A6%BF%E0%A6%B2%E0%A7%8B_%E0%A6%87%E0%A6%AE%E0%A6%BE%E0%A6%AE%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE.jpg",
    "alt_bn": "আটোয়ারী ইমামবাড়া",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000014",
@@ -36381,8 +36293,8 @@
    "credit": "Zaheed Sarwer Khan",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Zero_point_of_Banglabandha.jpg",
    "alt_bn": "বাংলাবান্ধা জিরো পয়েন্ট",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000196",
@@ -36403,8 +36315,8 @@
    "credit": "Md. Rahat Ali 71",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%88%E0%A6%AF%E0%A6%BC%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%B0.jpg",
    "alt_bn": "চিনি মসজিদ সৈয়দপুর নীলফামারী",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000196",
@@ -36799,8 +36711,8 @@
    "credit": "Rowshon Alam Papul",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A7%81%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A6%BE.jpg",
    "alt_bn": "জামালপুর শাহী মসজিদ",
-   "width": 1200,
-   "height": 779
+   "width": "1200",
+   "height": "779"
   },
   {
    "entry_id": "p000340",
@@ -37019,8 +36931,8 @@
    "credit": "Md. Ahsanul Haque Nayem",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Mirzapur_Mosque.jpg",
    "alt_bn": "মির্জাপুর শাহী মসজিদ",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000485",
@@ -37239,8 +37151,8 @@
    "credit": "Ahsanulislam48",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%98%E0%A6%BE%E0%A6%98%E0%A6%9F_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B8_%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A6%BE_%E0%A6%AC%E0%A6%BF%E0%A6%A8%E0%A7%8B%E0%A6%A6%E0%A6%A8_%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95_%E0%A6%B0%E0%A6%82%E0%A6%AA%E0%A7%82%E0%A6%B0.jpg",
    "alt_bn": "প্রয়াস সেনা বিনোদন পার্ক",
-   "width": 1200,
-   "height": 675
+   "width": "1200",
+   "height": "675"
   },
   {
    "entry_id": "p000617",
@@ -37261,8 +37173,8 @@
    "credit": "Salim_Khandoker",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Ramsagar_in_Dinajpur_.jpg",
    "alt_bn": "রামসাগর দীঘি",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000617",
@@ -37459,8 +37371,8 @@
    "credit": "Shafiul Islam Shaikot",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%AF_%E0%A6%90%E0%A6%A4%E0%A6%BF%E0%A6%B9%E0%A7%8D%E0%A6%AF%E0%A6%B0_%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A7%81%E0%A6%AA_%E0%A6%A8%E0%A6%BF%E0%A6%A6%E0%A6%B0%E0%A7%8D%E0%A6%B6%E0%A6%A8_%E0%A6%B8%E0%A7%81%E0%A6%B0%E0%A6%BE_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
    "alt_bn": "সুরা মসজিদ",
-   "width": 1200,
-   "height": 811
+   "width": "1200",
+   "height": "811"
   },
   {
    "entry_id": "p000735",
@@ -37987,8 +37899,8 @@
    "credit": "Dolon Prova",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Krishna_Sculpture_01_at_Dinajpur_Museum.jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 1181
+   "width": "1200",
+   "height": "1181"
   },
   {
    "entry_id": "p001140",
@@ -38141,8 +38053,8 @@
    "credit": "Rayhan Ahmed",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Shapla_chattar_01.jpg",
    "alt_bn": "শাপলা চত্বর, কুড়িগ্রাম",
-   "width": 1200,
-   "height": 675
+   "width": "1200",
+   "height": "675"
   },
   {
    "entry_id": "p001199",
@@ -38163,8 +38075,8 @@
    "credit": "Pinu Rahman",
    "credit_url": "https://commons.wikimedia.org/wiki/File:1.%E0%A6%B6%E0%A6%BE%E0%A6%AA%E0%A6%B2%E0%A6%BE_%E0%A6%9A%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A6%B0.jpg",
    "alt_bn": "শাপলা চত্বর",
-   "width": 1200,
-   "height": 799
+   "width": "1200",
+   "height": "799"
   },
   {
    "entry_id": "p001199",
@@ -38581,8 +38493,8 @@
    "credit": "Nhasive",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Madhabkunda_waterfall_(30).JPG",
    "alt_bn": "মাধবকুন্ড জলপ্রপাত",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000002",
@@ -39483,8 +39395,8 @@
    "credit": "Dasbimal",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BF%E0%A6%A5%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%B2_%E0%A6%AC%E0%A6%A1%E0%A6%BC_%E0%A6%86%E0%A6%96%E0%A6%A1%E0%A6%BC%E0%A6%BE%E0%A6%B0_%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%8B_%E0%A6%9B%E0%A6%AC%E0%A6%BF.jpg",
    "alt_bn": "বিথাঙ্গল বড় আখড়া",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000229",
@@ -39505,8 +39417,8 @@
    "credit": "Sabitadil",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%A1%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0_%E0%A6%B9%E0%A6%BE%E0%A6%93%E0%A6%B0.jpg",
    "alt_bn": "ডিবির হাওর",
-   "width": 1200,
-   "height": 408
+   "width": "1200",
+   "height": "408"
   },
   {
    "entry_id": "p000229",
@@ -39549,8 +39461,8 @@
    "credit": "Costantino Beretta",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Greenland_Park_(26666436910).jpg",
    "alt_bn": "গ্রীনল্যান্ড পার্ক",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000288",
@@ -39593,8 +39505,8 @@
    "credit": "Monirul Titu",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Hakaluki_Haor_pic-2.jpg",
    "alt_bn": "হাকালুকি হাওর",
-   "width": 896,
-   "height": 1200
+   "width": "896",
+   "height": "1200"
   },
   {
    "entry_id": "p000292",
@@ -40385,8 +40297,8 @@
    "credit": "CAPTAIN RAJU",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Lakkatura_Tea_Garden_(Sylhet)_in_2021.17.jpg",
    "alt_bn": "লাক্কাতুরা চা বাগান",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000420",
@@ -40517,8 +40429,8 @@
    "credit": "Sadiakorobi",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2_%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F.jpg",
    "alt_bn": "লালাখাল",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000425",
@@ -40715,8 +40627,8 @@
    "credit": "Redmin",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Malnicherra_Tea_Estate_01.jpg",
    "alt_bn": "মালনীছড়া চা বাগান",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000457",
@@ -40825,8 +40737,8 @@
    "credit": "Abdullahap",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Sylhet_ratargul_swamp_forest.jpg",
    "alt_bn": "রাতারগুল সোয়াম্প ফরেস্ট",
-   "width": 1200,
-   "height": 801
+   "width": "1200",
+   "height": "801"
   },
   {
    "entry_id": "p000623",
@@ -41353,8 +41265,8 @@
    "credit": "Mohammad Nur Alom",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A6%BE%E0%A6%B2_%E0%A6%86%E0%A6%AC%E0%A7%87%E0%A6%A6%E0%A7%80%E0%A6%A8_%E0%A6%B6%E0%A6%BF%E0%A6%AE%E0%A7%81%E0%A6%B2_%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%A8,_%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C.jpg",
    "alt_bn": "জয়নাল আবেদীন শিমুল বাগান সুনামগঞ্জ",
-   "width": 1200,
-   "height": 798
+   "width": "1200",
+   "height": "798"
   },
   {
    "entry_id": "p000948",
@@ -41375,8 +41287,8 @@
    "credit": "Moheen Reeyad",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Raja-Kunjo,_Museum_of_Rajas%27_(01).jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 798
+   "width": "1200",
+   "height": "798"
   },
   {
    "entry_id": "p000950",
@@ -41529,8 +41441,8 @@
    "credit": "Bellayet",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Chair_and_table_used_by_Hason_Raja_at_Hason_Raja_Museum.jpg",
    "alt_bn": "",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p001153",

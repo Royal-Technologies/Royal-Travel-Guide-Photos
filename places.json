@@ -2181,39 +2181,6 @@
     "path_thumb": "places/bandarban/boga-lake-bandarban/05-600.webp",
     "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/boga-lake-bandarban/05-1200.webp",
     "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/boga-lake-bandarban/05-600.webp",
-    "credit": "Masum Ibn Musa",
-    "credit_url": "https://commons.wikimedia.org/wiki/File:Boga_Lake_at_Bandarban_3_by_Masum_Ibn_Musa.JPG",
-    "license": "CC BY-SA 4.0",
-    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Boga_Lake_at_Bandarban_3_by_Masum_Ibn_Musa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "alt": "বগা লেক"
-   },
-   {
-    "image_no": 6,
-    "path_large": "places/bandarban/boga-lake-bandarban/06-1200.webp",
-    "path_thumb": "places/bandarban/boga-lake-bandarban/06-600.webp",
-    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/boga-lake-bandarban/06-1200.webp",
-    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/boga-lake-bandarban/06-600.webp",
-    "credit": "Masum Ibn Musa",
-    "credit_url": "https://commons.wikimedia.org/wiki/File:Bat_in_the_tree_at_Boga_Lake,_Bangladesh.JPG",
-    "license": "CC BY-SA 4.0",
-    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Bat_in_the_tree_at_Boga_Lake%2C_Bangladesh.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "alt": "বগা লেক"
-   }
-  ]
- },
- {
-  "entry_id": "p000161",
-  "slug": "bogalake",
-  "district": "Bandarban",
-  "division": "Chattogram",
-  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
-  "photos": [
-   {
-    "image_no": 1,
-    "path_large": "places/bandarban/bogalake/01-1200.webp",
-    "path_thumb": "places/bandarban/bogalake/01-600.webp",
-    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/bogalake/01-1200.webp",
-    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/bogalake/01-600.webp",
     "credit": "Najmul Islam",
     "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%AE_%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE_(%E0%A6%AC%E0%A6%97%E0%A6%BE%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE),_%E0%A6%AC%E0%A6%97%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%95,_%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A8_%E0%A5%A4.jpg",
     "license": "CC BY-SA 4.0",
@@ -2221,17 +2188,20 @@
     "alt": "বগালেক"
    },
    {
-    "image_no": 2,
-    "path_large": "places/bandarban/bogalake/02-1200.webp",
-    "path_thumb": "places/bandarban/bogalake/02-600.webp",
-    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/bogalake/02-1200.webp",
-    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/bogalake/02-600.webp",
+    "image_no": 6,
+    "path_large": "places/bandarban/boga-lake-bandarban/06-1200.webp",
+    "path_thumb": "places/bandarban/boga-lake-bandarban/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/boga-lake-bandarban/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/boga-lake-bandarban/06-600.webp",
     "credit": "Biplob Rahman",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Bogalake-_Bandarban-_Biplob_Rahman.jpg",
     "license": "CC BY 2.5",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Bogalake-_Bandarban-_Biplob_Rahman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "বগালেক"
    }
+  ],
+  "aliases": [
+   "bogalake"
   ]
  },
  {
@@ -9014,7 +8984,34 @@
     "license": "Public domain",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Mohammad_Abdul_Hamid_at_Bangabandhu_Military_Museum_Dhaka_2022-07-30_%28PID-0021938%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "বঙ্গবন্ধু সামরিক জাদুঘর ঢাকা"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/dhaka/bangabandhu-military-museum-dhaka/05-1200.webp",
+    "path_thumb": "places/dhaka/bangabandhu-military-museum-dhaka/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangabandhu-military-museum-dhaka/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangabandhu-military-museum-dhaka/05-600.webp",
+    "credit": "Niasoh",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Star_Cineplex_Hall,_Military_Museum,_Dhaka.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Star_Cineplex_Hall%2C_Military_Museum%2C_Dhaka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "বাংলাদেশ সামরিক যাদুঘর"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/dhaka/bangabandhu-military-museum-dhaka/06-1200.webp",
+    "path_thumb": "places/dhaka/bangabandhu-military-museum-dhaka/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangabandhu-military-museum-dhaka/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangabandhu-military-museum-dhaka/06-600.webp",
+    "credit": "MdsShakil",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangabandhu_Military_Museum_21.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Bangabandhu_Military_Museum_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "বাংলাদেশ সামরিক যাদুঘর"
    }
+  ],
+  "aliases": [
+   "bangladesh-military-museum-dhaka"
   ]
  },
  {
@@ -9239,39 +9236,6 @@
     "license": "CC BY-SA 4.0",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Bangladesh_Folk_Art_%26_Craft_Foundation%2C_Narayanganj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": ""
-   }
-  ]
- },
- {
-  "entry_id": "p000958",
-  "slug": "bangladesh-military-museum-dhaka",
-  "district": "Dhaka",
-  "division": "Dhaka",
-  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
-  "photos": [
-   {
-    "image_no": 1,
-    "path_large": "places/dhaka/bangladesh-military-museum-dhaka/01-1200.webp",
-    "path_thumb": "places/dhaka/bangladesh-military-museum-dhaka/01-600.webp",
-    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-military-museum-dhaka/01-1200.webp",
-    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-military-museum-dhaka/01-600.webp",
-    "credit": "Niasoh",
-    "credit_url": "https://commons.wikimedia.org/wiki/File:Star_Cineplex_Hall,_Military_Museum,_Dhaka.jpg",
-    "license": "CC BY-SA 4.0",
-    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Star_Cineplex_Hall%2C_Military_Museum%2C_Dhaka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "alt": "বাংলাদেশ সামরিক যাদুঘর"
-   },
-   {
-    "image_no": 2,
-    "path_large": "places/dhaka/bangladesh-military-museum-dhaka/02-1200.webp",
-    "path_thumb": "places/dhaka/bangladesh-military-museum-dhaka/02-600.webp",
-    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-military-museum-dhaka/02-1200.webp",
-    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-military-museum-dhaka/02-600.webp",
-    "credit": "MdsShakil",
-    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangabandhu_Military_Museum_21.jpg",
-    "license": "CC BY-SA 4.0",
-    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Bangabandhu_Military_Museum_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "alt": "বাংলাদেশ সামরিক যাদুঘর"
    }
   ]
  },
@@ -13318,9 +13282,9 @@
     "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-kishoreganj/05-1200.webp",
     "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-kishoreganj/05-600.webp",
     "credit": "Frameofashik",
-    "credit_url": "https://commons.wikimedia.org/wiki/File:Nikli_Haor_67.jpg",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Nikli_Haor_14.jpg",
     "license": "CC BY-SA 4.0",
-    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Nikli_Haor_67.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Nikli_Haor_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "নিকলী হাওর"
    },
    {
@@ -13329,45 +13293,15 @@
     "path_thumb": "places/kishoreganj/nikli-haor-kishoreganj/06-600.webp",
     "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-kishoreganj/06-1200.webp",
     "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-kishoreganj/06-600.webp",
-    "credit": "Frameofashik",
-    "credit_url": "https://commons.wikimedia.org/wiki/File:Nikli_Haor_32.jpg",
-    "license": "CC BY-SA 4.0",
-    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Nikli_Haor_32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "alt": "নিকলী হাওর"
-   }
-  ]
- },
- {
-  "entry_id": "p000020",
-  "slug": "nikli-haor-ttyjw",
-  "district": "Kishoreganj",
-  "division": "Dhaka",
-  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
-  "photos": [
-   {
-    "image_no": 1,
-    "path_large": "places/kishoreganj/nikli-haor-ttyjw/01-1200.webp",
-    "path_thumb": "places/kishoreganj/nikli-haor-ttyjw/01-600.webp",
-    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-ttyjw/01-1200.webp",
-    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-ttyjw/01-600.webp",
-    "credit": "Frameofashik",
-    "credit_url": "https://commons.wikimedia.org/wiki/File:Nikli_Haor_14.jpg",
-    "license": "CC BY-SA 4.0",
-    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Nikli_Haor_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "alt": "নিকলী হাওর"
-   },
-   {
-    "image_no": 2,
-    "path_large": "places/kishoreganj/nikli-haor-ttyjw/02-1200.webp",
-    "path_thumb": "places/kishoreganj/nikli-haor-ttyjw/02-600.webp",
-    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-ttyjw/02-1200.webp",
-    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/nikli-haor-ttyjw/02-600.webp",
     "credit": "Nafis Fuad Ayon",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Nikli_Haor_Ayon_1.jpg",
     "license": "CC BY-SA 4.0",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Nikli_Haor_Ayon_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "নিকলী হাওর"
    }
+  ],
+  "aliases": [
+   "nikli-haor-ttyjw"
   ]
  },
  {

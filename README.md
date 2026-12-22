@@ -10,21 +10,21 @@ or service that needs place and hotel photos with stable URLs.
 
 Last updated: 2026-12-22
 
-- **Total photos:** 1890
-- **Entries with photos:** 621 of 4102
-- **Places:** 534 entries, 1708 photos
+- **Total photos:** 1886
+- **Entries with photos:** 618 of 4102
+- **Places:** 531 entries, 1704 photos
 - **Hotels:** 87 entries, 182 photos
-- **Photos per entry:** 0 photos: 3481 entries, 1 photos: 242 entries, 2 photos: 95 entries, 3 photos: 37 entries, 4 photos: 41 entries, 5 photos: 53 entries, 6 photos: 153 entries
-- **Unique source photos:** 1872
-- **Wikimedia Commons photos:** 1890 (author credit recorded for 1884 photos)
+- **Photos per entry:** 0 photos: 3484 entries, 1 photos: 242 entries, 2 photos: 92 entries, 3 photos: 37 entries, 4 photos: 40 entries, 5 photos: 53 entries, 6 photos: 154 entries
+- **Unique source photos:** 1868
+- **Wikimedia Commons photos:** 1886 (author credit recorded for 1880 photos)
 
 | Repository | Entries | Photos |
 |---|---:|---:|
 | [Royal-Travel-Guide-Photos-Barishal](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal) | 34 | 79 |
 | [Royal-Travel-Guide-Photos-Chattogram-Hotel](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel) | 27 | 58 |
-| [Royal-Travel-Guide-Photos-Chattogram-Place](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place) | 144 | 471 |
+| [Royal-Travel-Guide-Photos-Chattogram-Place](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place) | 143 | 469 |
 | [Royal-Travel-Guide-Photos-Dhaka-Hotel](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel) | 24 | 59 |
-| [Royal-Travel-Guide-Photos-Dhaka-Place](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place) | 157 | 539 |
+| [Royal-Travel-Guide-Photos-Dhaka-Place](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place) | 155 | 537 |
 | [Royal-Travel-Guide-Photos-Khulna](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna) | 65 | 172 |
 | [Royal-Travel-Guide-Photos-Mymensingh](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh) | 23 | 59 |
 | [Royal-Travel-Guide-Photos-Rajshahi](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi) | 66 | 205 |

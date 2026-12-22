@@ -1,11 +1,11 @@
 {
  "last_updated": "2026-12-22",
- "total_photos": 1890,
- "total_entries_covered": 621,
- "unique_entries_after_dedupe": 4084,
- "unique_entries_covered_after_dedupe": 619,
- "duplicate_groups_merged": 17,
- "duplicate_entries_merged": 18,
+ "total_photos": 1886,
+ "total_entries_covered": 618,
+ "unique_entries_after_dedupe": 4068,
+ "unique_entries_covered_after_dedupe": 616,
+ "duplicate_groups_merged": 30,
+ "duplicate_entries_merged": 34,
  "duplicates_review": [
   {
    "type": "hotels",
@@ -134,8 +134,8 @@
  ],
  "total_entries_in_library_index": 4102,
  "places": {
-  "entries_with_photos": 534,
-  "photos": 1708,
+  "entries_with_photos": 531,
+  "photos": 1704,
   "total_place_entries": 1725
  },
  "hotels": {
@@ -144,13 +144,13 @@
   "total_hotel_entries": 2377
  },
  "entries_by_photo_count": {
-  "0": 3481,
+  "0": 3484,
   "1": 242,
-  "2": 95,
+  "2": 92,
   "3": 37,
-  "4": 41,
+  "4": 40,
   "5": 53,
-  "6": 153
+  "6": 154
  },
  "per_repo": {
   "Royal-Travel-Guide-Photos-Barishal": {
@@ -162,16 +162,16 @@
    "entries": 27
   },
   "Royal-Travel-Guide-Photos-Chattogram-Place": {
-   "photos": 471,
-   "entries": 144
+   "photos": 469,
+   "entries": 143
   },
   "Royal-Travel-Guide-Photos-Dhaka-Hotel": {
    "photos": 59,
    "entries": 24
   },
   "Royal-Travel-Guide-Photos-Dhaka-Place": {
-   "photos": 539,
-   "entries": 157
+   "photos": 537,
+   "entries": 155
   },
   "Royal-Travel-Guide-Photos-Khulna": {
    "photos": 172,
@@ -194,8 +194,117 @@
    "entries": 48
   }
  },
- "unique_source_photos": 1872,
- "wikimedia_commons_photos": 1890,
- "photos_with_license": 1890,
- "photos_with_author_credit": 1884
+ "unique_source_photos": 1868,
+ "wikimedia_commons_photos": 1886,
+ "photos_with_license": 1886,
+ "photos_with_author_credit": 1880,
+ "duplicates_merged": [
+  {
+   "canonical": "dusai-resort-spa-moulvibazar",
+   "type": "hotels",
+   "aliases": [
+    "dusai-resort"
+   ],
+   "evidence": "same name/district, cross-type"
+  },
+  {
+   "canonical": "tea-resort-museum-bangladesh-tea-board-moulvibazar",
+   "type": "hotels",
+   "aliases": [
+    "sreemangal-tea-resort-museum-moulvibazar",
+    "tea-museum-moulvibazar"
+   ],
+   "evidence": "Tea Board resort+museum Sreemangal; tea-museum phone = tea-resort phone +8801712071502"
+  },
+  {
+   "canonical": "boga-lake-eco-cottage-bandarban",
+   "type": "hotels",
+   "aliases": [
+    "boga-lake-cottge-bandarban",
+    "boga-lake-cottage-bandarban"
+   ],
+   "evidence": "spelling variants, same cottage"
+  },
+  {
+   "canonical": "boga-lake-bandarban",
+   "type": "places",
+   "aliases": [
+    "bogalake"
+   ],
+   "evidence": "same lake, Bandarban"
+  },
+  {
+   "canonical": "jamuna-resort-bhuapur-tangail",
+   "type": "hotels",
+   "aliases": [
+    "jamuna-resort-sirajganj-sirajganj"
+   ],
+   "evidence": "Jamuna Bridge east bank Bhuapur; Sirajganj-named entry district=Tangail in inventory"
+  },
+  {
+   "canonical": "urmee-guest-house-cox-s-bazar",
+   "type": "hotels",
+   "aliases": [
+    "urmee-guest-house-cox-s-bazar-2"
+   ],
+   "evidence": "same name/district -2 duplicate"
+  },
+  {
+   "canonical": "padma-resort-louhajang-munshiganj",
+   "type": "hotels",
+   "aliases": [
+    "padma-resort-munshiganj-munshiganj",
+    "padma-resort"
+   ],
+   "evidence": "same phone +8801625788920, Louhajang Munshiganj"
+  },
+  {
+   "canonical": "hapong-tong-cottage-rangamati",
+   "type": "hotels",
+   "aliases": [
+    "hapang-tong-cottage-rangamati"
+   ],
+   "evidence": "same phone +8801875999678, spelling variant"
+  },
+  {
+   "canonical": "bangabandhu-military-museum-dhaka",
+   "type": "places",
+   "aliases": [
+    "bangladesh-military-museum-dhaka"
+   ],
+   "evidence": "same museum, Dhaka"
+  },
+  {
+   "canonical": "nikli-haor-kishoreganj",
+   "type": "places",
+   "aliases": [
+    "nikli-haor-ttyjw"
+   ],
+   "evidence": "same haor, Kishoreganj"
+  },
+  {
+   "canonical": "hotel-prime-international-thakurgaon",
+   "type": "hotels",
+   "aliases": [
+    "hotel-prime-thakurgaon-thakurgaon"
+   ],
+   "evidence": "same phone per S, Thakurgaon"
+  },
+  {
+   "canonical": "hotel-prince-chandpur",
+   "type": "hotels",
+   "aliases": [
+    "hotel-prince-chandpur-2"
+   ],
+   "evidence": "same name/district -2 duplicate"
+  },
+  {
+   "canonical": "hotel-moon-international-dhaka",
+   "type": "hotels",
+   "aliases": [
+    "hotel-moon-dhaka"
+   ],
+   "evidence": "same phone per S, Motijheel Dhaka"
+  }
+ ]
 }
