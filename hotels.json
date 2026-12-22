@@ -18,7 +18,10 @@
     "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Char_Kukri-Mukri_Wildlife_Sanctuary.jpg/1280px-Char_Kukri-Mukri_Wildlife_Sanctuary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": 21.915,
+  "longitude": 90.685,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002616",
@@ -39,7 +42,10 @@
     "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%E0%A6%86%E0%A6%9F%E0%A6%98%E0%A6%B0-%E0%A6%95%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8%E0%A6%BE.JPG/1280px-%E0%A6%86%E0%A6%9F%E0%A6%98%E0%A6%B0-%E0%A6%95%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8%E0%A6%BE.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": 22.752,
+  "longitude": 90.115,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002982",
@@ -120,7 +126,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Guest_House%2C_Chittagong_Boat_Club_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": 22.265113,
+  "longitude": 91.82946,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h001840",
@@ -189,7 +198,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Hotel_Agrabad_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "হোটেল আগ্রাবাদ চট্টগ্রাম"
    }
-  ]
+  ],
+  "latitude": 22.3255,
+  "longitude": 91.8125,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h003209",
@@ -210,7 +222,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Hotel_Agrabad_%2805%29.jpg",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": 22.326891,
+  "longitude": 91.816381,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h003233",
@@ -231,7 +246,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Hotel_Hillton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": 22.190523,
+  "longitude": 92.214975,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002483",
@@ -252,7 +270,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Hotel_nurjahan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "হোটেল নূরজাহান কুমিল্লা"
    }
-  ]
+  ],
+  "latitude": 23.415,
+  "longitude": 91.178,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h001745",
@@ -333,7 +354,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A7%87%E0%A6%87%E0%A6%A1_%E0%A6%AC%E0%A6%BF%E0%A6%9A_%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F%2C_%E0%A6%95%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%28%E0%A7%AC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "মারমেইড বিচ রিসোর্ট"
    }
-  ]
+  ],
+  "latitude": 21.3412,
+  "longitude": 92.0255,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h001762",
@@ -402,7 +426,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Nilgiri_Hill_Resort%2C_Bandarban-Thanchi_Road%2C_Bandarban.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "নীলগিরি হিল রিসোর্ট"
    }
-  ]
+  ],
+  "latitude": 21.942,
+  "longitude": 92.325,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002712",
@@ -471,7 +498,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Radisson_Blu_Hotel%2C_Chattogram_Bay_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": null,
+  "longitude": null,
+  "coords_source": null
  },
  {
   "entry_id": "h001726",
@@ -552,7 +582,10 @@
     "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Sairu_Hill_Resort%2C_Bandarban_%282Q7A0858%29.jpg/1280px-Sairu_Hill_Resort%2C_Bandarban_%282Q7A0858%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": 22.0833,
+  "longitude": 92.2167,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h001896",
@@ -633,7 +666,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bhawal_Resort_%26_Spa_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "ভাওয়াল রিসোর্ট অ্যান্ড স্পা"
    }
-  ]
+  ],
+  "latitude": 24.089,
+  "longitude": 90.412,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002363",
@@ -666,7 +702,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Dhaka_Regency.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "ঢাকা রিজেন্সি হোটেল অ্যান্ড রিসোর্ট"
    }
-  ]
+  ],
+  "latitude": 23.8293,
+  "longitude": 90.4208,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h001733",
@@ -747,7 +786,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Dream_Square_Resort_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "ড্রিম স্কয়ার রিসোর্ট"
    }
-  ]
+  ],
+  "latitude": 24.238,
+  "longitude": 90.421,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h001871",
@@ -828,7 +870,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Roads_behind_Faridpur_Circuit_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "ফরিদপুর সার্কিট হাউস"
    }
-  ]
+  ],
+  "latitude": 23.604,
+  "longitude": 89.837,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h003142",
@@ -849,7 +894,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Ichamoti%2C_gulshan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "ইছামতি"
    }
-  ]
+  ],
+  "latitude": 23.856171,
+  "longitude": 90.35671,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002353",
@@ -930,7 +978,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Intercontinental_Hotel_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "ইন্টারকন্টিনেন্টাল ঢাকা"
    }
-  ]
+  ],
+  "latitude": 23.742,
+  "longitude": 90.398,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002356",
@@ -999,7 +1050,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Le_Meridien_Dhaka_%2826546302603%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "লা মেরিডিয়ান ঢাকা"
    }
-  ]
+  ],
+  "latitude": 23.8295,
+  "longitude": 90.4185,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002913",
@@ -1032,7 +1086,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Officers%27_Club%2C_Dhaka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": 23.868129,
+  "longitude": 90.268265,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002354",
@@ -1113,7 +1170,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Pan_Pacific_Sonargaon%2C_Dhaka_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "প্যান প্যাসিফিক সোনারগাঁও ঢাকা"
    }
-  ]
+  ],
+  "latitude": 23.7495,
+  "longitude": 90.3942,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002355",
@@ -1194,7 +1254,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Radisson_blu_hotel%2C_Dhaka_Bangladesh_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "রেডিসন ব্লু ঢাকা ওয়াটার গার্ডেন"
    }
-  ]
+  ],
+  "latitude": 23.8185,
+  "longitude": 90.4075,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002362",
@@ -1239,7 +1302,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/In_front_of_Sheraton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "শেরাটন ঢাকা"
    }
-  ]
+  ],
+  "latitude": 23.7937,
+  "longitude": 90.4048,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002352",
@@ -1308,7 +1374,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/The_Westin%2Cgulshan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "দ্য ওয়েস্টিন ঢাকা"
    }
-  ]
+  ],
+  "latitude": 23.7937,
+  "longitude": 90.4137,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002342",
@@ -1353,7 +1422,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Bagerhat_Circuit_House1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "বাগেরহাট সার্কিট হাউস"
    }
-  ]
+  ],
+  "latitude": 22.6625,
+  "longitude": 89.7845,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002006",
@@ -1422,7 +1494,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Kushtia_Circuit_House_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "কুষ্টিয়া সার্কিট হাউস"
    }
-  ]
+  ],
+  "latitude": 23.901,
+  "longitude": 89.119,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002843",
@@ -1467,7 +1542,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Shohag_Guest_House_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": 23.769563,
+  "longitude": 88.635434,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h003878",
@@ -1512,7 +1590,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Road_in_front_of_Netrokona_Circuit_House_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "সার্কিট হাউস"
    }
-  ]
+  ],
+  "latitude": null,
+  "longitude": null,
+  "coords_source": null
  },
  {
   "entry_id": "h004070",
@@ -1533,7 +1614,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Bogra_Parjatan_Motel_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": 24.815068,
+  "longitude": 89.379225,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002241",
@@ -1554,7 +1638,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Rajshahi_Circuit_House%2C_Rajshahi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "রাজশাহী সার্কিট হাউস"
    }
-  ]
+  ],
+  "latitude": 24.365,
+  "longitude": 88.589,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002140",
@@ -1575,7 +1662,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Uttara_Gonobhaban_01-Porag61.jpg/1280px-Uttara_Gonobhaban_01-Porag61.jpg",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": 24.435,
+  "longitude": 88.982,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002327",
@@ -1596,7 +1686,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Circuit_house%2C_Thakurgaon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "ঠাকুরগাঁও সার্কিট হাউস"
    }
-  ]
+  ],
+  "latitude": 26.0395,
+  "longitude": 88.4675,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h001736",
@@ -1641,7 +1734,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Grand_Sultan_5_Star_Hotel%2C_Srimongol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "গ্র্যান্ড সুলতান টি রিসোর্ট অ্যান্ড গলফ"
    }
-  ]
+  ],
+  "latitude": 24.2885,
+  "longitude": 91.7385,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002298",
@@ -1686,7 +1782,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Parjatan_Motel_Sylhet_Bangladesh_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "পর্যটন মোটেল সিলেট"
    }
-  ]
+  ],
+  "latitude": 24.915,
+  "longitude": 91.8695,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002290",
@@ -1707,7 +1806,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Rose_View_Hotel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "রোজ ভিউ হোটেল সিলেট"
    }
-  ]
+  ],
+  "latitude": 24.892,
+  "longitude": 91.8865,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h003862",
@@ -1764,7 +1866,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Sylhet_Circuit_House_in_2021.03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "সিলেট সার্কিট হাউজ"
    }
-  ]
+  ],
+  "latitude": 24.889121,
+  "longitude": 91.86872,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h001727",
@@ -1821,7 +1926,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Amjhupi-Nilkuthi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "আমঝুপি নীলকুঠি রেস্ট হাউস মেহেরপুর"
    }
-  ]
+  ],
+  "latitude": 23.745,
+  "longitude": 88.675,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h003811",
@@ -1842,7 +1950,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Banabash_Eco_Village.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "বনবাস"
    }
-  ]
+  ],
+  "latitude": null,
+  "longitude": null,
+  "coords_source": null
  },
  {
   "entry_id": "h002655",
@@ -1863,7 +1974,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/BRAC_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": 23.779789,
+  "longitude": 90.410141,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002658",
@@ -1908,7 +2022,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Chittagong_Circuit_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": 22.348617,
+  "longitude": 91.824632,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h003507",
@@ -1929,7 +2046,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Circuit_house.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": 24.889118,
+  "longitude": 91.86872,
+  "coords_source": "openstreetmap"
  },
  {
   "entry_id": "h001823",
@@ -1950,7 +2070,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Circuit_House%2C_Comilla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "কুমিল্লা সার্কিট হাউস"
    }
-  ]
+  ],
+  "latitude": 23.465,
+  "longitude": 91.179,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h003564",
@@ -1971,7 +2094,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Martyr_Dr._Shamsuddin_Ahmed_Student_Hostel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": 24.90087,
+  "longitude": 91.86412,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h001734",
@@ -1992,7 +2118,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/%E0%A6%8F%E0%A6%B2%E0%A7%87%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE_%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F_%E0%A6%9F%E0%A6%BE%E0%A6%82%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2_Elenga_Resort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "এলেঙ্গা রিসোর্ট টাঙ্গাইল"
    }
-  ]
+  ],
+  "latitude": 24.335,
+  "longitude": 89.925,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h001956",
@@ -2013,7 +2142,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Dhanshiri_Rest_House%2C_Jhalokati.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "হোটেল ধানসিঁড়ি ঝালকাঠি"
    }
-  ]
+  ],
+  "latitude": 22.645,
+  "longitude": 90.195,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h001781",
@@ -2046,7 +2178,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Hotel_Naz_Garden_%2827366484554%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "হোটেল নাজ গার্ডেন বগুড়া"
    }
-  ]
+  ],
+  "latitude": 24.832,
+  "longitude": 89.375,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002388",
@@ -2079,7 +2214,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Hotel_Sea_Place_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "হোটেল সি প্যালেস কক্সবাজার"
    }
-  ]
+  ],
+  "latitude": 21.425,
+  "longitude": 91.981,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002297",
@@ -2100,7 +2238,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Hotel_Supreme%2C_Sylhet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "হোটেল সুপ্রিম সিলেট"
    }
-  ]
+  ],
+  "latitude": 24.8935,
+  "longitude": 91.881,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h004072",
@@ -2121,7 +2262,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Long_Beach_Hotel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": 21.425657,
+  "longitude": 91.978388,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h003855",
@@ -2142,7 +2286,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Luis_Village_Resort_%26_Park_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": 24.897899,
+  "longitude": 89.948465,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h003803",
@@ -2163,7 +2310,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Mangrove_Valley_Sundarban_Eco_Resort_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "ম্যানগ্রোভ ভ্যালি – সুন্দরবন ইকো রিসোর্ট"
    }
-  ]
+  ],
+  "latitude": null,
+  "longitude": null,
+  "coords_source": null
  },
  {
   "entry_id": "h003860",
@@ -2208,7 +2358,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Momo_inn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": ""
    }
-  ]
+  ],
+  "latitude": null,
+  "longitude": null,
+  "coords_source": null
  },
  {
   "entry_id": "h002235",
@@ -2229,7 +2382,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Parjatan_Motel%2C_Rajshahi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "পর্যটন মোটেল রাজশাহী"
    }
-  ]
+  ],
+  "latitude": 24.364,
+  "longitude": 88.585,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h001838",
@@ -2250,7 +2406,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Radisson_Blu_Chittagong_Bay_View_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "রেডিসন ব্লু চট্টগ্রাম বে ভিউ"
    }
-  ]
+  ],
+  "latitude": 22.3485,
+  "longitude": 91.8215,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002621",
@@ -2295,7 +2454,10 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Runmoy%2C_Sajek_Valley_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "রুনময় রিসোর্ট সাজেক রাঙামাটি"
    }
-  ]
+  ],
+  "latitude": 23.391,
+  "longitude": 92.298,
+  "coords_source": "rafintours-schema"
  },
  {
   "entry_id": "h002345",
@@ -2364,6 +2526,9 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Seagull_Hotel_Cox%27s_Bazar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "সীগাল হোটেল কক্সবাজার"
    }
-  ]
+  ],
+  "latitude": 21.4255,
+  "longitude": 91.9772,
+  "coords_source": "rafintours-schema"
  }
 ]

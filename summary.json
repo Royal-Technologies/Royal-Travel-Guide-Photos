@@ -3838,5 +3838,34 @@
   "Narsingdi": 1,
   "Natore": 1,
   "Nilphamari": 1
- }
+ },
+ "coordinates": {
+  "places": {
+   "total_entries": 2031,
+   "with_coordinates": 1831,
+   "without_coordinates": 200,
+   "by_source": {
+    "rafintours-rtg-api": 1719,
+    "wikipedia-en": 95,
+    "rafintours-schema": 5,
+    "openstreetmap": 10,
+    "wikipedia-bn": 2
+   }
+  },
+  "hotels": {
+   "total_entries": 2377,
+   "with_coordinates": 2058,
+   "without_coordinates": 319,
+   "by_source": {
+    "rafintours-schema": 2034,
+    "openstreetmap": 24
+   }
+  }
+ },
+ "dataset_files": [
+  "all-places.json",
+  "all-hotels.json",
+  "all-places.csv",
+  "all-hotels.csv"
+ ]
 }

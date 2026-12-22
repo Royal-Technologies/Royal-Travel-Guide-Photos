@@ -33,8 +33,28 @@ Last updated: 2026-12-22
 
 Machine-readable index files in this repository: `manifest.json` /
 `manifest.csv` (every photo), `places.json` (place entries with their
-photos), `hotels.json` (hotel entries with their photos) and
-`summary.json` (the numbers above).
+photos and coordinates), `hotels.json` (hotel entries with their
+photos and coordinates), `all-places.json` / `all-hotels.json`
+(every place and hotel with name, district and coordinates, photo
+or not) and `summary.json` (the numbers above).
+
+## Place and hotel dataset (names, coordinates, photos)
+
+`all-places.json` / `all-places.csv` and `all-hotels.json` /
+`all-hotels.csv` list **every** entry in the library index — all
+2031 tourist places and 2377 hotels,
+including entries that have no photo yet. Each record carries the
+English and Bengali name, slug, district, division, `latitude`,
+`longitude`, `coords_source`, `photo_count` and duplicate `aliases`.
+
+Coordinate coverage: places 1831/2031,
+hotels 2058/2377.
+Coordinates come from the Royal Travel Guide site data, with
+OpenStreetMap/Wikidata used only where the site had none; entries
+whose coordinates could not be verified have `null` latitude and
+longitude rather than a guessed location. `places.json` and
+`hotels.json` (entries with photos) carry the same `latitude`,
+`longitude` and `coords_source` fields.
 
 ## How this library is organized
 
