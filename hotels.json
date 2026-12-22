@@ -140,6 +140,54 @@
     "license": "CC BY-SA 4.0",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Hotel_Agrabad_%2805%29.jpg",
     "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "hotels/chattogram/hotel-agrabad-chattogram-chattogram/02-1200.webp",
+    "path_thumb": "hotels/chattogram/hotel-agrabad-chattogram-chattogram/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/hotel-agrabad-chattogram-chattogram/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/hotel-agrabad-chattogram-chattogram/02-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_Agrabad_(04).jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Hotel_Agrabad_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "হোটেল আগ্রাবাদ চট্টগ্রাম"
+   },
+   {
+    "image_no": 3,
+    "path_large": "hotels/chattogram/hotel-agrabad-chattogram-chattogram/03-1200.webp",
+    "path_thumb": "hotels/chattogram/hotel-agrabad-chattogram-chattogram/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/hotel-agrabad-chattogram-chattogram/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/hotel-agrabad-chattogram-chattogram/03-600.webp",
+    "credit": "Tanvir87bd",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Agrabad_hotel.JPG",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Agrabad_hotel.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "হোটেল আগ্রাবাদ চট্টগ্রাম"
+   },
+   {
+    "image_no": 4,
+    "path_large": "hotels/chattogram/hotel-agrabad-chattogram-chattogram/04-1200.webp",
+    "path_thumb": "hotels/chattogram/hotel-agrabad-chattogram-chattogram/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/hotel-agrabad-chattogram-chattogram/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/hotel-agrabad-chattogram-chattogram/04-600.webp",
+    "credit": "Roy Upam",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_Agrabad_(01).jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Hotel_Agrabad_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "হোটেল আগ্রাবাদ চট্টগ্রাম"
+   },
+   {
+    "image_no": 5,
+    "path_large": "hotels/chattogram/hotel-agrabad-chattogram-chattogram/05-1200.webp",
+    "path_thumb": "hotels/chattogram/hotel-agrabad-chattogram-chattogram/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/hotel-agrabad-chattogram-chattogram/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/hotel-agrabad-chattogram-chattogram/05-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_Agrabad_(03).jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Hotel_Agrabad_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "হোটেল আগ্রাবাদ চট্টগ্রাম"
    }
   ]
  },
@@ -341,6 +389,18 @@
     "license": "CC BY-SA 4.0",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Nilgiri_Hill_Resort%2C_Nilgiri%2C_Bandarban_%289812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "নীলগিরি হিল রিসোর্ট"
+   },
+   {
+    "image_no": 5,
+    "path_large": "hotels/bandarban/nilgiri-hill-resort-bandarban/05-1200.webp",
+    "path_thumb": "hotels/bandarban/nilgiri-hill-resort-bandarban/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/bandarban/nilgiri-hill-resort-bandarban/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/bandarban/nilgiri-hill-resort-bandarban/05-600.webp",
+    "credit": "Minhas Kamal",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Nilgiri_Hill_Resort,_Bandarban-Thanchi_Road,_Bandarban.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Nilgiri_Hill_Resort%2C_Bandarban-Thanchi_Road%2C_Bandarban.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "নীলগিরি হিল রিসোর্ট"
    }
   ]
  },
@@ -512,6 +572,66 @@
     "license": "CC BY-SA 4.0",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Bhawal_Resort_%26_Spa_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "ভাওয়াল রিসোর্ট অ্যান্ড স্পা"
+   },
+   {
+    "image_no": 2,
+    "path_large": "hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/02-1200.webp",
+    "path_thumb": "hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/02-600.webp",
+    "credit": "Nurunnaby Chowdhury (Hasive)",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhawal_Resort_%26_Spa_(1).jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Bhawal_Resort_%26_Spa_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "ভাওয়াল রিসোর্ট অ্যান্ড স্পা"
+   },
+   {
+    "image_no": 3,
+    "path_large": "hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/03-1200.webp",
+    "path_thumb": "hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/03-600.webp",
+    "credit": "Nurunnaby Chowdhury (Hasive)",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhawal_Resort_%26_Spa_(10).jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Bhawal_Resort_%26_Spa_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "ভাওয়াল রিসোর্ট অ্যান্ড স্পা"
+   },
+   {
+    "image_no": 4,
+    "path_large": "hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/04-1200.webp",
+    "path_thumb": "hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/04-600.webp",
+    "credit": "Nurunnaby Chowdhury (Hasive)",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhawal_Resort_%26_Spa_(11).jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Bhawal_Resort_%26_Spa_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "ভাওয়াল রিসোর্ট অ্যান্ড স্পা"
+   },
+   {
+    "image_no": 5,
+    "path_large": "hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/05-1200.webp",
+    "path_thumb": "hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/05-600.webp",
+    "credit": "Nurunnaby Chowdhury (Hasive)",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhawal_Resort_%26_Spa_(12).jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Bhawal_Resort_%26_Spa_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "ভাওয়াল রিসোর্ট অ্যান্ড স্পা"
+   },
+   {
+    "image_no": 6,
+    "path_large": "hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/06-1200.webp",
+    "path_thumb": "hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/gazipur/bhawal-resort-spa-gazipur-gazipur/06-600.webp",
+    "credit": "Nurunnaby Chowdhury (Hasive)",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhawal_Resort_%26_Spa_(13).jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bhawal_Resort_%26_Spa_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "ভাওয়াল রিসোর্ট অ্যান্ড স্পা"
    }
   ]
  },
@@ -613,6 +733,18 @@
     "credit_url": "https://commons.wikimedia.org/wiki/File:Recreation_Dream_Square_Resort_Gazipur_WikiConference_Bangladesh_2024_Mayeenul_Islam_20241117_011928207.jpg",
     "license": "CC BY-SA 4.0",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Recreation_Dream_Square_Resort_Gazipur_WikiConference_Bangladesh_2024_Mayeenul_Islam_20241117_011928207.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "ড্রিম স্কয়ার রিসোর্ট"
+   },
+   {
+    "image_no": 6,
+    "path_large": "hotels/gazipur/dream-square-resort-gazipur/06-1200.webp",
+    "path_thumb": "hotels/gazipur/dream-square-resort-gazipur/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/gazipur/dream-square-resort-gazipur/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/gazipur/dream-square-resort-gazipur/06-600.webp",
+    "credit": "Borhan",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Dream_Square_Resort_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Dream_Square_Resort_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "ড্রিম স্কয়ার রিসোর্ট"
    }
   ]
@@ -749,6 +881,54 @@
     "license": "CC BY-SA 4.0",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Hotel_Intercontinental_sideview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "ইন্টারকন্টিনেন্টাল ঢাকা"
+   },
+   {
+    "image_no": 3,
+    "path_large": "hotels/dhaka/intercontinental-dhaka-dhaka-city/03-1200.webp",
+    "path_thumb": "hotels/dhaka/intercontinental-dhaka-dhaka-city/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/intercontinental-dhaka-dhaka-city/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/intercontinental-dhaka-dhaka-city/03-600.webp",
+    "credit": "Wasiul Bahar",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_Intercontinental_gate.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Hotel_Intercontinental_gate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "ইন্টারকন্টিনেন্টাল ঢাকা"
+   },
+   {
+    "image_no": 4,
+    "path_large": "hotels/dhaka/intercontinental-dhaka-dhaka-city/04-1200.webp",
+    "path_thumb": "hotels/dhaka/intercontinental-dhaka-dhaka-city/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/intercontinental-dhaka-dhaka-city/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/intercontinental-dhaka-dhaka-city/04-600.webp",
+    "credit": "Wasiul Bahar",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_Intercontinental.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Hotel_Intercontinental.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "ইন্টারকন্টিনেন্টাল ঢাকা"
+   },
+   {
+    "image_no": 5,
+    "path_large": "hotels/dhaka/intercontinental-dhaka-dhaka-city/05-1200.webp",
+    "path_thumb": "hotels/dhaka/intercontinental-dhaka-dhaka-city/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/intercontinental-dhaka-dhaka-city/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/intercontinental-dhaka-dhaka-city/05-600.webp",
+    "credit": "Wasiul Bahar",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Intercontinental_Hotel.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Intercontinental_Hotel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "ইন্টারকন্টিনেন্টাল ঢাকা"
+   },
+   {
+    "image_no": 6,
+    "path_large": "hotels/dhaka/intercontinental-dhaka-dhaka-city/06-1200.webp",
+    "path_thumb": "hotels/dhaka/intercontinental-dhaka-dhaka-city/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/intercontinental-dhaka-dhaka-city/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/intercontinental-dhaka-dhaka-city/06-600.webp",
+    "credit": "Wasiul Bahar",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Intercontinental_Hotel_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Intercontinental_Hotel_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "ইন্টারকন্টিনেন্টাল ঢাকা"
    }
   ]
  },
@@ -805,6 +985,18 @@
     "credit_url": "https://commons.wikimedia.org/wiki/File:Le_Meridien_Dhaka_(26546312813).jpg",
     "license": "CC BY 2.0",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Le_Meridien_Dhaka_%2826546312813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "লা মেরিডিয়ান ঢাকা"
+   },
+   {
+    "image_no": 5,
+    "path_large": "hotels/dhaka/le-meridien-dhaka-dhaka-city/05-1200.webp",
+    "path_thumb": "hotels/dhaka/le-meridien-dhaka-dhaka-city/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/le-meridien-dhaka-dhaka-city/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/le-meridien-dhaka-dhaka-city/05-600.webp",
+    "credit": "ASaber91",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Le_Meridien_Dhaka_(26546302603).jpg",
+    "license": "CC BY 2.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Le_Meridien_Dhaka_%2826546302603%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "লা মেরিডিয়ান ঢাকা"
    }
   ]
@@ -895,6 +1087,30 @@
     "credit_url": "https://commons.wikimedia.org/wiki/File:Pan_Pacific_Sonargaon,_Dhaka_16.jpg",
     "license": "CC BY-SA 4.0",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Pan_Pacific_Sonargaon%2C_Dhaka_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "প্যান প্যাসিফিক সোনারগাঁও ঢাকা"
+   },
+   {
+    "image_no": 5,
+    "path_large": "hotels/dhaka/pan-pacific-sonargaon-dhaka-dhaka-city/05-1200.webp",
+    "path_thumb": "hotels/dhaka/pan-pacific-sonargaon-dhaka-dhaka-city/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/pan-pacific-sonargaon-dhaka-dhaka-city/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/pan-pacific-sonargaon-dhaka-dhaka-city/05-600.webp",
+    "credit": "Asivechowdhury",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Pan_Pacific_Sonargaon,_Dhaka_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Pan_Pacific_Sonargaon%2C_Dhaka_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "প্যান প্যাসিফিক সোনারগাঁও ঢাকা"
+   },
+   {
+    "image_no": 6,
+    "path_large": "hotels/dhaka/pan-pacific-sonargaon-dhaka-dhaka-city/06-1200.webp",
+    "path_thumb": "hotels/dhaka/pan-pacific-sonargaon-dhaka-dhaka-city/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/pan-pacific-sonargaon-dhaka-dhaka-city/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/pan-pacific-sonargaon-dhaka-dhaka-city/06-600.webp",
+    "credit": "Asivechowdhury",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Pan_Pacific_Sonargaon,_Dhaka_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Pan_Pacific_Sonargaon%2C_Dhaka_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "প্যান প্যাসিফিক সোনারগাঁও ঢাকা"
    }
   ]
@@ -1010,6 +1226,18 @@
     "license": "CC BY-SA 4.0",
     "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Rajoshik_near_Dhaka_Sheraton-2.jpg/1280px-Rajoshik_near_Dhaka_Sheraton-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "alt": ""
+   },
+   {
+    "image_no": 3,
+    "path_large": "hotels/dhaka/sheraton-dhaka-dhaka/03-1200.webp",
+    "path_thumb": "hotels/dhaka/sheraton-dhaka-dhaka/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/sheraton-dhaka-dhaka/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/sheraton-dhaka-dhaka/03-600.webp",
+    "credit": "Aminurrahman",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:In_front_of_Sheraton.jpg",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/In_front_of_Sheraton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "শেরাটন ঢাকা"
    }
   ]
  },
@@ -1043,6 +1271,42 @@
     "license": "Public domain",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/The_Westin_Dhaka.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "alt": ""
+   },
+   {
+    "image_no": 3,
+    "path_large": "hotels/dhaka/the-westin-dhaka-dhaka-city/03-1200.webp",
+    "path_thumb": "hotels/dhaka/the-westin-dhaka-dhaka-city/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/the-westin-dhaka-dhaka-city/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/the-westin-dhaka-dhaka-city/03-600.webp",
+    "credit": "ASaber91",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Westin_Dhaka_(25426593190).jpg",
+    "license": "CC BY 2.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Westin_Dhaka_%2825426593190%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "দ্য ওয়েস্টিন ঢাকা"
+   },
+   {
+    "image_no": 4,
+    "path_large": "hotels/dhaka/the-westin-dhaka-dhaka-city/04-1200.webp",
+    "path_thumb": "hotels/dhaka/the-westin-dhaka-dhaka-city/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/the-westin-dhaka-dhaka-city/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/the-westin-dhaka-dhaka-city/04-600.webp",
+    "credit": "",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Westin-gulshan.jpg",
+    "license": "Public domain",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Westin-gulshan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "দ্য ওয়েস্টিন ঢাকা"
+   },
+   {
+    "image_no": 5,
+    "path_large": "hotels/dhaka/the-westin-dhaka-dhaka-city/05-1200.webp",
+    "path_thumb": "hotels/dhaka/the-westin-dhaka-dhaka-city/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/the-westin-dhaka-dhaka-city/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/the-westin-dhaka-dhaka-city/05-600.webp",
+    "credit": "Wasiul Bahar",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:The_Westin,gulshan.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/The_Westin%2Cgulshan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "দ্য ওয়েস্টিন ঢাকা"
    }
   ]
  },
@@ -1364,6 +1628,18 @@
     "license": "CC BY 2.0",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Grand_Sultan_Tea_Resort_%26_Golf_%2839947426244%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "গ্র্যান্ড সুলতান টি রিসোর্ট অ্যান্ড গলফ"
+   },
+   {
+    "image_no": 3,
+    "path_large": "hotels/moulvibazar/grand-sultan-tea-resort-golf-moulvibazar/03-1200.webp",
+    "path_thumb": "hotels/moulvibazar/grand-sultan-tea-resort-golf-moulvibazar/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/hotels/moulvibazar/grand-sultan-tea-resort-golf-moulvibazar/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/hotels/moulvibazar/grand-sultan-tea-resort-golf-moulvibazar/03-600.webp",
+    "credit": "Abu Sayeed",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Grand_Sultan_5_Star_Hotel,_Srimongol.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Grand_Sultan_5_Star_Hotel%2C_Srimongol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "গ্র্যান্ড সুলতান টি রিসোর্ট অ্যান্ড গলফ"
    }
   ]
  },
@@ -1487,6 +1763,606 @@
     "license": "CC BY-SA 4.0",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Sylhet_Circuit_House_in_2021.03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "alt": "সিলেট সার্কিট হাউজ"
+   }
+  ]
+ },
+ {
+  "entry_id": "h001727",
+  "slug": "amjhupi-nilkuthi-rest-house-meherpur",
+  "district": "Meherpur",
+  "division": "Khulna",
+  "repo": "Royal-Travel-Guide-Photos-Khulna",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/meherpur/amjhupi-nilkuthi-rest-house-meherpur/01-1200.webp",
+    "path_thumb": "hotels/meherpur/amjhupi-nilkuthi-rest-house-meherpur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/meherpur/amjhupi-nilkuthi-rest-house-meherpur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/meherpur/amjhupi-nilkuthi-rest-house-meherpur/01-600.webp",
+    "credit": "Ashikul Islam Anik",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Amjhupi_Nilkuthi_Meherpur.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Amjhupi_Nilkuthi_Meherpur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "আমঝুপি নীলকুঠি রেস্ট হাউস মেহেরপুর"
+   },
+   {
+    "image_no": 2,
+    "path_large": "hotels/meherpur/amjhupi-nilkuthi-rest-house-meherpur/02-1200.webp",
+    "path_thumb": "hotels/meherpur/amjhupi-nilkuthi-rest-house-meherpur/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/meherpur/amjhupi-nilkuthi-rest-house-meherpur/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/meherpur/amjhupi-nilkuthi-rest-house-meherpur/02-600.webp",
+    "credit": "Adroit.azim",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Amjhupi-Nilkuthi-147621602085350_garden.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Amjhupi-Nilkuthi-147621602085350_garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "আমঝুপি নীলকুঠি রেস্ট হাউস মেহেরপুর"
+   },
+   {
+    "image_no": 3,
+    "path_large": "hotels/meherpur/amjhupi-nilkuthi-rest-house-meherpur/03-1200.webp",
+    "path_thumb": "hotels/meherpur/amjhupi-nilkuthi-rest-house-meherpur/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/meherpur/amjhupi-nilkuthi-rest-house-meherpur/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/meherpur/amjhupi-nilkuthi-rest-house-meherpur/03-600.webp",
+    "credit": "Adroit.azim",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Amjhupi_NIlkuthi.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Amjhupi_NIlkuthi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "আমঝুপি নীলকুঠি রেস্ট হাউস মেহেরপুর"
+   },
+   {
+    "image_no": 4,
+    "path_large": "hotels/meherpur/amjhupi-nilkuthi-rest-house-meherpur/04-1200.webp",
+    "path_thumb": "hotels/meherpur/amjhupi-nilkuthi-rest-house-meherpur/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/meherpur/amjhupi-nilkuthi-rest-house-meherpur/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/meherpur/amjhupi-nilkuthi-rest-house-meherpur/04-600.webp",
+    "credit": "Adroit.azim",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Amjhupi-Nilkuthi.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Amjhupi-Nilkuthi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "আমঝুপি নীলকুঠি রেস্ট হাউস মেহেরপুর"
+   }
+  ]
+ },
+ {
+  "entry_id": "h003811",
+  "slug": "banabash-eco-village-khulna",
+  "district": "Khulna",
+  "division": "Khulna",
+  "repo": "Royal-Travel-Guide-Photos-Khulna",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/khulna/banabash-eco-village-khulna/01-1200.webp",
+    "path_thumb": "hotels/khulna/banabash-eco-village-khulna/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/khulna/banabash-eco-village-khulna/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/khulna/banabash-eco-village-khulna/01-600.webp",
+    "credit": "Banabash Eco Village",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Banabash_Eco_Village.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Banabash_Eco_Village.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "বনবাস"
+   }
+  ]
+ },
+ {
+  "entry_id": "h002655",
+  "slug": "brac-inn-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/dhaka/brac-inn-dhaka/01-1200.webp",
+    "path_thumb": "hotels/dhaka/brac-inn-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/brac-inn-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/brac-inn-dhaka/01-600.webp",
+    "credit": "Tipu1250",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:BRAC_.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/BRAC_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": ""
+   }
+  ]
+ },
+ {
+  "entry_id": "h002658",
+  "slug": "circuit-house-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/chattogram/circuit-house-chattogram/01-1200.webp",
+    "path_thumb": "hotels/chattogram/circuit-house-chattogram/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/circuit-house-chattogram/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/circuit-house-chattogram/01-600.webp",
+    "credit": "Owais Al Qarni",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Circuit_House,_Chittagong_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Circuit_House%2C_Chittagong_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "hotels/chattogram/circuit-house-chattogram/02-1200.webp",
+    "path_thumb": "hotels/chattogram/circuit-house-chattogram/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/circuit-house-chattogram/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/circuit-house-chattogram/02-600.webp",
+    "credit": "Owais Al Qarni",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Circuit_House,_Chittagong.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Circuit_House%2C_Chittagong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": ""
+   },
+   {
+    "image_no": 3,
+    "path_large": "hotels/chattogram/circuit-house-chattogram/03-1200.webp",
+    "path_thumb": "hotels/chattogram/circuit-house-chattogram/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/circuit-house-chattogram/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/circuit-house-chattogram/03-600.webp",
+    "credit": "Rifat.jm223",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Chittagong_Circuit_House.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Chittagong_Circuit_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": ""
+   }
+  ]
+ },
+ {
+  "entry_id": "h003507",
+  "slug": "circuit-house-complex-sylhet",
+  "district": "Sylhet",
+  "division": "Sylhet",
+  "repo": "Royal-Travel-Guide-Photos-Sylhet",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/sylhet/circuit-house-complex-sylhet/01-1200.webp",
+    "path_thumb": "hotels/sylhet/circuit-house-complex-sylhet/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/hotels/sylhet/circuit-house-complex-sylhet/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/hotels/sylhet/circuit-house-complex-sylhet/01-600.webp",
+    "credit": "Ahbab999",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Circuit_house.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Circuit_house.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": ""
+   }
+  ]
+ },
+ {
+  "entry_id": "h001823",
+  "slug": "cumilla-circuit-house-cumilla",
+  "district": "Cumilla",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/cumilla/cumilla-circuit-house-cumilla/01-1200.webp",
+    "path_thumb": "hotels/cumilla/cumilla-circuit-house-cumilla/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/cumilla/cumilla-circuit-house-cumilla/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/cumilla/cumilla-circuit-house-cumilla/01-600.webp",
+    "credit": "Nabilneazee",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Circuit_House,_Comilla.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Circuit_House%2C_Comilla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "কুমিল্লা সার্কিট হাউস"
+   }
+  ]
+ },
+ {
+  "entry_id": "h003564",
+  "slug": "dr-shamsuddin-ahmed-medical-hostel-sylhet",
+  "district": "Sylhet",
+  "division": "Sylhet",
+  "repo": "Royal-Travel-Guide-Photos-Sylhet",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/sylhet/dr-shamsuddin-ahmed-medical-hostel-sylhet/01-1200.webp",
+    "path_thumb": "hotels/sylhet/dr-shamsuddin-ahmed-medical-hostel-sylhet/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/hotels/sylhet/dr-shamsuddin-ahmed-medical-hostel-sylhet/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/hotels/sylhet/dr-shamsuddin-ahmed-medical-hostel-sylhet/01-600.webp",
+    "credit": "Sajibur",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Martyr_Dr._Shamsuddin_Ahmed_Student_Hostel.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Martyr_Dr._Shamsuddin_Ahmed_Student_Hostel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": ""
+   }
+  ]
+ },
+ {
+  "entry_id": "h001734",
+  "slug": "elenga-resort-tangail",
+  "district": "Tangail",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/tangail/elenga-resort-tangail/01-1200.webp",
+    "path_thumb": "hotels/tangail/elenga-resort-tangail/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/tangail/elenga-resort-tangail/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/tangail/elenga-resort-tangail/01-600.webp",
+    "credit": "আরিফুল ইসলাম",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%8F%E0%A6%B2%E0%A7%87%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE_%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F_%E0%A6%9F%E0%A6%BE%E0%A6%82%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2_Elenga_Resort.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/%E0%A6%8F%E0%A6%B2%E0%A7%87%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE_%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F_%E0%A6%9F%E0%A6%BE%E0%A6%82%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2_Elenga_Resort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "এলেঙ্গা রিসোর্ট টাঙ্গাইল"
+   }
+  ]
+ },
+ {
+  "entry_id": "h001956",
+  "slug": "hotel-dhanshiri-jhalokati",
+  "district": "Jhalokati",
+  "division": "Barishal",
+  "repo": "Royal-Travel-Guide-Photos-Barishal",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/jhalokati/hotel-dhanshiri-jhalokati/01-1200.webp",
+    "path_thumb": "hotels/jhalokati/hotel-dhanshiri-jhalokati/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/hotels/jhalokati/hotel-dhanshiri-jhalokati/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/hotels/jhalokati/hotel-dhanshiri-jhalokati/01-600.webp",
+    "credit": "Lonely Explorer",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Dhanshiri_Rest_House,_Jhalokati.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Dhanshiri_Rest_House%2C_Jhalokati.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "হোটেল ধানসিঁড়ি ঝালকাঠি"
+   }
+  ]
+ },
+ {
+  "entry_id": "h001781",
+  "slug": "hotel-naz-garden-bogura-bogura",
+  "district": "Bogura",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/bogura/hotel-naz-garden-bogura-bogura/01-1200.webp",
+    "path_thumb": "hotels/bogura/hotel-naz-garden-bogura-bogura/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/bogura/hotel-naz-garden-bogura-bogura/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/bogura/hotel-naz-garden-bogura-bogura/01-600.webp",
+    "credit": "Musfiq munna",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_Naz_Garden,_Bogra.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Hotel_Naz_Garden%2C_Bogra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "হোটেল নাজ গার্ডেন বগুড়া"
+   },
+   {
+    "image_no": 2,
+    "path_large": "hotels/bogura/hotel-naz-garden-bogura-bogura/02-1200.webp",
+    "path_thumb": "hotels/bogura/hotel-naz-garden-bogura-bogura/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/bogura/hotel-naz-garden-bogura-bogura/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/bogura/hotel-naz-garden-bogura-bogura/02-600.webp",
+    "credit": "David Stanley  from Nanaimo, Canada",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_Naz_Garden_(27366484554).jpg",
+    "license": "CC BY 2.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Hotel_Naz_Garden_%2827366484554%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "হোটেল নাজ গার্ডেন বগুড়া"
+   }
+  ]
+ },
+ {
+  "entry_id": "h002388",
+  "slug": "hotel-sea-palace-cox-s-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/coxs-bazar/hotel-sea-palace-cox-s-bazar/01-1200.webp",
+    "path_thumb": "hotels/coxs-bazar/hotel-sea-palace-cox-s-bazar/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/coxs-bazar/hotel-sea-palace-cox-s-bazar/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/coxs-bazar/hotel-sea-palace-cox-s-bazar/01-600.webp",
+    "credit": "Md.Sajid Mahamud 1",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_Sea_Place.jpg",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Hotel_Sea_Place.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "হোটেল সি প্যালেস কক্সবাজার"
+   },
+   {
+    "image_no": 2,
+    "path_large": "hotels/coxs-bazar/hotel-sea-palace-cox-s-bazar/02-1200.webp",
+    "path_thumb": "hotels/coxs-bazar/hotel-sea-palace-cox-s-bazar/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/coxs-bazar/hotel-sea-palace-cox-s-bazar/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/coxs-bazar/hotel-sea-palace-cox-s-bazar/02-600.webp",
+    "credit": "Md.Sajid Mahamud 1",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_Sea_Place_1.jpg",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Hotel_Sea_Place_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "হোটেল সি প্যালেস কক্সবাজার"
+   }
+  ]
+ },
+ {
+  "entry_id": "h002297",
+  "slug": "hotel-supreme-sylhet-sylhet",
+  "district": "Sylhet",
+  "division": "Sylhet",
+  "repo": "Royal-Travel-Guide-Photos-Sylhet",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/sylhet/hotel-supreme-sylhet-sylhet/01-1200.webp",
+    "path_thumb": "hotels/sylhet/hotel-supreme-sylhet-sylhet/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/hotels/sylhet/hotel-supreme-sylhet-sylhet/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/hotels/sylhet/hotel-supreme-sylhet-sylhet/01-600.webp",
+    "credit": "Adeeb Choudhury",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_Supreme,_Sylhet.jpg",
+    "license": "CC BY-SA 2.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Hotel_Supreme%2C_Sylhet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "হোটেল সুপ্রিম সিলেট"
+   }
+  ]
+ },
+ {
+  "entry_id": "h004072",
+  "slug": "long-beach-cox-s-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/coxs-bazar/long-beach-cox-s-bazar/01-1200.webp",
+    "path_thumb": "hotels/coxs-bazar/long-beach-cox-s-bazar/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/coxs-bazar/long-beach-cox-s-bazar/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/coxs-bazar/long-beach-cox-s-bazar/01-600.webp",
+    "credit": "কুউ পুলক  \n \n \n\n  \n      \n \n   This work   was made by   কুউ পুলক   and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit  কুউ পুলক  as author and follow the terms of the chosen license. If you use this work  outside  of the Wikimedia projects, I would very much like to get   a note   from you. Thanks!",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Long_Beach_Hotel.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Long_Beach_Hotel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": ""
+   }
+  ]
+ },
+ {
+  "entry_id": "h003855",
+  "slug": "luis-village-resort-park-mymensingh",
+  "district": "Jamalpur",
+  "division": "Mymensingh",
+  "repo": "Royal-Travel-Guide-Photos-Mymensingh",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/jamalpur/luis-village-resort-park-mymensingh/01-1200.webp",
+    "path_thumb": "hotels/jamalpur/luis-village-resort-park-mymensingh/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/jamalpur/luis-village-resort-park-mymensingh/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/jamalpur/luis-village-resort-park-mymensingh/01-600.webp",
+    "credit": "Talha Shahriar",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Luis_Village_Resort_%26_Park_.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Luis_Village_Resort_%26_Park_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": ""
+   }
+  ]
+ },
+ {
+  "entry_id": "h003803",
+  "slug": "mangrove-valley-sundarban-eco-resort-khulna",
+  "district": "Khulna",
+  "division": "Khulna",
+  "repo": "Royal-Travel-Guide-Photos-Khulna",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/khulna/mangrove-valley-sundarban-eco-resort-khulna/01-1200.webp",
+    "path_thumb": "hotels/khulna/mangrove-valley-sundarban-eco-resort-khulna/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/khulna/mangrove-valley-sundarban-eco-resort-khulna/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/khulna/mangrove-valley-sundarban-eco-resort-khulna/01-600.webp",
+    "credit": "Akib sad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Mangrove_Valley_Sundarban_Eco_Resort_at_night.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Mangrove_Valley_Sundarban_Eco_Resort_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "ম্যানগ্রোভ ভ্যালি – সুন্দরবন ইকো রিসোর্ট"
+   }
+  ]
+ },
+ {
+  "entry_id": "h003860",
+  "slug": "momo-inn-park-resort-bogura",
+  "district": "Bogura",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/bogura/momo-inn-park-resort-bogura/01-1200.webp",
+    "path_thumb": "hotels/bogura/momo-inn-park-resort-bogura/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/bogura/momo-inn-park-resort-bogura/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/bogura/momo-inn-park-resort-bogura/01-600.webp",
+    "credit": "Jubair1985",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Momo_Inn_Hotel.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Momo_Inn_Hotel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "hotels/bogura/momo-inn-park-resort-bogura/02-1200.webp",
+    "path_thumb": "hotels/bogura/momo-inn-park-resort-bogura/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/bogura/momo-inn-park-resort-bogura/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/bogura/momo-inn-park-resort-bogura/02-600.webp",
+    "credit": "Jubair1985",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_Momo_Inn.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Hotel_Momo_Inn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": ""
+   },
+   {
+    "image_no": 3,
+    "path_large": "hotels/bogura/momo-inn-park-resort-bogura/03-1200.webp",
+    "path_thumb": "hotels/bogura/momo-inn-park-resort-bogura/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/bogura/momo-inn-park-resort-bogura/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/bogura/momo-inn-park-resort-bogura/03-600.webp",
+    "credit": "5h4m6u",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Momo_inn.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Momo_inn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": ""
+   }
+  ]
+ },
+ {
+  "entry_id": "h002235",
+  "slug": "parjatan-motel-rajshahi-rajshahi",
+  "district": "Rajshahi",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/rajshahi/parjatan-motel-rajshahi-rajshahi/01-1200.webp",
+    "path_thumb": "hotels/rajshahi/parjatan-motel-rajshahi-rajshahi/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/rajshahi/parjatan-motel-rajshahi-rajshahi/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/rajshahi/parjatan-motel-rajshahi-rajshahi/01-600.webp",
+    "credit": "Musfiq munna",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Parjatan_Motel,_Rajshahi.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Parjatan_Motel%2C_Rajshahi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "পর্যটন মোটেল রাজশাহী"
+   }
+  ]
+ },
+ {
+  "entry_id": "h001838",
+  "slug": "radisson-blu-chattogram-bay-view-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/chattogram/radisson-blu-chattogram-bay-view-chattogram/01-1200.webp",
+    "path_thumb": "hotels/chattogram/radisson-blu-chattogram-bay-view-chattogram/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/radisson-blu-chattogram-bay-view-chattogram/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/radisson-blu-chattogram-bay-view-chattogram/01-600.webp",
+    "credit": "Owais Al Qarni",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Radisson_Blu_Chittagong_Bay_View_3.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Radisson_Blu_Chittagong_Bay_View_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "রেডিসন ব্লু চট্টগ্রাম বে ভিউ"
+   }
+  ]
+ },
+ {
+  "entry_id": "h002621",
+  "slug": "runmoy-resort-sajek-rangamati",
+  "district": "Rangamati",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/rangamati/runmoy-resort-sajek-rangamati/01-1200.webp",
+    "path_thumb": "hotels/rangamati/runmoy-resort-sajek-rangamati/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/runmoy-resort-sajek-rangamati/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/runmoy-resort-sajek-rangamati/01-600.webp",
+    "credit": "Ashiq004",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Runmoy_Resort.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Runmoy_Resort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "রুনময় রিসোর্ট সাজেক রাঙামাটি"
+   },
+   {
+    "image_no": 2,
+    "path_large": "hotels/rangamati/runmoy-resort-sajek-rangamati/02-1200.webp",
+    "path_thumb": "hotels/rangamati/runmoy-resort-sajek-rangamati/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/runmoy-resort-sajek-rangamati/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/runmoy-resort-sajek-rangamati/02-600.webp",
+    "credit": "Tanweer Morshed",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Runmoy_resort_at_Sajek.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Runmoy_resort_at_Sajek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "রুনময় রিসোর্ট সাজেক রাঙামাটি"
+   },
+   {
+    "image_no": 3,
+    "path_large": "hotels/rangamati/runmoy-resort-sajek-rangamati/03-1200.webp",
+    "path_thumb": "hotels/rangamati/runmoy-resort-sajek-rangamati/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/runmoy-resort-sajek-rangamati/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/runmoy-resort-sajek-rangamati/03-600.webp",
+    "credit": "Rocky Masum  \n \n \n\n  \n      \n \n   This work   was made by   Masum-al-Hasan Rocky   and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit  Masum-al-Hasan Rocky  as author and follow the terms of the chosen license. If you use this work  outside  of the Wikimedia projects, I would very much like to get   a note   from you. Thanks!",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Runmoy,_Sajek_Valley_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Runmoy%2C_Sajek_Valley_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "রুনময় রিসোর্ট সাজেক রাঙামাটি"
+   }
+  ]
+ },
+ {
+  "entry_id": "h002345",
+  "slug": "seagull-hotel-cox-s-bazar-cox-s-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/01-1200.webp",
+    "path_thumb": "hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/01-600.webp",
+    "credit": "Asivechowdhury",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Seagull_Hotel_Cox%27s_Bazar_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Seagull_Hotel_Cox%27s_Bazar_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "সীগাল হোটেল কক্সবাজার"
+   },
+   {
+    "image_no": 2,
+    "path_large": "hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/02-1200.webp",
+    "path_thumb": "hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/02-600.webp",
+    "credit": "Asivechowdhury",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Seagull_Hotel_Cox%27s_Bazar_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Seagull_Hotel_Cox%27s_Bazar_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "সীগাল হোটেল কক্সবাজার"
+   },
+   {
+    "image_no": 3,
+    "path_large": "hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/03-1200.webp",
+    "path_thumb": "hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/03-600.webp",
+    "credit": "Asivechowdhury",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Seagull_Hotel_Cox%27s_Bazar_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Seagull_Hotel_Cox%27s_Bazar_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "সীগাল হোটেল কক্সবাজার"
+   },
+   {
+    "image_no": 4,
+    "path_large": "hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/04-1200.webp",
+    "path_thumb": "hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/04-600.webp",
+    "credit": "Asivechowdhury",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Seagull_Hotel_Cox%27s_Bazar_05.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Seagull_Hotel_Cox%27s_Bazar_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "সীগাল হোটেল কক্সবাজার"
+   },
+   {
+    "image_no": 5,
+    "path_large": "hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/05-1200.webp",
+    "path_thumb": "hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/coxs-bazar/seagull-hotel-cox-s-bazar-cox-s-bazar/05-600.webp",
+    "credit": "Asivechowdhury",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Seagull_Hotel_Cox%27s_Bazar.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Seagull_Hotel_Cox%27s_Bazar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "সীগাল হোটেল কক্সবাজার"
    }
   ]
  }
