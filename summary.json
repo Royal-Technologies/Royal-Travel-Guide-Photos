@@ -1,6 +1,6 @@
 {
  "last_updated": "2026-12-22",
- "total_photos": 1796,
+ "total_photos": 1814,
  "total_entries_covered": 566,
  "unique_entries_after_dedupe": 4068,
  "unique_entries_covered_after_dedupe": 564,
@@ -135,7 +135,7 @@
  "total_entries_in_library_index": 4102,
  "places": {
   "entries_with_photos": 511,
-  "photos": 1640,
+  "photos": 1658,
   "total_place_entries": 1725
  },
  "hotels": {
@@ -145,16 +145,16 @@
  },
  "entries_by_photo_count": {
   "0": 3536,
-  "1": 200,
-  "2": 88,
-  "3": 40,
+  "1": 196,
+  "2": 87,
+  "3": 42,
   "4": 37,
   "5": 54,
-  "6": 147
+  "6": 150
  },
  "per_repo": {
   "Royal-Travel-Guide-Photos-Barishal": {
-   "photos": 65,
+   "photos": 70,
    "entries": 27
   },
   "Royal-Travel-Guide-Photos-Chattogram-Hotel": {
@@ -162,7 +162,7 @@
    "entries": 16
   },
   "Royal-Travel-Guide-Photos-Chattogram-Place": {
-   "photos": 466,
+   "photos": 477,
    "entries": 143
   },
   "Royal-Travel-Guide-Photos-Dhaka-Hotel": {
@@ -182,7 +182,7 @@
    "entries": 22
   },
   "Royal-Travel-Guide-Photos-Rajshahi": {
-   "photos": 194,
+   "photos": 196,
    "entries": 61
   },
   "Royal-Travel-Guide-Photos-Rangpur": {
@@ -194,10 +194,10 @@
    "entries": 48
   }
  },
- "unique_source_photos": 1790,
- "wikimedia_commons_photos": 1796,
- "photos_with_license": 1796,
- "photos_with_author_credit": 1790,
+ "unique_source_photos": 1808,
+ "wikimedia_commons_photos": 1814,
+ "photos_with_license": 1814,
+ "photos_with_author_credit": 1808,
  "duplicates_merged": [
   {
    "canonical": "dusai-resort-spa-moulvibazar",
@@ -305,6 +305,110 @@
     "hotel-moon-dhaka"
    ],
    "evidence": "same phone per S, Motijheel Dhaka"
+  },
+  {
+   "canonical": "qamaruzzaman-chattar-rajshahi",
+   "type": "places",
+   "aliases": [
+    "kamruzzaman-chottor-rajshahi"
+   ],
+   "evidence": "same WP id 5267, slug renamed on rafintours.com"
+  },
+  {
+   "canonical": "ethnological-museum-chattogram",
+   "type": "places",
+   "aliases": [
+    "ethnologiccal-museum-chattogram",
+    "ethnological-museum-sabdar-ali-rd-chattogram"
+   ],
+   "evidence": "same WP id 4444, slug renamed on rafintours.com"
+  },
+  {
+   "canonical": "sonarchar-wildlife-sanctuary",
+   "type": "places",
+   "aliases": [
+    "shonarchar-wildlife-sanctuary",
+    "sonarchar-patuakhali",
+    "sonarchar-wildlife-sanctuary-patuakhali"
+   ],
+   "evidence": "same WP id 1332, slug renamed on rafintours.com"
+  },
+  {
+   "canonical": "shailopropat-waterfall",
+   "type": "places",
+   "aliases": [
+    "shailo-propat-waterfall"
+   ],
+   "evidence": "same WP id 1199, slug renamed on rafintours.com"
+  },
+  {
+   "canonical": "jamburi-park-chattogram",
+   "type": "places",
+   "aliases": [
+    "jamburi-park-chittagong",
+    "jamboree-park-chattogram"
+   ],
+   "evidence": "same WP id 841, slug renamed on rafintours.com"
   }
- ]
+ ],
+ "site_slug_check": {
+  "checked": "2026-12-22",
+  "site_place_entries": 1699,
+  "inventory_place_entries": 1725,
+  "removed_slugs": [
+   "ali-amjad-s-clock-sylhet",
+   "bangabandhu-military-museum-dhaka",
+   "bangladesh-folk-art-craft-foundation-narayanganj",
+   "bibi-beganir-masjid-bagerhat",
+   "boro-katra-dhaka-2",
+   "butterfly-park-chattogram",
+   "chunakhola-masjid-bagerhat-2",
+   "cox-bazar-beach-bangladesh",
+   "dc-lake-tangail",
+   "dusai-resort",
+   "heron-point-beach-khulna",
+   "jamboree-park-chattogram",
+   "khan-jahan-ali-s-tomb-bagerhat",
+   "laldighi-chattogram",
+   "language-martyr-abul-barakat-memory-museum-and-library-museum-polashi-mor-zahir-raihan-rd-dhaka",
+   "martyrs-memorial-museum-rajshahi",
+   "museum-1344942153-rangamati",
+   "national-parliament-bhaban-dhaka",
+   "nikli-haor-ttyjw",
+   "padma-garden-rajshahi",
+   "shah-jamal-shrine-jamalpur",
+   "shahid-zia-shishu-park-rajshahi",
+   "shalban-bihar-cumilla",
+   "sheikh-rasel-shishu-park-patuakhali",
+   "zainul-folk-arts-crafts-museum-narayanganj",
+   "zinzira-palace-dhaka"
+  ],
+  "renamed": [
+   {
+    "old": "kamruzzaman-chottor-rajshahi",
+    "new": "qamaruzzaman-chattar-rajshahi",
+    "wp_id": "5267"
+   },
+   {
+    "old": "ethnologiccal-museum-chattogram",
+    "new": "ethnological-museum-chattogram",
+    "wp_id": "4444"
+   },
+   {
+    "old": "shonarchar-wildlife-sanctuary",
+    "new": "sonarchar-wildlife-sanctuary",
+    "wp_id": "1332"
+   },
+   {
+    "old": "shailo-propat-waterfall",
+    "new": "shailopropat-waterfall",
+    "wp_id": "1199"
+   },
+   {
+    "old": "jamburi-park-chittagong",
+    "new": "jamburi-park-chattogram",
+    "wp_id": "841"
+   }
+  ]
+ }
 }

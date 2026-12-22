@@ -940,7 +940,7 @@
  },
  {
   "entry_id": "p000793",
-  "slug": "shonarchar-wildlife-sanctuary",
+  "slug": "sonarchar-wildlife-sanctuary",
   "district": "Barguna",
   "division": "Barishal",
   "repo": "Royal-Travel-Guide-Photos-Barishal",
@@ -956,6 +956,78 @@
     "license": "CC BY-SA 4.0",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Natural_Beauty_of_Sonarchar_with_few_human_interference_%28cropped%29.jpg/3840px-Natural_Beauty_of_Sonarchar_with_few_human_interference_%28cropped%29.jpg",
     "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/barguna/shonarchar-wildlife-sanctuary/02-1200.webp",
+    "path_thumb": "places/barguna/shonarchar-wildlife-sanctuary/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barguna/shonarchar-wildlife-sanctuary/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barguna/shonarchar-wildlife-sanctuary/02-600.webp",
+    "credit": "Md suzan akon",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3ASonarchar_Wildlife_Sanctuary_08.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Sonarchar_Wildlife_Sanctuary_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "সোনারচর বন্যপ্রাণী অভয়ারণ্য"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/barguna/shonarchar-wildlife-sanctuary/03-1200.webp",
+    "path_thumb": "places/barguna/shonarchar-wildlife-sanctuary/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barguna/shonarchar-wildlife-sanctuary/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barguna/shonarchar-wildlife-sanctuary/03-600.webp",
+    "credit": "Md suzan akon",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3ASonarchar_Wildlife_Sanctuary_11.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Sonarchar_Wildlife_Sanctuary_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "সোনারচর বন্যপ্রাণী অভয়ারণ্য"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/barguna/shonarchar-wildlife-sanctuary/04-1200.webp",
+    "path_thumb": "places/barguna/shonarchar-wildlife-sanctuary/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barguna/shonarchar-wildlife-sanctuary/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barguna/shonarchar-wildlife-sanctuary/04-600.webp",
+    "credit": "Md suzan akon",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3ASonarchar_Wildlife_Sanctuary_12.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Sonarchar_Wildlife_Sanctuary_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "সোনারচর বন্যপ্রাণী অভয়ারণ্য"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/barguna/shonarchar-wildlife-sanctuary/05-1200.webp",
+    "path_thumb": "places/barguna/shonarchar-wildlife-sanctuary/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barguna/shonarchar-wildlife-sanctuary/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barguna/shonarchar-wildlife-sanctuary/05-600.webp",
+    "credit": "Md suzan akon",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3ASonarchar_Wildlife_Sanctuary_16.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Sonarchar_Wildlife_Sanctuary_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "সোনারচর বন্যপ্রাণী অভয়ারণ্য"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/barguna/shonarchar-wildlife-sanctuary/06-1200.webp",
+    "path_thumb": "places/barguna/shonarchar-wildlife-sanctuary/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barguna/shonarchar-wildlife-sanctuary/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barguna/shonarchar-wildlife-sanctuary/06-600.webp",
+    "credit": "Md suzan akon",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3ASonarchar_Wildlife_Sanctuary_21.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Sonarchar_Wildlife_Sanctuary_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "সোনারচর বন্যপ্রাণী অভয়ারণ্য"
+   }
+  ],
+  "aliases": [
+   {
+    "entry_id": "p000793",
+    "slug": "shonarchar-wildlife-sanctuary"
+   },
+   {
+    "slug": "sonarchar-patuakhali"
+   },
+   {
+    "slug": "sonarchar-wildlife-sanctuary-patuakhali"
    }
   ]
  },
@@ -3505,7 +3577,7 @@
  },
  {
   "entry_id": "p001120",
-  "slug": "ethnologiccal-museum-chattogram",
+  "slug": "ethnological-museum-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
@@ -3521,6 +3593,75 @@
     "license": "CC BY-SA 4.0",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Ethnological_Museum_%2805%29.jpg/1280px-Ethnological_Museum_%2805%29.jpg",
     "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/chattogram/ethnologiccal-museum-chattogram/02-1200.webp",
+    "path_thumb": "places/chattogram/ethnologiccal-museum-chattogram/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/ethnologiccal-museum-chattogram/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/ethnologiccal-museum-chattogram/02-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3AEntrance_of_Ethnological_Museum_%2803%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Entrance_of_Ethnological_Museum_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "জাতিতাত্ত্বিক জাদুঘর চট্টগ্রাম"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/chattogram/ethnologiccal-museum-chattogram/03-1200.webp",
+    "path_thumb": "places/chattogram/ethnologiccal-museum-chattogram/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/ethnologiccal-museum-chattogram/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/ethnologiccal-museum-chattogram/03-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3AEthnological_Museum_%2801%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Ethnological_Museum_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "জাতিতাত্ত্বিক জাদুঘর চট্টগ্রাম"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/chattogram/ethnologiccal-museum-chattogram/04-1200.webp",
+    "path_thumb": "places/chattogram/ethnologiccal-museum-chattogram/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/ethnologiccal-museum-chattogram/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/ethnologiccal-museum-chattogram/04-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3AEthnological_Museum_%2807%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Ethnological_Museum_%2807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "জাতিতাত্ত্বিক জাদুঘর চট্টগ্রাম"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/chattogram/ethnologiccal-museum-chattogram/05-1200.webp",
+    "path_thumb": "places/chattogram/ethnologiccal-museum-chattogram/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/ethnologiccal-museum-chattogram/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/ethnologiccal-museum-chattogram/05-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3AEthnological_Museum_%2804%29_panoramic_view.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Ethnological_Museum_%2804%29_panoramic_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "জাতিতাত্ত্বিক জাদুঘর চট্টগ্রাম"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/chattogram/ethnologiccal-museum-chattogram/06-1200.webp",
+    "path_thumb": "places/chattogram/ethnologiccal-museum-chattogram/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/ethnologiccal-museum-chattogram/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/ethnologiccal-museum-chattogram/06-600.webp",
+    "credit": "Roy Upam",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3AEthnological_Museum_building_%2801%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Ethnological_Museum_building_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "জাতিতাত্ত্বিক জাদুঘর চট্টগ্রাম"
+   }
+  ],
+  "aliases": [
+   {
+    "entry_id": "p001120",
+    "slug": "ethnologiccal-museum-chattogram"
+   },
+   {
+    "slug": "ethnological-museum-sabdar-ali-rd-chattogram"
    }
   ]
  },
@@ -4468,7 +4609,7 @@
  },
  {
   "entry_id": "p000342",
-  "slug": "jamburi-park-chittagong",
+  "slug": "jamburi-park-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
@@ -4484,6 +4625,76 @@
     "license": "CC BY-SA 4.0",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Jamburi_Park.jpg?utm_source=bn.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/chattogram/jamburi-park-chittagong/02-1200.webp",
+    "path_thumb": "places/chattogram/jamburi-park-chittagong/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/jamburi-park-chittagong/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/jamburi-park-chittagong/02-600.webp",
+    "credit": "Great Hero32",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3AFountain_at_Jamburi_park.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Fountain_at_Jamburi_park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "জাম্বুরি পার্ক চট্টগ্রাম"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/chattogram/jamburi-park-chittagong/03-1200.webp",
+    "path_thumb": "places/chattogram/jamburi-park-chittagong/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/jamburi-park-chittagong/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/jamburi-park-chittagong/03-600.webp",
+    "credit": "Great Hero32",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3AJamburi_park%2C_Agrabad%2C_Chittagong_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Jamburi_park%2C_Agrabad%2C_Chittagong_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "জাম্বুরি পার্ক চট্টগ্রাম"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/chattogram/jamburi-park-chittagong/04-1200.webp",
+    "path_thumb": "places/chattogram/jamburi-park-chittagong/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/jamburi-park-chittagong/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/jamburi-park-chittagong/04-600.webp",
+    "credit": "Great Hero32",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3AJamburi_park%2C_Agrabad%2C_Chittagong_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Jamburi_park%2C_Agrabad%2C_Chittagong_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "জাম্বুরি পার্ক চট্টগ্রাম"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/chattogram/jamburi-park-chittagong/05-1200.webp",
+    "path_thumb": "places/chattogram/jamburi-park-chittagong/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/jamburi-park-chittagong/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/jamburi-park-chittagong/05-600.webp",
+    "credit": "Motiur Rahman Oni",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3AJamburi_Field_Top_View_%2801%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Jamburi_Field_Top_View_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "জাম্বুরি পার্ক চট্টগ্রাম"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/chattogram/jamburi-park-chittagong/06-1200.webp",
+    "path_thumb": "places/chattogram/jamburi-park-chittagong/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/jamburi-park-chittagong/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/jamburi-park-chittagong/06-600.webp",
+    "credit": "Kritzolina",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3AJamboree_Park_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Jamboree_Park_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "জাম্বুরি পার্ক চট্টগ্রাম"
+   }
+  ],
+  "aliases": [
+   {
+    "entry_id": "p000342",
+    "slug": "jamburi-park-chittagong"
+   },
+   {
+    "entry_id": "p001342",
+    "slug": "jamboree-park-chattogram"
    }
   ]
  },
@@ -6850,7 +7061,7 @@
  },
  {
   "entry_id": "p000672",
-  "slug": "shailo-propat-waterfall",
+  "slug": "shailopropat-waterfall",
   "district": "Bandarban",
   "division": "Chattogram",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
@@ -6878,6 +7089,24 @@
     "license": "CC BY-SA 2.0",
     "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Stairs_down_to_the_Shoilo_Propat_%283641277614%29.jpg/1280px-Stairs_down_to_the_Shoilo_Propat_%283641277614%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "alt": ""
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/bandarban/shailo-propat-waterfall/03-1200.webp",
+    "path_thumb": "places/bandarban/shailo-propat-waterfall/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/shailo-propat-waterfall/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/shailo-propat-waterfall/03-600.webp",
+    "credit": "Sabilaenun",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3AShoilo_Propat_Bandarban.jpg",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Shoilo_Propat_Bandarban.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "শৈলপ্রপাত ঝর্ণা বান্দরবান"
+   }
+  ],
+  "aliases": [
+   {
+    "entry_id": "p000672",
+    "slug": "shailo-propat-waterfall"
    }
   ]
  },
@@ -19546,7 +19775,7 @@
  },
  {
   "entry_id": "p001196",
-  "slug": "kamruzzaman-chottor-rajshahi",
+  "slug": "qamaruzzaman-chattar-rajshahi",
   "district": "Rajshahi",
   "division": "Rajshahi",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
@@ -19562,6 +19791,36 @@
     "license": "CC BY-SA 4.0",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Qamaruzzaman_crossing.jpg",
     "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/rajshahi/kamruzzaman-chottor-rajshahi/02-1200.webp",
+    "path_thumb": "places/rajshahi/kamruzzaman-chottor-rajshahi/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/kamruzzaman-chottor-rajshahi/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/kamruzzaman-chottor-rajshahi/02-600.webp",
+    "credit": "Sojol Rana",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3AKamruzzaman_Chottor.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Kamruzzaman_Chottor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "কামারুজ্জামান চত্বর রাজশাহী"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/rajshahi/kamruzzaman-chottor-rajshahi/03-1200.webp",
+    "path_thumb": "places/rajshahi/kamruzzaman-chottor-rajshahi/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/kamruzzaman-chottor-rajshahi/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/kamruzzaman-chottor-rajshahi/03-600.webp",
+    "credit": "Sojol Rana",
+    "credit_url": "https://commons.wikimedia.org/wiki/File%3AKamruzzaman_Chottor_0001.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Kamruzzaman_Chottor_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "কামারুজ্জামান চত্বর রাজশাহী"
+   }
+  ],
+  "aliases": [
+   {
+    "entry_id": "p001196",
+    "slug": "kamruzzaman-chottor-rajshahi"
    }
   ]
  },
