@@ -7,11 +7,13 @@ Rafin Tours (https://www.rafintours.com) places ও hotels-এর ছবি।
 
 ## গঠন
 
+প্রতিটা place/hotel-এর ছবি থাকবে তার নিজের নামের (slug) ফোল্ডারে:
+
 ```
-places/p000123-patuartek-sea-beach/01-a1b2c3-1200.webp
-places/p000123-patuartek-sea-beach/01-a1b2c3-600.webp
-hotels/h000456-sayeman-beach-resort/01-d4e5f6-1200.webp
-hotels/h000456-sayeman-beach-resort/01-d4e5f6-600.webp
+places/patuartek-sea-beach/01-a1b2c3-1200.webp
+places/patuartek-sea-beach/01-a1b2c3-600.webp
+hotels/sayeman-beach-resort/01-d4e5f6-1200.webp
+hotels/sayeman-beach-resort/01-d4e5f6-600.webp
 manifest.csv
 ```
 
@@ -24,7 +26,7 @@ manifest.csv
 jsDelivr CDN দিয়ে:
 
 ```
-https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos@main/places/p000123-patuartek-sea-beach/01-a1b2c3-1200.webp
+https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos@main/places/patuartek-sea-beach/01-a1b2c3-1200.webp
 ```
 
 সব ছবির তালিকা, source ও license আছে `manifest.csv`-তে,
@@ -41,7 +43,7 @@ relative path রাখতে হবে, যেমন:
 
 ```
 repo: Royal-Travel-Guide-Photos
-path: places/p000123-patuartek-sea-beach/01-a1b2c3-1200.webp
+path: places/patuartek-sea-beach/01-a1b2c3-1200.webp
 ```
 
 URL বানানো হবে একটাই জায়গা থেকে (base URL setting/filter দিয়ে)।
