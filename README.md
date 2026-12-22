@@ -106,6 +106,21 @@ only its photos. Sync from the manifest instead of scraping folders.
   source — a missing photo is better than a wrong one.
 - Originals are backed up outside GitHub.
 
+## Photo credits
+
+Many photos in this library come from
+[Wikimedia Commons](https://commons.wikimedia.org) under Creative
+Commons or public-domain licenses. The author, license and source
+page for every such photo are recorded per photo in the manifest
+(`credit`, `license` and `credit_url` fields in `manifest.json` /
+`manifest.csv`).
+
+If you reuse a photo, keep its attribution: credit the author named
+in the manifest, link to the source page (`credit_url`), and follow
+the terms of its license. Example credit line:
+
+> Photo by <author>, via Wikimedia Commons, CC BY-SA 4.0
+
 ## About
 
 Maintained by **Royal Technologies**, Kushtia, Bangladesh —
