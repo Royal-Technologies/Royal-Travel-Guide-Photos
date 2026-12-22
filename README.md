@@ -17,8 +17,10 @@ hotels/sayeman-beach-resort/01-d4e5f6-600.webp
 manifest.csv
 ```
 
-- 1200px WebP: detail page-এর gallery-র জন্য
-- 600px WebP: listing/card-এর জন্য
+- বড় ছবি: সবচেয়ে বড় দিক সর্বোচ্চ 1200px, WebP optimize করা —
+  detail page-এর gallery-র জন্য। আসল ছবি 1200px-এর বেশি হলে
+  অনুপাত ঠিক রেখে ছোট করে নেওয়া হবে, ছোট ছবি বড় করা হবে না।
+- Thumbnail: সবচেয়ে বড় দিক সর্বোচ্চ 600px, WebP — listing/card-এর জন্য
 - ফাইলের নামে slug ও ছোট hash; ছবি বদলালে overwrite নয়, নতুন hash-এ নতুন ফাইল
 
 ## ওয়েবসাইটে ব্যবহার
