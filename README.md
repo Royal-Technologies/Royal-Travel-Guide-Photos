@@ -10,26 +10,26 @@ or service that needs place and hotel photos with stable URLs.
 
 Last updated: 2026-12-22
 
-- **Total photos:** 3137
-- **Entries with photos:** 1754 of 4102
-- **Places:** 1095 entries, 2368 photos
-- **Hotels:** 659 entries, 769 photos
-- **Photos per entry:** 0 photos: 2348 entries, 1 photos: 1319 entries, 2 photos: 136 entries, 3 photos: 44 entries, 4 photos: 36 entries, 5 photos: 44 entries, 6 photos: 175 entries
-- **Unique source photos:** 3081
-- **Wikimedia Commons photos:** 1707 (author credit recorded for 1676 photos)
+- **Total photos:** 1890
+- **Entries with photos:** 621 of 4102
+- **Places:** 534 entries, 1708 photos
+- **Hotels:** 87 entries, 182 photos
+- **Photos per entry:** 0 photos: 3481 entries, 1 photos: 242 entries, 2 photos: 95 entries, 3 photos: 37 entries, 4 photos: 41 entries, 5 photos: 53 entries, 6 photos: 153 entries
+- **Unique source photos:** 1872
+- **Wikimedia Commons photos:** 1890 (author credit recorded for 1884 photos)
 
 | Repository | Entries | Photos |
 |---|---:|---:|
-| [Royal-Travel-Guide-Photos-Barishal](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal) | 102 | 154 |
-| [Royal-Travel-Guide-Photos-Chattogram-Hotel](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel) | 215 | 250 |
-| [Royal-Travel-Guide-Photos-Chattogram-Place](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place) | 274 | 633 |
-| [Royal-Travel-Guide-Photos-Dhaka-Hotel](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel) | 159 | 197 |
-| [Royal-Travel-Guide-Photos-Dhaka-Place](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place) | 321 | 723 |
-| [Royal-Travel-Guide-Photos-Khulna](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna) | 193 | 315 |
-| [Royal-Travel-Guide-Photos-Mymensingh](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh) | 71 | 113 |
-| [Royal-Travel-Guide-Photos-Rajshahi](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi) | 151 | 298 |
-| [Royal-Travel-Guide-Photos-Rangpur](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur) | 114 | 183 |
-| [Royal-Travel-Guide-Photos-Sylhet](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet) | 154 | 271 |
+| [Royal-Travel-Guide-Photos-Barishal](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal) | 34 | 79 |
+| [Royal-Travel-Guide-Photos-Chattogram-Hotel](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel) | 27 | 58 |
+| [Royal-Travel-Guide-Photos-Chattogram-Place](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place) | 144 | 471 |
+| [Royal-Travel-Guide-Photos-Dhaka-Hotel](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel) | 24 | 59 |
+| [Royal-Travel-Guide-Photos-Dhaka-Place](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place) | 157 | 539 |
+| [Royal-Travel-Guide-Photos-Khulna](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna) | 65 | 172 |
+| [Royal-Travel-Guide-Photos-Mymensingh](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh) | 23 | 59 |
+| [Royal-Travel-Guide-Photos-Rajshahi](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi) | 66 | 205 |
+| [Royal-Travel-Guide-Photos-Rangpur](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur) | 33 | 96 |
+| [Royal-Travel-Guide-Photos-Sylhet](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet) | 48 | 152 |
 
 Machine-readable index files in this repository: `manifest.json` /
 `manifest.csv` (every photo), `places.json` (place entries with their
@@ -133,10 +133,10 @@ only its photos. Sync from the manifest instead of scraping folders.
 
 ## Photo credits
 
-Many photos in this library come from
+All photos in this library come from
 [Wikimedia Commons](https://commons.wikimedia.org) under Creative
-Commons or public-domain licenses. The author, license and source
-page for every such photo are recorded per photo in the manifest
+Commons, public-domain or GFDL licenses. The author, license and source
+page for every photo are recorded per photo in the manifest
 (`credit`, `license` and `credit_url` fields in `manifest.json` /
 `manifest.csv`).
 

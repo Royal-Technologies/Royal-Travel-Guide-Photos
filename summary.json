@@ -1,9 +1,9 @@
 {
  "last_updated": "2026-12-22",
- "total_photos": 3137,
- "total_entries_covered": 1754,
+ "total_photos": 1890,
+ "total_entries_covered": 621,
  "unique_entries_after_dedupe": 4084,
- "unique_entries_covered_after_dedupe": 1744,
+ "unique_entries_covered_after_dedupe": 619,
  "duplicate_groups_merged": 17,
  "duplicate_entries_merged": 18,
  "duplicates_review": [
@@ -134,68 +134,68 @@
  ],
  "total_entries_in_library_index": 4102,
  "places": {
-  "entries_with_photos": 1095,
-  "photos": 2368,
+  "entries_with_photos": 534,
+  "photos": 1708,
   "total_place_entries": 1725
  },
  "hotels": {
-  "entries_with_photos": 659,
-  "photos": 769,
+  "entries_with_photos": 87,
+  "photos": 182,
   "total_hotel_entries": 2377
  },
  "entries_by_photo_count": {
-  "0": 2348,
-  "1": 1319,
-  "2": 136,
-  "3": 44,
-  "4": 36,
-  "5": 44,
-  "6": 175
+  "0": 3481,
+  "1": 242,
+  "2": 95,
+  "3": 37,
+  "4": 41,
+  "5": 53,
+  "6": 153
  },
  "per_repo": {
   "Royal-Travel-Guide-Photos-Barishal": {
-   "photos": 154,
-   "entries": 102
+   "photos": 79,
+   "entries": 34
   },
   "Royal-Travel-Guide-Photos-Chattogram-Hotel": {
-   "photos": 250,
-   "entries": 215
+   "photos": 58,
+   "entries": 27
   },
   "Royal-Travel-Guide-Photos-Chattogram-Place": {
-   "photos": 633,
-   "entries": 274
+   "photos": 471,
+   "entries": 144
   },
   "Royal-Travel-Guide-Photos-Dhaka-Hotel": {
-   "photos": 197,
-   "entries": 159
+   "photos": 59,
+   "entries": 24
   },
   "Royal-Travel-Guide-Photos-Dhaka-Place": {
-   "photos": 723,
-   "entries": 321
+   "photos": 539,
+   "entries": 157
   },
   "Royal-Travel-Guide-Photos-Khulna": {
-   "photos": 315,
-   "entries": 193
+   "photos": 172,
+   "entries": 65
   },
   "Royal-Travel-Guide-Photos-Mymensingh": {
-   "photos": 113,
-   "entries": 71
+   "photos": 59,
+   "entries": 23
   },
   "Royal-Travel-Guide-Photos-Rajshahi": {
-   "photos": 298,
-   "entries": 151
+   "photos": 205,
+   "entries": 66
   },
   "Royal-Travel-Guide-Photos-Rangpur": {
-   "photos": 183,
-   "entries": 114
+   "photos": 96,
+   "entries": 33
   },
   "Royal-Travel-Guide-Photos-Sylhet": {
-   "photos": 271,
-   "entries": 154
+   "photos": 152,
+   "entries": 48
   }
  },
- "unique_source_photos": 3081,
- "wikimedia_commons_photos": 1707,
- "photos_with_license": 1682,
- "photos_with_author_credit": 1676
+ "unique_source_photos": 1872,
+ "wikimedia_commons_photos": 1890,
+ "photos_with_license": 1890,
+ "photos_with_author_credit": 1884
 }
