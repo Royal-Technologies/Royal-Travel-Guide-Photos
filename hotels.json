@@ -4555,6 +4555,30 @@
   "coords_source": "rafintours-schema"
  },
  {
+  "entry_id": "h004134",
+  "slug": "pebble-stone-resort-restaurant-coxs-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/cox-s-bazar/pebble-stone-resort-restaurant-coxs-bazar/01-1200.webp",
+    "path_thumb": "hotels/cox-s-bazar/pebble-stone-resort-restaurant-coxs-bazar/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/cox-s-bazar/pebble-stone-resort-restaurant-coxs-bazar/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/cox-s-bazar/pebble-stone-resort-restaurant-coxs-bazar/01-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Pebble_Stone_Resort_%26_Restaurant%2C_Inani_%28092011%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Pebble_Stone_Resort_%26_Restaurant%2C_Inani_%28092011%29.jpg",
+    "alt": "পেবল স্টোন রিসোর্ট ও রেস্তোরাঁ"
+   }
+  ],
+  "latitude": 21.2324157,
+  "longitude": 92.0454533,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "h002254",
   "slug": "polwel-park-cottage-rangamati-rangamati",
   "district": "Rangamati",
@@ -5045,6 +5069,66 @@
   "latitude": 22.335721,
   "longitude": 91.832119,
   "coords_source": "rafintours-schema"
+ },
+ {
+  "entry_id": "h004135",
+  "slug": "renwick-park-and-resort-kushtia",
+  "district": "Kushtia",
+  "division": "Khulna",
+  "repo": "Royal-Travel-Guide-Photos-Khulna",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/kushtia/renwick-park-and-resort-kushtia/01-1200.webp",
+    "path_thumb": "hotels/kushtia/renwick-park-and-resort-kushtia/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/kushtia/renwick-park-and-resort-kushtia/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/kushtia/renwick-park-and-resort-kushtia/01-600.webp",
+    "credit": "মোঃ সাকিবুল হাসান",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:The_main_gate_of_Renwick_Park_and_Resort.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/The_main_gate_of_Renwick_Park_and_Resort.jpg",
+    "alt": "রেণউইক পার্ক এন্ড রিসোর্ট"
+   },
+   {
+    "image_no": 2,
+    "path_large": "hotels/kushtia/renwick-park-and-resort-kushtia/02-1200.webp",
+    "path_thumb": "hotels/kushtia/renwick-park-and-resort-kushtia/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/kushtia/renwick-park-and-resort-kushtia/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/kushtia/renwick-park-and-resort-kushtia/02-600.webp",
+    "credit": "মোঃ সাকিবুল হাসান",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Fairy_sculpture_at_Renwick_Park_and_Resort.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Fairy_sculpture_at_Renwick_Park_and_Resort.jpg",
+    "alt": "রেণউইক পার্ক এন্ড রিসোর্ট"
+   },
+   {
+    "image_no": 3,
+    "path_large": "hotels/kushtia/renwick-park-and-resort-kushtia/03-1200.webp",
+    "path_thumb": "hotels/kushtia/renwick-park-and-resort-kushtia/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/kushtia/renwick-park-and-resort-kushtia/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/kushtia/renwick-park-and-resort-kushtia/03-600.webp",
+    "credit": "মোঃ সাকিবুল হাসান",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sculptures_in_Renwick_Park_and_Resort_%28cropped%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Sculptures_in_Renwick_Park_and_Resort_%28cropped%29.jpg",
+    "alt": "রেণউইক পার্ক এন্ড রিসোর্ট"
+   },
+   {
+    "image_no": 4,
+    "path_large": "hotels/kushtia/renwick-park-and-resort-kushtia/04-1200.webp",
+    "path_thumb": "hotels/kushtia/renwick-park-and-resort-kushtia/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/kushtia/renwick-park-and-resort-kushtia/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/kushtia/renwick-park-and-resort-kushtia/04-600.webp",
+    "credit": "মোঃ সাকিবুল হাসান",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sculptures_in_Renwick_Park_and_Resort.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Sculptures_in_Renwick_Park_and_Resort.jpg",
+    "alt": "রেণউইক পার্ক এন্ড রিসোর্ট"
+   }
+  ],
+  "latitude": 23.915754,
+  "longitude": 89.123924,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "h004073",
