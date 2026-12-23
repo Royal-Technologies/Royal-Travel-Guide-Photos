@@ -264,7 +264,7 @@
   "latitude": 21.839952,
   "longitude": 90.503542,
   "coords_source": "rafintours-schema",
-  "photo_count": 6,
+  "photo_count": 0,
   "aliases": [
    "shonarchar-wildlife-sanctuary",
    "sonarchar-patuakhali",
@@ -286,7 +286,7 @@
   "latitude": 21.9635,
   "longitude": 89.9643,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/barguna/tengra-giri-eco-park-barguna/"
@@ -376,7 +376,7 @@
   "latitude": 22.701465,
   "longitude": 90.372776,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/barishal/barisal-divisional-museum-barishal/"
@@ -430,7 +430,7 @@
   "latitude": 22.703031,
   "longitude": 90.37064,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/barishal/bibir-pukur-barisal/"
@@ -448,7 +448,7 @@
   "latitude": 22.68761,
   "longitude": 90.356258,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/barishal/bijoy-bihongo-barishal/"
@@ -538,7 +538,7 @@
   "latitude": 22.783041,
   "longitude": 90.238853,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 3,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/barishal/guthia-mosque/"
@@ -574,7 +574,7 @@
   "latitude": 23.0466,
   "longitude": 90.2281,
   "coords_source": "wikipedia-en",
-  "photo_count": 3,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Kamalapur_Mosque"
@@ -646,7 +646,7 @@
   "latitude": 22.724335,
   "longitude": 90.286679,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/barishal/mia-bari-mosque/"
@@ -970,7 +970,7 @@
   "latitude": 22.660022,
   "longitude": 90.632063,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bhola/birshreshtha-mostafa-kamal-memorial-museum-bhola/"
@@ -1024,7 +1024,7 @@
   "latitude": 21.939052,
   "longitude": 90.64885,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bhola/char-kukri-mukri/"
@@ -1096,7 +1096,7 @@
   "latitude": 22.587411,
   "longitude": 90.658565,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bhola/independence-museum-bhola/"
@@ -1114,7 +1114,7 @@
   "latitude": 22.18619,
   "longitude": 90.75903,
   "coords_source": "wikipedia-en",
-  "photo_count": 3,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Jakob_Tower"
@@ -1366,7 +1366,7 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null,
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Galua_Paka_Mosque"
@@ -1402,7 +1402,7 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null,
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Khanbari_Old_Jami_Mosque_Complex"
@@ -1420,7 +1420,7 @@
   "latitude": 22.681859,
   "longitude": 90.166847,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/jhalokati/kirtipasha-zamindar-bari/"
@@ -1456,7 +1456,7 @@
   "latitude": 22.548077,
   "longitude": 90.130869,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/jhalokati/saturia-zamindar-bari-jhalakathi/"
@@ -1690,7 +1690,7 @@
   "latitude": 22.464083,
   "longitude": 90.382337,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/patuakhali/joy-bangla-patuakhali/"
@@ -1780,7 +1780,7 @@
   "latitude": 21.84279,
   "longitude": 90.085477,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/patuakhali/lebur-chor-lebur-bon-patuakhali/"
@@ -1798,7 +1798,7 @@
   "latitude": 22.269001,
   "longitude": 90.178968,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/patuakhali/majidbaria-shahi-masjid-patuakhali/"
@@ -1978,7 +1978,7 @@
   "latitude": 21.947271,
   "longitude": 90.175695,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/patuakhali/water-museum-patuakhali/"
@@ -2086,7 +2086,7 @@
   "latitude": 22.383134,
   "longitude": 89.942622,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/pirojpur/momin-masjid-pirojpur/"
@@ -2104,7 +2104,7 @@
   "latitude": 22.600362,
   "longitude": 89.985316,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/pirojpur/rayerkathi-jomidar-bari/"
@@ -2304,7 +2304,7 @@
   "latitude": 22.057571,
   "longitude": 92.254912,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bandarban/chimbuk-hill-bandarban/"
@@ -2376,7 +2376,7 @@
   "latitude": 21.733569,
   "longitude": 92.406456,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bandarban/dim-pahar-bandarban/"
@@ -2412,7 +2412,7 @@
   "latitude": 22.222981,
   "longitude": 92.197571,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bandarban/golden-temple/"
@@ -2430,7 +2430,7 @@
   "latitude": 21.929758,
   "longitude": 92.505334,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bandarban/jadipai-waterfall-bandarban/"
@@ -2448,7 +2448,7 @@
   "latitude": 21.705119,
   "longitude": 92.601845,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bandarban/jogi-haphong-bangladesh/"
@@ -2484,7 +2484,7 @@
   "latitude": 21.95,
   "longitude": 92.51459,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bandarban/keokradong/"
@@ -2682,7 +2682,7 @@
   "latitude": 21.6676,
   "longitude": 92.2754,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bandarban/matamuhuri-river-e6ctr/"
@@ -2700,7 +2700,7 @@
   "latitude": 22.18278,
   "longitude": 92.189858,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bandarban/meghla-bandarban/"
@@ -2808,7 +2808,7 @@
   "latitude": 21.720222,
   "longitude": 92.533344,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bandarban/nafakum-waterfall-bandarban/"
@@ -2826,7 +2826,7 @@
   "latitude": 21.422801,
   "longitude": 92.172866,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bandarban/naikhongchhari-lake/"
@@ -2862,7 +2862,7 @@
   "latitude": 22.168627,
   "longitude": 92.209881,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bandarban/nilachol-tourist-spot-bandarban/"
@@ -2952,7 +2952,7 @@
   "latitude": 21.681276,
   "longitude": 92.520599,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bandarban/remakri-bandarban/"
@@ -2988,7 +2988,7 @@
   "latitude": 21.78605,
   "longitude": 92.609545,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bandarban/saka-haphong-bandarban/"
@@ -3024,7 +3024,7 @@
   "latitude": 21.66262,
   "longitude": 92.192049,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bandarban/sangu-wildlife-sanctuary-bandarban/"
@@ -3060,7 +3060,7 @@
   "latitude": 22.151068,
   "longitude": 92.216006,
   "coords_source": "rafintours-schema",
-  "photo_count": 3,
+  "photo_count": 1,
   "aliases": [
    "shailo-propat-waterfall"
   ],
@@ -3080,7 +3080,7 @@
   "latitude": 21.792056,
   "longitude": 92.182234,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bandarban/sukhiya-valley-bandarban/"
@@ -3638,7 +3638,7 @@
   "latitude": 22.137497,
   "longitude": 91.946824,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chandpur/chandpur-belgaon-tea-garden-banshkhali/"
@@ -3764,7 +3764,7 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null,
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Lohagarh_Math"
@@ -3818,7 +3818,7 @@
   "latitude": 23.396405,
   "longitude": 90.59854,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chandpur/mohanpur-parjatan-centre-chandpur/"
@@ -3944,7 +3944,7 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null,
-  "photo_count": 4,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Sholla_Zamindar_Bari"
@@ -3962,7 +3962,7 @@
   "latitude": 23.465258,
   "longitude": 90.694863,
   "coords_source": "wikipedia-en",
-  "photo_count": 1,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Taltoli_Jama_Mosque"
@@ -4124,7 +4124,7 @@
   "latitude": 22.341205,
   "longitude": 91.836887,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/anderkilla-shahi-jame-masjid/"
@@ -4160,7 +4160,7 @@
   "latitude": 22.355297,
   "longitude": 91.827324,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/artist-rashid-choudhury-art-gallery-chattogram/"
@@ -4232,7 +4232,7 @@
   "latitude": 22.312513,
   "longitude": 91.799436,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/bandar-bhaban-park-chattogram/"
@@ -4286,7 +4286,7 @@
   "latitude": 21.989575,
   "longitude": 91.982094,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/banshkhali-eco-park-chittagong/"
@@ -4340,7 +4340,7 @@
   "latitude": 22.727123,
   "longitude": 91.627916,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/baroiyadhala-national-park-chattogram/"
@@ -4502,7 +4502,7 @@
   "latitude": 22.366526,
   "longitude": 91.823766,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/biplob-udyan-victory-garden-chattogram/"
@@ -4628,7 +4628,7 @@
   "latitude": 22.240171,
   "longitude": 91.816642,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/butterfly-park-chattogram/"
@@ -4646,7 +4646,7 @@
   "latitude": 22.240394,
   "longitude": 91.816561,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 3,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/butterfly-park-chittagong/"
@@ -4682,7 +4682,7 @@
   "latitude": 22.47092,
   "longitude": 91.787042,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/central-shaheed-minar-chattogram/"
@@ -4736,7 +4736,7 @@
   "latitude": 22.3498,
   "longitude": 91.8382,
   "coords_source": "wikipedia-en",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Chandanpura_Mosque"
@@ -4772,7 +4772,7 @@
   "latitude": 22.352745,
   "longitude": 91.826054,
   "coords_source": "openstreetmap",
-  "photo_count": 3,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Chatteshwari_Temple"
@@ -4808,7 +4808,7 @@
   "latitude": 22.373774,
   "longitude": 91.773424,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/chattogram-city-gate-chattogram/"
@@ -4898,7 +4898,7 @@
   "latitude": 22.380268,
   "longitude": 91.829537,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/chittagong-park-chattogram/"
@@ -4934,7 +4934,7 @@
   "latitude": 22.35754,
   "longitude": 91.828535,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 3,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/chittagong-war-cemetery/"
@@ -5042,7 +5042,7 @@
   "latitude": 22.461396,
   "longitude": 91.971552,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/cuet-lake-chattogram/"
@@ -5078,7 +5078,7 @@
   "latitude": 22.341846,
   "longitude": 91.832975,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/dc-hill-chattogram/"
@@ -5114,7 +5114,7 @@
   "latitude": 22.27218,
   "longitude": 92.11436,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/dudpukuria-dhopachari-wildlife-sanctuary-chattogram/"
@@ -5132,7 +5132,7 @@
   "latitude": 22.327994,
   "longitude": 91.81498,
   "coords_source": "rafintours-schema",
-  "photo_count": 6,
+  "photo_count": 0,
   "aliases": [
    "ethnologiccal-museum-chattogram",
    "ethnological-museum-sabdar-ali-rd-chattogram"
@@ -5387,7 +5387,7 @@
   "latitude": 22.423102,
   "longitude": 91.796641,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/hillview-park-and-cafe/"
@@ -5423,7 +5423,7 @@
   "latitude": 22.469852,
   "longitude": 91.77918,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/institute-of-marine-science-lake-chattogram/"
@@ -5477,7 +5477,7 @@
   "latitude": 22.32407,
   "longitude": 91.809943,
   "coords_source": "rafintours-schema",
-  "photo_count": 6,
+  "photo_count": 0,
   "aliases": [
    "jamburi-park-chittagong",
    "jamboree-park-chattogram"
@@ -5660,7 +5660,7 @@
   "latitude": 22.769609,
   "longitude": 91.612265,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/khoiyachora-waterfall/"
@@ -6002,7 +6002,7 @@
   "latitude": 22.341688,
   "longitude": 91.832128,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 3,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/nazrul-square-chittagong/"
@@ -6020,7 +6020,7 @@
   "latitude": 22.23856,
   "longitude": 91.816196,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/neval-beach-chattogram/"
@@ -6038,7 +6038,7 @@
   "latitude": 22.333948,
   "longitude": 91.832494,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/new-market-circle-chattogram/"
@@ -6164,7 +6164,7 @@
   "latitude": 22.341456,
   "longitude": 91.822242,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/old-steam-engine-chattogram/"
@@ -6200,7 +6200,7 @@
   "latitude": 22.193293,
   "longitude": 91.814669,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/parki-sea-beach-chittagong/"
@@ -6236,7 +6236,7 @@
   "latitude": 22.235296,
   "longitude": 91.791404,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/patenga-sea-beach/"
@@ -6308,7 +6308,7 @@
   "latitude": 22.486221,
   "longitude": 91.483214,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/sandwip/"
@@ -6380,7 +6380,7 @@
   "latitude": 22.37581,
   "longitude": 91.848398,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/shadhinata-complex/"
@@ -6488,7 +6488,7 @@
   "latitude": 22.389204,
   "longitude": 91.80905,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/shrine-of-bayazid-bostami/"
@@ -6506,7 +6506,7 @@
   "latitude": 22.602423,
   "longitude": 91.670233,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/sitakunda-eco-park/"
@@ -6560,7 +6560,7 @@
   "latitude": 22.672726,
   "longitude": 91.657526,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/sohosrodhara-waterfall-sitakunda/"
@@ -6650,7 +6650,7 @@
   "latitude": 22.471158,
   "longitude": 91.784519,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/swadhinata-smrity-mural-chattogram/"
@@ -6794,7 +6794,7 @@
   "latitude": 22.471018,
   "longitude": 91.793317,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/zero-point-chattogram/"
@@ -6812,7 +6812,7 @@
   "latitude": 22.348249,
   "longitude": 91.823922,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chattogram/zia-memorial-museum-chattogram/"
@@ -7010,7 +7010,7 @@
   "latitude": 21.42687,
   "longitude": 91.97124,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/coxs-bazar/coxsbazar-sea-beach/"
@@ -7136,7 +7136,7 @@
   "latitude": 21.35489,
   "longitude": 92.02627,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/coxs-bazar/himchari-coxsbazar/"
@@ -7154,7 +7154,7 @@
   "latitude": 21.377341,
   "longitude": 92.052743,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/coxs-bazar/himchari-national-park-cox-s-bazar/"
@@ -7172,7 +7172,7 @@
   "latitude": 21.355135,
   "longitude": 92.025755,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/coxs-bazar/himchori-falls-cox-s-bazar/"
@@ -7190,7 +7190,7 @@
   "latitude": 21.231442,
   "longitude": 92.04893,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/coxs-bazar/inani-royal-resort-coxs-bazar/"
@@ -7316,7 +7316,7 @@
   "latitude": 21.864735,
   "longitude": 91.842519,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/coxs-bazar/kutubdia-lighthouse-cox-s-bazar/"
@@ -7406,7 +7406,7 @@
   "latitude": 20.864994,
   "longitude": 92.300491,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/coxs-bazar/mathiner-kup-coxs-bazar/"
@@ -7460,7 +7460,7 @@
   "latitude": 20.915335,
   "longitude": 92.279023,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/coxs-bazar/naf-tourism-park-cox-s-bazar/"
@@ -7496,7 +7496,7 @@
   "latitude": 21.179393,
   "longitude": 92.049498,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/coxs-bazar/patuartek-sea-beach/"
@@ -7586,7 +7586,7 @@
   "latitude": 20.634186,
   "longitude": 92.322232,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/coxs-bazar/saint-martin-north-beach-cox-s-bazar/"
@@ -7748,7 +7748,7 @@
   "latitude": 21.49636,
   "longitude": 91.88937,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/coxs-bazar/sonadia-island/"
@@ -7946,7 +7946,7 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null,
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Bara_Sharifpur_Mosque"
@@ -8270,7 +8270,7 @@
   "latitude": 23.413545,
   "longitude": 91.130603,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/cumilla/magic-paradise-park-comilla/"
@@ -8378,7 +8378,7 @@
   "latitude": 23.425115,
   "longitude": 91.135107,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/cumilla/nobo-shalbon-bihar-comilla/"
@@ -8486,7 +8486,7 @@
   "latitude": 23.436398,
   "longitude": 91.129544,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/cumilla/rupban-mura-comilla/"
@@ -8576,7 +8576,7 @@
   "latitude": 23.426229,
   "longitude": 91.137698,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/cumilla/shalban-bihar-cumilla/"
@@ -8702,7 +8702,7 @@
   "latitude": 23.001931,
   "longitude": 91.37888,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/feni/bijoy-singh-dighi/"
@@ -9008,7 +9008,7 @@
   "latitude": 23.08688,
   "longitude": 91.95699,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/khagrachhari/alutila-tourist-center/"
@@ -9062,7 +9062,7 @@
   "latitude": 23.118395,
   "longitude": 91.991681,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/khagrachhari/gate-khagrachhari/"
@@ -9152,7 +9152,7 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null,
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Khagrachari_Gate"
@@ -9296,7 +9296,7 @@
   "latitude": 23.000952,
   "longitude": 91.738273,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/khagrachhari/ramgarh-lake-khagrachhari/"
@@ -9512,7 +9512,7 @@
   "latitude": 22.955,
   "longitude": 90.812,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/lakshmipur/dalal-bazar-zamindar-bari-lakshmipur/"
@@ -9620,7 +9620,7 @@
   "latitude": 22.945269,
   "longitude": 90.833035,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/lakshmipur/tita-khan-jame-mosque/"
@@ -9836,7 +9836,7 @@
   "latitude": 22.09306,
   "longitude": 91.003806,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/noakhali/nijhum-dwip-national-park-noakhali/"
@@ -10070,7 +10070,7 @@
   "latitude": 22.414041,
   "longitude": 92.414501,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rangamati/dhuppani-waterfall/"
@@ -10232,7 +10232,7 @@
   "latitude": 22.498427,
   "longitude": 92.21781,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rangamati/kaptai-lake/"
@@ -10448,7 +10448,7 @@
   "latitude": 22.640663,
   "longitude": 92.19949,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rangamati/polwel-park-rangamati/"
@@ -10520,7 +10520,7 @@
   "latitude": 22.665498,
   "longitude": 92.17015,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rangamati/rajbana-vihara/"
@@ -10592,7 +10592,7 @@
   "latitude": 23.3838,
   "longitude": 92.2939,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rangamati/sajek-valley-eiybm/"
@@ -10610,7 +10610,7 @@
   "latitude": 22.711554,
   "longitude": 92.259731,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rangamati/shuvolong-hill-rangamati/"
@@ -10628,7 +10628,7 @@
   "latitude": 22.712501,
   "longitude": 92.248622,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rangamati/shuvolong-waterfall/"
@@ -10880,7 +10880,7 @@
   "latitude": 23.879686,
   "longitude": 90.270605,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/amar-ekushey-dhaka/"
@@ -10988,7 +10988,7 @@
   "latitude": 23.71254,
   "longitude": 90.402357,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 3,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/armenian-church-dhaka/"
@@ -11024,7 +11024,7 @@
   "latitude": 23.6223,
   "longitude": 90.5035,
   "coords_source": "wikipedia-en",
-  "photo_count": 4,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Asrafia_Jame_Mosque"
@@ -11042,7 +11042,7 @@
   "latitude": 23.727194,
   "longitude": 90.381528,
   "coords_source": "wikipedia-en",
-  "photo_count": 0,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Azimpur_Mosque"
@@ -11078,7 +11078,7 @@
   "latitude": 23.729421,
   "longitude": 90.412745,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/baitul-mukarram-national-mosque-dhaka/"
@@ -11096,7 +11096,7 @@
   "latitude": 23.881139,
   "longitude": 90.414576,
   "coords_source": "wikipedia-bn",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Baitur_Rauf_Mosque"
@@ -11186,7 +11186,7 @@
   "latitude": 23.751711,
   "longitude": 90.376447,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/bangabandhu-memorial-museum-dhaka/"
@@ -11242,7 +11242,7 @@
   "latitude": 23.724234,
   "longitude": 90.416425,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/bangabhaban-lake-dhaka/"
@@ -11260,7 +11260,7 @@
   "latitude": 23.77946,
   "longitude": 90.380826,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/bangladesh-air-force-museum/"
@@ -11386,7 +11386,7 @@
   "latitude": 23.80103,
   "longitude": 90.418068,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/baridhara-park-dhaka/"
@@ -11692,7 +11692,7 @@
   "latitude": 23.714649,
   "longitude": 90.395236,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/boro-katra-dhaka-2/"
@@ -11764,7 +11764,7 @@
   "latitude": 23.682316,
   "longitude": 90.43676,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/buriganga-eco-park-dhaka/"
@@ -11836,7 +11836,7 @@
   "latitude": 23.716,
   "longitude": 90.3957,
   "coords_source": "wikipedia-en",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Chawk_Mosque%2C_Dhaka"
@@ -11890,7 +11890,7 @@
   "latitude": 23.712964,
   "longitude": 90.396214,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/choto-katra-dhaka/"
@@ -11962,7 +11962,7 @@
   "latitude": 23.72733,
   "longitude": 90.401623,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 3,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/curzon-hall-dhaka/"
@@ -12034,7 +12034,7 @@
   "latitude": 23.723101,
   "longitude": 90.387918,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/dhakeshwari-temple-dhaka/"
@@ -12088,7 +12088,7 @@
   "latitude": 23.746278,
   "longitude": 90.366848,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/dhanmondi-lake/"
@@ -12106,7 +12106,7 @@
   "latitude": 23.743168,
   "longitude": 90.374062,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/dhanmondi-shahi-eidgah-dhaka/"
@@ -12250,7 +12250,7 @@
   "latitude": 23.821644,
   "longitude": 90.395685,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/ecb-lake-dhaka/"
@@ -12322,7 +12322,7 @@
   "latitude": 23.936005,
   "longitude": 90.28985,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/fantasy-kingdom-dhaka/"
@@ -12412,7 +12412,7 @@
   "latitude": 23.812603,
   "longitude": 90.345304,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/greater-flamingo-dhaka/"
@@ -12448,7 +12448,7 @@
   "latitude": 23.88121,
   "longitude": 90.445704,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/green-view-resort-and-convention-centre-dhaka/"
@@ -12466,7 +12466,7 @@
   "latitude": 23.724102,
   "longitude": 90.413207,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/gulistan-park-dhaka/"
@@ -12520,7 +12520,7 @@
   "latitude": 23.801499,
   "longitude": 90.409827,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 3,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/gulshan-lake-park-dhaka/"
@@ -12538,7 +12538,7 @@
   "latitude": 23.8008,
   "longitude": 90.4079,
   "coords_source": "wikipedia-en",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Gulshan_Society_Mosque"
@@ -12556,7 +12556,7 @@
   "latitude": 23.733809,
   "longitude": 90.395325,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/gurdwara-nanak-shahi-dhaka/"
@@ -12610,7 +12610,7 @@
   "latitude": 23.752158,
   "longitude": 90.39983,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/hatirjheel-lake-dhaka/"
@@ -12682,7 +12682,7 @@
   "latitude": 23.722409,
   "longitude": 90.398118,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/hussaini-dalan-old-dhaka/"
@@ -12754,7 +12754,7 @@
   "latitude": 23.707865,
   "longitude": 90.411654,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/jagannath-university-dhaka/"
@@ -12988,7 +12988,7 @@
   "latitude": 23.7369,
   "longitude": 90.4035,
   "coords_source": "wikipedia-en",
-  "photo_count": 4,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Kakrail_Mosque"
@@ -13114,7 +13114,7 @@
   "latitude": 23.659866,
   "longitude": 90.145725,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/khelaram-data-house-dhaka/"
@@ -13204,7 +13204,7 @@
   "latitude": 23.821657,
   "longitude": 90.420369,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/kuril-flyover-lake-dhaka/"
@@ -13348,7 +13348,7 @@
   "latitude": 23.77572,
   "longitude": 90.369685,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/liberation-war-museum-dhaka/"
@@ -13456,7 +13456,7 @@
   "latitude": 23.819224,
   "longitude": 90.392972,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/matikata-lake-dhaka/"
@@ -13636,7 +13636,7 @@
   "latitude": 23.782006,
   "longitude": 90.397262,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/mohakhali-d-o-h-s-park-dhaka/"
@@ -13654,7 +13654,7 @@
   "latitude": 23.619519,
   "longitude": 90.065027,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/moinot-ghat-dhaka/"
@@ -13780,7 +13780,7 @@
   "latitude": 23.911216,
   "longitude": 90.25472,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/national-martyrs-memorial/"
@@ -13798,7 +13798,7 @@
   "latitude": 23.7625,
   "longitude": 90.3785,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/national-parliament-bhaban-dhaka/"
@@ -13816,7 +13816,7 @@
   "latitude": 23.761341,
   "longitude": 90.377637,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 3,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/national-parliament-house/"
@@ -13906,7 +13906,7 @@
   "latitude": 23.724444,
   "longitude": 90.402509,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/nimtoli-deuri-dhaka/"
@@ -13996,7 +13996,7 @@
   "latitude": 23.7,
   "longitude": 90.397811,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/northbrook-hall-dhaka/"
@@ -14014,7 +14014,7 @@
   "latitude": 23.763743,
   "longitude": 90.387352,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/novo-theatre-dhaka/"
@@ -14212,7 +14212,7 @@
   "latitude": 23.846534,
   "longitude": 90.262519,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/raja-harish-chandra-s-palace-dhaka/"
@@ -14230,7 +14230,7 @@
   "latitude": 23.7209,
   "longitude": 90.4236,
   "coords_source": "wikipedia-en",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Ramakrishna_Mission_Temple%2C_Dhaka"
@@ -14248,7 +14248,7 @@
   "latitude": 23.7307,
   "longitude": 90.3996,
   "coords_source": "wikipedia-en",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Ramna_Kali_Temple"
@@ -14266,7 +14266,7 @@
   "latitude": 23.737588,
   "longitude": 90.40129,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/ramna-park-dhaka/"
@@ -14284,7 +14284,7 @@
   "latitude": 23.750546,
   "longitude": 90.357669,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/rayer-bazar-bodhyo-bhumi-dhaka/"
@@ -14356,7 +14356,7 @@
   "latitude": 23.703875,
   "longitude": 90.413468,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/ruplal-house-dhaka/"
@@ -14500,7 +14500,7 @@
   "latitude": 23.759833,
   "longitude": 90.359312,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/sat-gambuj-mosque-dhaka/"
@@ -14554,7 +14554,7 @@
   "latitude": 23.838277,
   "longitude": 90.246573,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/savar-park-dhaka/"
@@ -14806,7 +14806,7 @@
   "latitude": 23.773549,
   "longitude": 90.415287,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/shahid-dr-fazle-rabbi-park-dhaka/"
@@ -14824,7 +14824,7 @@
   "latitude": 23.759473,
   "longitude": 90.36482,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/shahid-park-dhaka/"
@@ -14842,7 +14842,7 @@
   "latitude": 23.737285,
   "longitude": 90.397549,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/shahid-zia-shishu-park-dhaka/"
@@ -14914,7 +14914,7 @@
   "latitude": 23.762834,
   "longitude": 90.378877,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/shangsad-bhaban-lake-dhaka/"
@@ -14932,7 +14932,7 @@
   "latitude": 23.764063,
   "longitude": 90.379163,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/shangshad-bhaban-park-dhaka/"
@@ -14986,7 +14986,7 @@
   "latitude": 23.772983,
   "longitude": 90.365676,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/shyamoli-park-dhaka/"
@@ -15094,7 +15094,7 @@
   "latitude": 23.80854,
   "longitude": 90.34591,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/south-zoo-lake-dhaka/"
@@ -15166,7 +15166,7 @@
   "latitude": 23.7155,
   "longitude": 90.402,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/star-mosque-tara-masjid-dhaka/"
@@ -15328,7 +15328,7 @@
   "latitude": 23.729135,
   "longitude": 90.399926,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/the-mausoleum-of-three-leaders/"
@@ -15382,7 +15382,7 @@
   "latitude": 23.766605,
   "longitude": 90.378173,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/tomb-of-ziaur-rahman-dhaka/"
@@ -15436,7 +15436,7 @@
   "latitude": 23.760487,
   "longitude": 90.349388,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/ulab-lake-dhaka/"
@@ -15526,7 +15526,7 @@
   "latitude": 23.877895,
   "longitude": 90.39447,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dhaka/uttara-lake-dhaka/"
@@ -15706,7 +15706,7 @@
   "latitude": 23.605226,
   "longitude": 89.842378,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/faridpur/faridpur-museum-faridpur/"
@@ -15832,7 +15832,7 @@
   "latitude": 23.561714,
   "longitude": 89.627959,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/faridpur/mathurapur-deul-faridpur/"
@@ -15868,7 +15868,7 @@
   "latitude": 23.341645,
   "longitude": 90.088937,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/faridpur/pathrail-mosque-faridpur/"
@@ -16048,7 +16048,7 @@
   "latitude": 24.047594,
   "longitude": 90.199406,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 3,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/gazipur/baliadi-jamider-bari-gazipur/"
@@ -16138,7 +16138,7 @@
   "latitude": 24.007024,
   "longitude": 90.430567,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/gazipur/bhawal-raj-shamshanswari-gazipur/"
@@ -16156,7 +16156,7 @@
   "latitude": 24.000679,
   "longitude": 90.423236,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/gazipur/bhawal-rajbari-gazipur/"
@@ -16696,7 +16696,7 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null,
-  "photo_count": 1,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Gopalganj_Twin_Temple"
@@ -17164,7 +17164,7 @@
   "latitude": 24.410133,
   "longitude": 91.055427,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/kishoreganj/mithamoin-haor/"
@@ -17182,7 +17182,7 @@
   "latitude": 24.440543,
   "longitude": 90.775824,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/kishoreganj/narashunda-lakecity-kishoreganj/"
@@ -17256,7 +17256,7 @@
   "latitude": 24.495623,
   "longitude": 90.800929,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/kishoreganj/poet-chandrabati-mandir/"
@@ -17490,7 +17490,7 @@
   "latitude": 23.166029,
   "longitude": 90.205892,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/madaripur/madaripur-sokuni-lake/"
@@ -17616,7 +17616,7 @@
   "latitude": 23.994706,
   "longitude": 90.042353,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/manikganj/baliati-jamidar-bari-palace/"
@@ -17652,7 +17652,7 @@
   "latitude": 23.847386,
   "longitude": 89.998981,
   "coords_source": "openstreetmap",
-  "photo_count": 3,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Beutha_Bridge"
@@ -17706,7 +17706,7 @@
   "latitude": 23.78,
   "longitude": 90.05,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/manikganj/machain-shahi-mosque/"
@@ -17904,7 +17904,7 @@
   "latitude": 23.53096,
   "longitude": 90.220443,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/munshiganj/bikrampur-museum-munshiganj/"
@@ -18048,7 +18048,7 @@
   "latitude": 23.47905,
   "longitude": 90.253908,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/munshiganj/mawa-resort-munshigonj/"
@@ -18120,7 +18120,7 @@
   "latitude": 23.4443,
   "longitude": 90.261,
   "coords_source": "wikipedia-en",
-  "photo_count": 2,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Padma_Bridge_Wildlife_Sanctuary"
@@ -18264,7 +18264,7 @@
   "latitude": 23.51884,
   "longitude": 90.249177,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/munshiganj/sir-jagadishchandra-bose-institution-munshiganj/"
@@ -18444,7 +18444,7 @@
   "latitude": 23.64898,
   "longitude": 90.600115,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/narayanganj/bangladesh-folk-art-and-craft-foundation/"
@@ -18462,7 +18462,7 @@
   "latitude": 23.649172,
   "longitude": 90.600166,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/narayanganj/bangladesh-folk-art-craft-foundation-narayanganj/"
@@ -18804,7 +18804,7 @@
   "latitude": 23.656298,
   "longitude": 90.605467,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/narayanganj/panam-city/"
@@ -18822,7 +18822,7 @@
   "latitude": 23.84559,
   "longitude": 90.487519,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/narayanganj/purbachal-eco-park-narayanganj/"
@@ -19002,7 +19002,7 @@
   "latitude": 23.648656,
   "longitude": 90.601584,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/narayanganj/zainul-folk-arts-crafts-museum-narayanganj/"
@@ -19416,7 +19416,7 @@
   "latitude": 24.092434,
   "longitude": 90.825365,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/narsingdi/wari-boteshwar-narsingdi/"
@@ -19650,7 +19650,7 @@
   "latitude": 23.79,
   "longitude": 89.42,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rajbari/pangsha-railway-heritage/"
@@ -19992,7 +19992,7 @@
   "latitude": 23.207517,
   "longitude": 90.347295,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/shariatpur/shariatpur-shahid-minar-shariatpur/"
@@ -20028,7 +20028,7 @@
   "latitude": 24.598446,
   "longitude": 89.872531,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/tangail/201-dome-mosque-tangail/"
@@ -20064,7 +20064,7 @@
   "latitude": 24.184085,
   "longitude": 89.911415,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 3,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/tangail/atia-mosque-tangail/"
@@ -20082,7 +20082,7 @@
   "latitude": 24.264409,
   "longitude": 89.922333,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/tangail/dc-lake-and-park-tangail/"
@@ -20118,7 +20118,7 @@
   "latitude": 24.640796,
   "longitude": 90.032284,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/tangail/dhaka-beel-tangail/"
@@ -20172,7 +20172,7 @@
   "latitude": 24.6754,
   "longitude": 89.95505,
   "coords_source": "wikipedia-en",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Dhanbari_Zamindar_Bari"
@@ -20406,7 +20406,7 @@
   "latitude": 24.703775,
   "longitude": 90.077296,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/tangail/madhupur-national-park/"
@@ -20586,7 +20586,7 @@
   "latitude": 24.1414,
   "longitude": 90.0183,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/tangail/pakulla-zamindar-bari-2kgbx/"
@@ -20712,7 +20712,7 @@
   "latitude": 24.234771,
   "longitude": 89.892491,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/tangail/prottoy-71-tangail/"
@@ -20820,7 +20820,7 @@
   "latitude": 24.263949,
   "longitude": 89.915316,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/tangail/sp-park-tangail/"
@@ -21054,7 +21054,7 @@
   "latitude": 22.671494,
   "longitude": 89.658055,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bagerhat/chandra-mahal-eco-park-bagerhat/"
@@ -21270,7 +21270,7 @@
   "latitude": 22.660933,
   "longitude": 89.758373,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bagerhat/khan-jahan-ali-mazar/"
@@ -21396,7 +21396,7 @@
   "latitude": 22.49422,
   "longitude": 89.601617,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bagerhat/mongla-port-bagerhat/"
@@ -21576,7 +21576,7 @@
   "latitude": 22.673576,
   "longitude": 89.741203,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bagerhat/shaat-gombuj-mosque/"
@@ -21666,7 +21666,7 @@
   "latitude": 21.968247,
   "longitude": 89.794328,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bagerhat/sundarbans-east-wildlife-sanctuary-bagerhat/"
@@ -21684,7 +21684,7 @@
   "latitude": 22.661798,
   "longitude": 89.754017,
   "coords_source": "wikipedia-en",
-  "photo_count": 1,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Zinda_Pir%27s_Tomb_Complex"
@@ -21720,7 +21720,7 @@
   "latitude": 23.769667,
   "longitude": 88.943859,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chuadanga/alamdanga-boddhovumi-chuadanga/"
@@ -21774,7 +21774,7 @@
   "latitude": 23.526903,
   "longitude": 88.797259,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/chuadanga/darshana-chuadanga/"
@@ -22116,7 +22116,7 @@
   "latitude": 23.011616,
   "longitude": 89.432414,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/jashore/egaro-shib-mondir-jashore/"
@@ -22242,7 +22242,7 @@
   "latitude": 23.16749,
   "longitude": 89.207413,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/jashore/july-memorial-jashore/"
@@ -22602,7 +22602,7 @@
   "latitude": 23.547681,
   "longitude": 89.122745,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/jhenaidah/johan-dream-valley-park/"
@@ -22620,7 +22620,7 @@
   "latitude": 23.30588,
   "longitude": 89.136559,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/jhenaidah/jor-bangla-masjid-jhenaidah/"
@@ -22710,7 +22710,7 @@
   "latitude": 23.562126,
   "longitude": 89.185075,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/jhenaidah/miyar-dalan-jhenaidah/"
@@ -22800,7 +22800,7 @@
   "latitude": 23.30413,
   "longitude": 89.14917,
   "coords_source": "wikipedia-en",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Pathagar_Mosque"
@@ -22854,7 +22854,7 @@
   "latitude": 23.545133,
   "longitude": 89.165283,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/jhenaidah/shaheed-minar-jhenaidah/"
@@ -22872,7 +22872,7 @@
   "latitude": 23.68636,
   "longitude": 89.24126,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/jhenaidah/shailkupa-shahi-mosque/"
@@ -22944,7 +22944,7 @@
   "latitude": 22.832124,
   "longitude": 89.553904,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/khulna/7-no-ghat-khulna/"
@@ -23178,7 +23178,7 @@
   "latitude": 22.804509,
   "longitude": 89.536483,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/khulna/flower-garden-khulna/"
@@ -23232,7 +23232,7 @@
   "latitude": 22.81606,
   "longitude": 89.565602,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/khulna/hadis-park-khulna/"
@@ -23304,7 +23304,7 @@
   "latitude": 22.627602,
   "longitude": 89.264145,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/khulna/house-of-sir-prafulla-chandra-roy-khulna/"
@@ -23430,7 +23430,7 @@
   "latitude": 22.777623,
   "longitude": 89.584233,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/khulna/khan-jahan-ali-bridge-khulna/"
@@ -23448,7 +23448,7 @@
   "latitude": 22.821129,
   "longitude": 89.551835,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/khulna/khulna-divisional-museum/"
@@ -23466,7 +23466,7 @@
   "latitude": 22.798228,
   "longitude": 89.528628,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/khulna/khulna-zero-point-khulna/"
@@ -23484,7 +23484,7 @@
   "latitude": 21.854464,
   "longitude": 89.770257,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/khulna/kotka-sea-beach/"
@@ -23538,7 +23538,7 @@
   "latitude": 22.900243,
   "longitude": 89.504676,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/khulna/kuet-lake-khulna/"
@@ -23790,7 +23790,7 @@
   "latitude": 22.297178,
   "longitude": 89.566476,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/khulna/sundarban/"
@@ -23808,7 +23808,7 @@
   "latitude": 21.84842,
   "longitude": 89.393132,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/khulna/sundarbans-south-wildlife-sanctuary-khulna/"
@@ -23898,7 +23898,7 @@
   "latitude": 23.888734,
   "longitude": 89.136929,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/kushtia/crack-international-art-camp-kushtia/"
@@ -23952,7 +23952,7 @@
   "latitude": 23.725629,
   "longitude": 89.147923,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/kushtia/iu-botanical-garden-kushtia/"
@@ -23970,7 +23970,7 @@
   "latitude": 23.774953,
   "longitude": 89.055133,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/kushtia/jhaudia-shahi-masjid-kushtia/"
@@ -24042,7 +24042,7 @@
   "latitude": 23.911288,
   "longitude": 89.122328,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/kushtia/kushtia-municipality-museum-kushtia/"
@@ -24078,7 +24078,7 @@
   "latitude": 23.895789,
   "longitude": 89.152121,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/kushtia/lalon-shahs-mazar/"
@@ -24204,7 +24204,7 @@
   "latitude": 23.901899,
   "longitude": 89.118738,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/kushtia/shahid-minar-kushtia/"
@@ -24348,7 +24348,7 @@
   "latitude": 23.903051,
   "longitude": 89.120715,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/kushtia/zia-park-kushtia/"
@@ -24600,7 +24600,7 @@
   "latitude": 23.74117,
   "longitude": 88.678194,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/meherpur/amjhupi-neelkuthi-meherpur/"
@@ -24690,7 +24690,7 @@
   "latitude": 23.76649,
   "longitude": 88.6408,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/meherpur/meherpur-shaheed-minar-meherpur/"
@@ -24726,7 +24726,7 @@
   "latitude": 23.649027,
   "longitude": 88.597514,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/meherpur/mujibnagar-complex-museum/"
@@ -24924,7 +24924,7 @@
   "latitude": 23.15818,
   "longitude": 89.503611,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/narail/s-m-sultan-memorial-gallery-narail/"
@@ -25410,7 +25410,7 @@
   "latitude": 24.923084,
   "longitude": 89.949879,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/jamalpur/doyamoyee-temple-jamalpur/"
@@ -25572,7 +25572,7 @@
   "latitude": 24.939218,
   "longitude": 89.936366,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/jamalpur/shah-jamal-shrine-jamalpur/"
@@ -25626,7 +25626,7 @@
   "latitude": 24.765743,
   "longitude": 90.401871,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 3,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/mymensingh/alexander-castle-mymensingh/"
@@ -25734,7 +25734,7 @@
   "latitude": 24.770069,
   "longitude": 90.399714,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/mymensingh/brahmaputra-river-mymensingh/"
@@ -26166,7 +26166,7 @@
   "latitude": 24.761836,
   "longitude": 90.40305,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/mymensingh/shoshi-lodge/"
@@ -26220,7 +26220,7 @@
   "latitude": 24.722478,
   "longitude": 90.439133,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/mymensingh/tsc-lake-mymensingh/"
@@ -26652,7 +26652,7 @@
   "latitude": 25.12,
   "longitude": 90.68,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/netrakona/someshwari-river-sands/"
@@ -26670,7 +26670,7 @@
   "latitude": 25.128,
   "longitude": 90.685,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/netrakona/susang-durgapur-rajbari-palace-netrakona/"
@@ -26778,7 +26778,7 @@
   "latitude": 25.245591,
   "longitude": 90.047109,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sherpur/gajni-lake-sherpur/"
@@ -26850,7 +26850,7 @@
   "latitude": 25.205706,
   "longitude": 90.150066,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sherpur/modhutila-eco-park-sherpur/"
@@ -27102,7 +27102,7 @@
   "latitude": 24.822394,
   "longitude": 89.360233,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bogura/bogra-c-b-park-bogura/"
@@ -27354,7 +27354,7 @@
   "latitude": 24.954579,
   "longitude": 89.347826,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bogura/jiyat-kunda-bogura/"
@@ -27390,7 +27390,7 @@
   "latitude": 24.892036,
   "longitude": 89.580659,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bogura/kali-thola-ghat-bogura/"
@@ -27444,7 +27444,7 @@
   "latitude": 24.96111,
   "longitude": 89.34278,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bogura/mahasthangarh/"
@@ -27678,7 +27678,7 @@
   "latitude": 24.955047,
   "longitude": 89.346987,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bogura/parshuram-prashad-palace-bogra/"
@@ -27876,7 +27876,7 @@
   "latitude": 24.983038,
   "longitude": 89.297485,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/bogura/vasu-vihara-bogra/"
@@ -27984,7 +27984,7 @@
   "latitude": 24.831897,
   "longitude": 88.150272,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/nawabganj/dhoniachak-mosque-chapainawabganj/"
@@ -28128,7 +28128,7 @@
   "latitude": 24.817734,
   "longitude": 88.139619,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/nawabganj/mughal-tahakhana-chapainawabganj/"
@@ -28380,7 +28380,7 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null,
-  "photo_count": 4,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Gopinathpur_Temple"
@@ -28668,7 +28668,7 @@
   "latitude": 25.178089,
   "longitude": 88.863696,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/naogaon/altadighi-national-park-naogaon/"
@@ -28812,7 +28812,7 @@
   "latitude": 24.932465,
   "longitude": 88.971416,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/naogaon/halud-vihara-naogaon/"
@@ -28938,7 +28938,7 @@
   "latitude": 25.125867,
   "longitude": 88.589778,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/naogaon/liberation-war-monument-naogaon/"
@@ -28956,7 +28956,7 @@
   "latitude": 24.81318,
   "longitude": 88.941218,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/naogaon/naogaon-zilla-parishad-park-naogaon/"
@@ -29010,7 +29010,7 @@
   "latitude": 25.031183,
   "longitude": 88.98065,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/naogaon/paharpur-bihar-museum-naogaon/"
@@ -29154,7 +29154,7 @@
   "latitude": 24.36441,
   "longitude": 88.990809,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 3,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/natore/chalan-beel-natore/"
@@ -29334,7 +29334,7 @@
   "latitude": 24.4202,
   "longitude": 88.9915,
   "coords_source": "wikipedia-en",
-  "photo_count": 1,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Natore_Rajbari"
@@ -29370,7 +29370,7 @@
   "latitude": 24.44085,
   "longitude": 89.010211,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/natore/uttara-gonovobon-natore/"
@@ -29424,7 +29424,7 @@
   "latitude": 24.225,
   "longitude": 89.285,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/pabna/chatmohar-shahi-mosque-pabna/"
@@ -29532,7 +29532,7 @@
   "latitude": 24.07,
   "longitude": 89.03,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/pabna/hardinge-bridge-lalon-shah-bridge-viewpoint/"
@@ -29748,7 +29748,7 @@
   "latitude": 24.004706,
   "longitude": 89.231673,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/pabna/tarash-rajbari-pabna/"
@@ -29874,7 +29874,7 @@
   "latitude": 24.362012,
   "longitude": 88.598109,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rajshahi/boro-kuthi-rajshahi/"
@@ -29892,7 +29892,7 @@
   "latitude": 24.368516,
   "longitude": 88.639784,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rajshahi/central-shahid-minar-rajshahi/"
@@ -30180,7 +30180,7 @@
   "latitude": 24.363178,
   "longitude": 88.589166,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rajshahi/lalon-shah-park-rajshahi/"
@@ -30270,7 +30270,7 @@
   "latitude": 24.368887,
   "longitude": 88.571925,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rajshahi/novo-theatre-rajshahi/"
@@ -30306,7 +30306,7 @@
   "latitude": 24.361877,
   "longitude": 88.604226,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rajshahi/padma-garden-rajshahi/"
@@ -30360,7 +30360,7 @@
   "latitude": 24.361868,
   "longitude": 88.83673,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rajshahi/puthia-rajbari-rajshahi/"
@@ -30378,7 +30378,7 @@
   "latitude": 24.37443,
   "longitude": 88.604111,
   "coords_source": "rafintours-schema",
-  "photo_count": 3,
+  "photo_count": 0,
   "aliases": [
    "kamruzzaman-chottor-rajshahi"
   ],
@@ -30398,7 +30398,7 @@
   "latitude": 24.367137,
   "longitude": 88.570682,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rajshahi/rajshahi-central-zoo/"
@@ -30632,7 +30632,7 @@
   "latitude": 24.399319,
   "longitude": 88.610555,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rajshahi/shishu-park-rajshahi/"
@@ -30722,7 +30722,7 @@
   "latitude": 24.36827,
   "longitude": 88.636924,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rajshahi/the-martyred-intellectual-memorial-rajshahi/"
@@ -30758,7 +30758,7 @@
   "latitude": 24.368194,
   "longitude": 88.637636,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rajshahi/university-of-rajshahi/"
@@ -30812,7 +30812,7 @@
   "latitude": 24.377092,
   "longitude": 88.61867,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rajshahi/vodra-lake-rajshahi/"
@@ -30830,7 +30830,7 @@
   "latitude": 24.365344,
   "longitude": 88.599947,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rajshahi/zero-point-rajshahi/"
@@ -30956,7 +30956,7 @@
   "latitude": 24.399572,
   "longitude": 89.774972,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 3,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sirajganj/jamuna-bangabandhu-bridge/"
@@ -30974,7 +30974,7 @@
   "latitude": 24.408395,
   "longitude": 89.747073,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sirajganj/jomuna-eco-park-sirajganj/"
@@ -31658,7 +31658,7 @@
   "latitude": 25.790205,
   "longitude": 88.666558,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dinajpur/kantajew-temple/"
@@ -31676,7 +31676,7 @@
   "latitude": 25.788976,
   "longitude": 88.668906,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dinajpur/kantanagar-archaeological-museum-dinajpur/"
@@ -31766,7 +31766,7 @@
   "latitude": 25.549777,
   "longitude": 88.622612,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dinajpur/ramsagar-dighi-dinajpur/"
@@ -31838,7 +31838,7 @@
   "latitude": 25.265,
   "longitude": 89.245,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dinajpur/singra-national-park-dinajpur/"
@@ -31874,7 +31874,7 @@
   "latitude": 25.251978,
   "longitude": 89.212322,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/dinajpur/sura-mosque-dinajpur/"
@@ -32018,7 +32018,7 @@
   "latitude": 25.402252,
   "longitude": 89.420844,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/gaibandha/jamalpur-shahi-masjid-gaibandha/"
@@ -32360,7 +32360,7 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null,
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Koteshwar_Shiva_Mandir"
@@ -33098,7 +33098,7 @@
   "latitude": 26.18,
   "longitude": 89.05,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/nilphamari/teesta-barrage-project-scenic-point/"
@@ -33134,7 +33134,7 @@
   "latitude": 26.633048,
   "longitude": 88.414804,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/panchagarh/banglabandha-zero-point-panchagarh/"
@@ -33368,7 +33368,7 @@
   "latitude": 26.286057,
   "longitude": 88.443244,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 3,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/panchagarh/mirzapur-shahi-masjid/"
@@ -33386,7 +33386,7 @@
   "latitude": 26.333979,
   "longitude": 88.558076,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/panchagarh/rocks-museum-panchagarh/"
@@ -33728,7 +33728,7 @@
   "latitude": 25.5783,
   "longitude": 89.2695,
   "coords_source": "wikipedia-en",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://en.wikipedia.org/wiki/Mithapukur_Mosque"
@@ -33818,7 +33818,7 @@
   "latitude": 25.740429,
   "longitude": 89.254329,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 3,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/rangpur/shapla-chattar-rangpur/"
@@ -34052,7 +34052,7 @@
   "latitude": 25.864091,
   "longitude": 88.148657,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/thakurgaon/haripur-rajbari-thakurgaon/"
@@ -34430,7 +34430,7 @@
   "latitude": 24.351425,
   "longitude": 91.697909,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/moulvibazar/baikka-beel-moulvibazar/"
@@ -34736,7 +34736,7 @@
   "latitude": 24.167324,
   "longitude": 91.911603,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 3,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/moulvibazar/hum-hum-waterfall/"
@@ -34772,7 +34772,7 @@
   "latitude": 24.409207,
   "longitude": 92.079599,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/moulvibazar/kala-pahar-moulvibazar/"
@@ -34826,7 +34826,7 @@
   "latitude": 24.461256,
   "longitude": 91.745079,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/moulvibazar/khoja-mosque-moulvibazar/"
@@ -34862,7 +34862,7 @@
   "latitude": 24.3414,
   "longitude": 91.79776,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/moulvibazar/lawachara-national-park/"
@@ -35330,7 +35330,7 @@
   "latitude": 25.196279,
   "longitude": 91.174469,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sunamganj/niladri-limestone-lake/"
@@ -35492,7 +35492,7 @@
   "latitude": 25.14,
   "longitude": 91.0883,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sunamganj/tanguar-haor-gpgww/"
@@ -35600,7 +35600,7 @@
   "latitude": 24.888367,
   "longitude": 91.867769,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sylhet/ali-amjad-s-clock-sylhet/"
@@ -35618,7 +35618,7 @@
   "latitude": 24.888365,
   "longitude": 91.867728,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sylhet/ali-amjads-clock-sylhet/"
@@ -35672,7 +35672,7 @@
   "latitude": 25.16951,
   "longitude": 91.88663,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sylhet/bisnakandi/"
@@ -35726,7 +35726,7 @@
   "latitude": 25.156968,
   "longitude": 92.121679,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sylhet/dibir-haor/"
@@ -35816,7 +35816,7 @@
   "latitude": 24.894779,
   "longitude": 91.867233,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sylhet/hason-raja-museum-sylhet/"
@@ -35834,7 +35834,7 @@
   "latitude": 24.90222,
   "longitude": 91.86604,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sylhet/hazrat-shahjalal-mazar/"
@@ -36158,7 +36158,7 @@
   "latitude": 24.929321,
   "longitude": 91.867066,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sylhet/malnicherra-tea-garden/"
@@ -36230,7 +36230,7 @@
   "latitude": 24.894903,
   "longitude": 91.867237,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 1,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sylhet/museum-of-raja-s-sylhet/"
@@ -36320,7 +36320,7 @@
   "latitude": 25.014175,
   "longitude": 91.918725,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 4,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sylhet/ratargul-swamp-forest/"
@@ -36410,7 +36410,7 @@
   "latitude": 24.919613,
   "longitude": 91.833075,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sylhet/sust-lake-sylhet/"
@@ -36428,7 +36428,7 @@
   "latitude": 24.898761,
   "longitude": 91.868095,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sylhet/sylhet-central-shahid-minar-sylhet/"
@@ -36536,7 +36536,7 @@
   "latitude": 24.91678,
   "longitude": 91.907415,
   "coords_source": "rafintours-rtg-api",
-  "photo_count": 2,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/places/sylhet/tilagorh-eco-park-sylhet/"

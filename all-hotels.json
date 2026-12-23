@@ -552,7 +552,7 @@
   "latitude": 22.706,
   "longitude": 90.3665,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-ali-international-barishal-barishal/"
@@ -642,7 +642,7 @@
   "latitude": 22.708,
   "longitude": 90.372,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-gagan-barishal-barishal/"
@@ -1164,7 +1164,7 @@
   "latitude": 22.139598,
   "longitude": 90.740018,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/my-village-home-bhola/"
@@ -1794,7 +1794,7 @@
   "latitude": 21.815,
   "longitude": 90.122,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/kuakata-beach-national-hotel-patuakhali/"
@@ -1812,7 +1812,7 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null,
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/kuakata-cottage-and-resort-patuakhali/"
@@ -1830,7 +1830,7 @@
   "latitude": 21.819,
   "longitude": 90.118,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/kuakata-grand-hotel-sea-resort-patuakhali/"
@@ -2226,7 +2226,7 @@
   "latitude": 22.585,
   "longitude": 89.981,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-baleshwar-pirojpur-pirojpur/"
@@ -2550,7 +2550,7 @@
   "latitude": 21.985,
   "longitude": 92.515,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [
    "boga-lake-cottge-bandarban",
    "boga-lake-cottage-bandarban"
@@ -3219,7 +3219,7 @@
   "latitude": 21.942,
   "longitude": 92.325,
   "coords_source": "rafintours-schema",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/nilgiri-hill-resort-bandarban/"
@@ -3651,7 +3651,7 @@
   "latitude": 23.967,
   "longitude": 91.118,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-titas-brahmanbaria-brahmanbaria/"
@@ -5165,7 +5165,7 @@
   "latitude": 22.3255,
   "longitude": 91.8125,
   "coords_source": "rafintours-schema",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-agrabad-chattogram-chattogram/"
@@ -7217,7 +7217,7 @@
   "latitude": 22.335721,
   "longitude": 91.832119,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/regent-park-chattogram/"
@@ -7541,7 +7541,7 @@
   "latitude": 22.33699,
   "longitude": 91.793783,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/the-palace-24-chattogram/"
@@ -8081,7 +8081,7 @@
   "latitude": 20.625304,
   "longitude": 92.326096,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/coral-view-cox-s-bazar/"
@@ -8117,7 +8117,7 @@
   "latitude": 21.443808,
   "longitude": 91.974897,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/dhaka-hotel-cox-s-bazar/"
@@ -8873,7 +8873,7 @@
   "latitude": 21.425,
   "longitude": 91.981,
   "coords_source": "rafintours-schema",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-sea-palace-cox-s-bazar/"
@@ -9197,7 +9197,7 @@
   "latitude": 21.425657,
   "longitude": 91.978388,
   "coords_source": "rafintours-schema",
-  "photo_count": 1,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/long-beach-cox-s-bazar/"
@@ -9449,7 +9449,7 @@
   "latitude": 21.431908,
   "longitude": 91.974392,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/motel-probal-cox-s-bazar/"
@@ -10079,7 +10079,7 @@
   "latitude": 21.4172,
   "longitude": 91.9806,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/sayeman-beach-resort-cox-s-bazar/"
@@ -10115,7 +10115,7 @@
   "latitude": 21.420717,
   "longitude": 91.981924,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/sea-hill-rest-house-cox-s-bazar/"
@@ -10151,7 +10151,7 @@
   "latitude": 21.421588,
   "longitude": 91.978091,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/sea-princess-cox-s-bazar/"
@@ -10187,7 +10187,7 @@
   "latitude": 21.4255,
   "longitude": 91.9772,
   "coords_source": "rafintours-schema",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/seagull-hotel-cox-s-bazar-cox-s-bazar/"
@@ -10313,7 +10313,7 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null,
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/sky-eco-resort-cox-s-bazar/"
@@ -13089,7 +13089,7 @@
   "latitude": 22.651,
   "longitude": 92.179,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-sufia-international-rangamati-rangamati/"
@@ -13143,7 +13143,7 @@
   "latitude": 22.648,
   "longitude": 92.178,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/kaptai-lake-paradise-resort-rangamati/"
@@ -13611,7 +13611,7 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null,
-  "photo_count": 0,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/sajek-eco-cottage-rangamati/"
@@ -14115,7 +14115,7 @@
   "latitude": 23.764823,
   "longitude": 90.424765,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/banasree-tower-dhaka/"
@@ -14277,7 +14277,7 @@
   "latitude": 23.786919,
   "longitude": 90.41726,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/beverly-hills-dhaka/"
@@ -14457,7 +14457,7 @@
   "latitude": 23.779789,
   "longitude": 90.410141,
   "coords_source": "rafintours-schema",
-  "photo_count": 1,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/brac-inn-dhaka/"
@@ -14583,7 +14583,7 @@
   "latitude": 23.760558,
   "longitude": 90.434346,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/crescent-park-dhaka/"
@@ -14673,7 +14673,7 @@
   "latitude": 23.8293,
   "longitude": 90.4208,
   "coords_source": "rafintours-schema",
-  "photo_count": 2,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/dhaka-regency-hotel-resort-dhaka/"
@@ -15339,7 +15339,7 @@
   "latitude": 23.7663,
   "longitude": 90.3995,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/holiday-inn-dhaka-city-centre-dhaka/"
@@ -15447,7 +15447,7 @@
   "latitude": 23.730515,
   "longitude": 90.416163,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-al-raj-dhaka/"
@@ -15915,7 +15915,7 @@
   "latitude": 23.756532,
   "longitude": 90.389918,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-firmgate-dhaka/"
@@ -16257,7 +16257,7 @@
   "latitude": 23.734578,
   "longitude": 90.41772,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [
    "hotel-moon-dhaka"
   ],
@@ -17339,7 +17339,7 @@
   "latitude": 23.802117,
   "longitude": 90.408588,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/lake-castle-hotel-dhaka/"
@@ -18491,7 +18491,7 @@
   "latitude": 23.727392,
   "longitude": 90.411371,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/residence-inn-dhaka/"
@@ -18563,7 +18563,7 @@
   "latitude": 23.731143,
   "longitude": 90.372987,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/ripon-s-house-dhaka/"
@@ -19139,7 +19139,7 @@
   "latitude": 23.743356,
   "longitude": 90.412618,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/sky-city-hotel-dhaka/"
@@ -19211,7 +19211,7 @@
   "latitude": 23.810575,
   "longitude": 90.368003,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/sugandha-dhaka/"
@@ -19427,7 +19427,7 @@
   "latitude": 23.7937,
   "longitude": 90.4137,
   "coords_source": "rafintours-schema",
-  "photo_count": 5,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/the-westin-dhaka-dhaka-city/"
@@ -19769,7 +19769,7 @@
   "latitude": 23.6055,
   "longitude": 89.8425,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/faridpur-zila-parishad-dak-bungalow/"
@@ -19913,7 +19913,7 @@
   "latitude": 23.607,
   "longitude": 89.838,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-padma-faridpur/"
@@ -20219,7 +20219,7 @@
   "latitude": 23.609,
   "longitude": 89.835,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/rajbari-road-grand-hotel-faridpur/"
@@ -21929,7 +21929,7 @@
   "latitude": 23.1665,
   "longitude": 90.1995,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/madaripur-circuit-house/"
@@ -22109,7 +22109,7 @@
   "latitude": 23.785,
   "longitude": 89.782,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-padma-manikganj-manikganj/"
@@ -22904,7 +22904,7 @@
   "latitude": 23.624,
   "longitude": 90.505,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-taj-narayanganj-narayanganj/"
@@ -23048,7 +23048,7 @@
   "latitude": 23.615,
   "longitude": 90.509,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/shitalakshya-river-view-hotel-narayanganj/"
@@ -23066,7 +23066,7 @@
   "latitude": 23.649,
   "longitude": 90.598,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/sonargaon-museum-rest-house-narayanganj/"
@@ -23084,7 +23084,7 @@
   "latitude": 23.648,
   "longitude": 90.605,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/sonargaon-royal-resort-narayanganj/"
@@ -23246,7 +23246,7 @@
   "latitude": 23.922,
   "longitude": 90.719,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-meghna-narsingdi-narsingdi/"
@@ -23534,7 +23534,7 @@
   "latitude": 23.758,
   "longitude": 89.651,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-padma-bridge-view-rajbari/"
@@ -23714,7 +23714,7 @@
   "latitude": 23.755,
   "longitude": 89.641,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/rajbari-zila-parishad-dak-bungalow-rajbari/"
@@ -23804,7 +23804,7 @@
   "latitude": 23.365,
   "longitude": 90.345,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-jajira-shariatpur/"
@@ -24364,7 +24364,7 @@
   "latitude": 24.645,
   "longitude": 90.115,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/madhupur-national-park-forest-rest-house-tangail/"
@@ -24400,7 +24400,7 @@
   "latitude": 24.165,
   "longitude": 90.045,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/mohera-zamindar-bari-heritage-guest-house-tangail/"
@@ -25084,7 +25084,7 @@
   "latitude": 22.674,
   "longitude": 89.742,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/shat-gombuj-parjatan-rest-house-bagerhat/"
@@ -26596,7 +26596,7 @@
   "latitude": 22.8175,
   "longitude": 89.5575,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-green-city-international-khulna/"
@@ -26902,7 +26902,7 @@
   "latitude": 22.827,
   "longitude": 89.551,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/khulna-circuit-house-khulna/"
@@ -27568,7 +27568,7 @@
   "latitude": 23.902,
   "longitude": 89.12,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/kushtia-zila-parishad-dak-bungalow-kushtia/"
@@ -28000,7 +28000,7 @@
   "latitude": 23.773,
   "longitude": 88.631,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-bhairab-meherpur-meherpur/"
@@ -28108,7 +28108,7 @@
   "latitude": 23.775,
   "longitude": 88.633,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-sonali-meherpur-meherpur/"
@@ -28180,7 +28180,7 @@
   "latitude": 23.652,
   "longitude": 88.587,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/mujibnagar-complex-guest-house-meherpur/"
@@ -28378,7 +28378,7 @@
   "latitude": 23.179,
   "longitude": 89.509,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-chitra-narail-narail/"
@@ -29404,7 +29404,7 @@
   "latitude": 24.9225,
   "longitude": 89.9495,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/jamalpur-zila-parishad-dak-bungalow/"
@@ -29494,7 +29494,7 @@
   "latitude": 24.733337,
   "longitude": 90.432245,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/bau-guest-house-mymensingh/"
@@ -29602,7 +29602,7 @@
   "latitude": 24.76822,
   "longitude": 90.398368,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/dc-bungalow-mymensingh/"
@@ -30160,7 +30160,7 @@
   "latitude": 24.762,
   "longitude": 90.398,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/mymensingh-circuit-house-mymensingh/"
@@ -30178,7 +30178,7 @@
   "latitude": 24.758,
   "longitude": 90.402,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/mymensingh-zila-parishad-dak-bungalow-mymensingh/"
@@ -30790,7 +30790,7 @@
   "latitude": 24.8765,
   "longitude": 90.726,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-city-netrakona-netrakona/"
@@ -30970,7 +30970,7 @@
   "latitude": 24.804922,
   "longitude": 90.751965,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/madanpur-dak-bungalow-netrakona/"
@@ -31042,7 +31042,7 @@
   "latitude": 24.876,
   "longitude": 90.725,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/netrakona-zila-parishad-dak-bungalow-netrakona/"
@@ -32086,7 +32086,7 @@
   "latitude": 24.962377,
   "longitude": 89.346317,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/mahasthangarh-museum-rest-house-bogura/"
@@ -32608,7 +32608,7 @@
   "latitude": 24.598,
   "longitude": 88.277,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-mahananda-nawabganj-nawabganj/"
@@ -33328,7 +33328,7 @@
   "latitude": 24.808043,
   "longitude": 88.946936,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-jamuna-naogaon/"
@@ -33508,7 +33508,7 @@
   "latitude": 24.752,
   "longitude": 88.685,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 4,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/kushumba-shahi-rest-house-naogaon/"
@@ -33688,7 +33688,7 @@
   "latitude": 25.030967,
   "longitude": 88.979382,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/somapura-mahavihara-guest-house-naogaon/"
@@ -34660,7 +34660,7 @@
   "latitude": 24.367802,
   "longitude": 88.577884,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/bangladesh-bank-guest-house-rajshahi/"
@@ -34696,7 +34696,7 @@
   "latitude": 24.371628,
   "longitude": 88.660736,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/brri-guest-house-rajshahi/"
@@ -35218,7 +35218,7 @@
   "latitude": 24.365939,
   "longitude": 88.59446,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 5,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/new-block-rajshahi/"
@@ -35254,7 +35254,7 @@
   "latitude": 24.364,
   "longitude": 88.585,
   "coords_source": "rafintours-schema",
-  "photo_count": 1,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/parjatan-motel-rajshahi-rajshahi/"
@@ -35344,7 +35344,7 @@
   "latitude": 24.366986,
   "longitude": 88.62934,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/ruet-guest-house-rajshahi/"
@@ -35740,7 +35740,7 @@
   "latitude": 24.425,
   "longitude": 89.745,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/jamuna-eco-park-resort-sirajganj/"
@@ -35848,7 +35848,7 @@
   "latitude": 25.383926,
   "longitude": 88.988174,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/birampur-rest-house-dinajpur/"
@@ -36316,7 +36316,7 @@
   "latitude": 25.552,
   "longitude": 88.625,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/ramsagar-national-park-rest-house-dinajpur/"
@@ -37018,7 +37018,7 @@
   "latitude": 25.815,
   "longitude": 89.654,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-dharla-kurigram/"
@@ -37504,7 +37504,7 @@
   "latitude": 25.922,
   "longitude": 89.453,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-teesta-lalmonirhat-lalmonirhat/"
@@ -37738,7 +37738,7 @@
   "latitude": 25.778,
   "longitude": 88.891,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-city-saidpur-nilphamari/"
@@ -38170,7 +38170,7 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null,
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/boda-zila-parishad-dak-bungalow-panchagarh/"
@@ -39430,7 +39430,7 @@
   "latitude": 26.03195,
   "longitude": 88.464781,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hostel-thakurgaon/"
@@ -40334,7 +40334,7 @@
   "latitude": 24.2885,
   "longitude": 91.7385,
   "coords_source": "rafintours-schema",
-  "photo_count": 3,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/grand-sultan-tea-resort-golf-moulvibazar/"
@@ -40496,7 +40496,7 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null,
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/lawachara-eco-cottage-moulvibazar/"
@@ -40892,7 +40892,7 @@
   "latitude": 24.309227,
   "longitude": 91.737584,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 6,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/sreemangal-dak-bungalow-moulvibazar/"
@@ -41054,7 +41054,7 @@
   "latitude": 24.295334,
   "longitude": 91.747225,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 3,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/tea-research-institute-guest-house-moulvibazar/"
@@ -41345,7 +41345,7 @@
   "latitude": 25.075,
   "longitude": 91.409,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 2,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/hotel-surma-sunamganj-sunamganj/"
@@ -41543,7 +41543,7 @@
   "latitude": 25.074,
   "longitude": 91.408,
   "coords_source": "rafintours-schema",
-  "photo_count": 0,
+  "photo_count": 1,
   "aliases": [],
   "alias_of": null,
   "link": "https://www.rafintours.com/hotels/tanguar-inn-sunamganj-sunamganj/"

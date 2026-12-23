@@ -1,7 +1,7 @@
 {
- "last_updated": "2026-12-22",
- "total_photos": 2819,
- "total_entries_covered": 819,
+ "last_updated": "2026-12-23",
+ "total_photos": 3908,
+ "total_entries_covered": 1021,
  "unique_entries_after_dedupe": 4374,
  "unique_entries_covered_after_dedupe": 817,
  "duplicate_groups_merged": 30,
@@ -134,23 +134,23 @@
  ],
  "total_entries_in_library_index": 4408,
  "places": {
-  "entries_with_photos": 764,
-  "photos": 2663,
+  "entries_with_photos": 880,
+  "photos": 3514,
   "total_place_entries": 2031
  },
  "hotels": {
-  "entries_with_photos": 55,
-  "photos": 156,
+  "entries_with_photos": 141,
+  "photos": 394,
   "total_hotel_entries": 2377
  },
  "entries_by_photo_count": {
-  "0": 3589,
-  "1": 263,
-  "2": 107,
-  "3": 65,
-  "4": 47,
-  "5": 63,
-  "6": 274
+  "0": 3393,
+  "1": 265,
+  "2": 118,
+  "3": 80,
+  "4": 45,
+  "5": 81,
+  "6": 426
  },
  "per_repo": {
   "Royal-Travel-Guide-Photos-Barishal": {
@@ -194,10 +194,10 @@
    "entries": 69
   }
  },
- "unique_source_photos": 2813,
- "wikimedia_commons_photos": 2819,
- "photos_with_license": 2819,
- "photos_with_author_credit": 2813,
+ "unique_source_photos": 3901,
+ "wikimedia_commons_photos": 3908,
+ "photos_with_license": 3908,
+ "photos_with_author_credit": 3902,
  "duplicates_merged": [
   {
    "canonical": "dusai-resort-spa-moulvibazar",
