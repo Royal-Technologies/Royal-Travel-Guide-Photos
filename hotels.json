@@ -525,6 +525,18 @@
     "license": "CC BY-SA 4.0",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/SHEIKH_and_Syfur007_in_a_lift_of_BRAC_Centre_at_Wikimania_Bangladesh_2022.jpg",
     "alt": ""
+   },
+   {
+    "image_no": 5,
+    "path_large": "hotels/dhaka/brac-inn-dhaka/05-1200.webp",
+    "path_thumb": "hotels/dhaka/brac-inn-dhaka/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/brac-inn-dhaka/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/brac-inn-dhaka/05-600.webp",
+    "credit": "Press Information Department",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Obaidul_Quader_speaks_at_trade_facilitation_dialogue_BRAC_Centre_Inn_Dhaka_2015-06-20_%28PID-0059108%29.jpg",
+    "license": "Public domain",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Obaidul_Quader_speaks_at_trade_facilitation_dialogue_BRAC_Centre_Inn_Dhaka_2015-06-20_%28PID-0059108%29.jpg",
+    "alt": ""
    }
   ],
   "latitude": 23.779789,
@@ -1840,6 +1852,30 @@
   "coords_source": "rafintours-schema"
  },
  {
+  "entry_id": "h002188",
+  "slug": "hotel-ishwardi-pabna-pabna",
+  "district": "Pabna",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/pabna/hotel-ishwardi-pabna-pabna/01-1200.webp",
+    "path_thumb": "hotels/pabna/hotel-ishwardi-pabna-pabna/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/pabna/hotel-ishwardi-pabna-pabna/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/hotels/pabna/hotel-ishwardi-pabna-pabna/01-600.webp",
+    "credit": "Britzkrieg",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Prodigious_apartment_buildings_in_Green_City%2C_Notun_Haat%2C_Ishwardi.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Prodigious_apartment_buildings_in_Green_City%2C_Notun_Haat%2C_Ishwardi.jpg",
+    "alt": "হোটেল ঈশ্বরদী পাবনা"
+   }
+  ],
+  "latitude": 24.135,
+  "longitude": 89.068,
+  "coords_source": "rafintours-schema"
+ },
+ {
   "entry_id": "h002626",
   "slug": "hotel-jajira-shariatpur",
   "district": "Shariatpur",
@@ -2431,6 +2467,30 @@
   "coords_source": "rafintours-schema"
  },
  {
+  "entry_id": "h004121",
+  "slug": "hotel-victory-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/dhaka/hotel-victory-dhaka/01-1200.webp",
+    "path_thumb": "hotels/dhaka/hotel-victory-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/hotel-victory-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/hotel-victory-dhaka/01-600.webp",
+    "credit": "Wasiul Bahar",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_Victory.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Hotel_Victory.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 23.73584,
+  "longitude": 90.41326,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "h003142",
   "slug": "ichamoti-dhaka",
   "district": "Dhaka",
@@ -2644,6 +2704,30 @@
   ],
   "latitude": 24.425,
   "longitude": 89.745,
+  "coords_source": "rafintours-schema"
+ },
+ {
+  "entry_id": "h001939",
+  "slug": "jhenaidah-zila-parishad-dak-bungalow-jhenaidah",
+  "district": "Jhenaidah",
+  "division": "Khulna",
+  "repo": "Royal-Travel-Guide-Photos-Khulna",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/jhenaidah/jhenaidah-zila-parishad-dak-bungalow-jhenaidah/01-1200.webp",
+    "path_thumb": "hotels/jhenaidah/jhenaidah-zila-parishad-dak-bungalow-jhenaidah/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/jhenaidah/jhenaidah-zila-parishad-dak-bungalow-jhenaidah/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/hotels/jhenaidah/jhenaidah-zila-parishad-dak-bungalow-jhenaidah/01-600.webp",
+    "credit": "Yahya",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE_%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B7%E0%A6%A6_%E0%A6%A1%E0%A6%BE%E0%A6%95_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A7%8B%2C_%E0%A6%9D%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%A6%E0%A6%B9.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE_%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B7%E0%A6%A6_%E0%A6%A1%E0%A6%BE%E0%A6%95_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A7%8B%2C_%E0%A6%9D%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%A6%E0%A6%B9.jpg",
+    "alt": "ঝিনাইদহ জেলা পরিষদ ডাকবাংলো"
+   }
+  ],
+  "latitude": 23.543,
+  "longitude": 89.175,
   "coords_source": "rafintours-schema"
  },
  {
@@ -3823,6 +3907,30 @@
   "coords_source": "rafintours-schema"
  },
  {
+  "entry_id": "h004123",
+  "slug": "mp-hostel-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/dhaka/mp-hostel-dhaka/01-1200.webp",
+    "path_thumb": "hotels/dhaka/mp-hostel-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/mp-hostel-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/mp-hostel-dhaka/01-600.webp",
+    "credit": "Juber Ahmed Sahel",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:National_Parliament_House%2CMP_Hostel.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/National_Parliament_House%2CMP_Hostel.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 23.76777778,
+  "longitude": 90.39277778,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "h002094",
   "slug": "mujibnagar-complex-guest-house-meherpur",
   "district": "Meherpur",
@@ -4447,6 +4555,30 @@
   "coords_source": "rafintours-schema"
  },
  {
+  "entry_id": "h002254",
+  "slug": "polwel-park-cottage-rangamati-rangamati",
+  "district": "Rangamati",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/rangamati/polwel-park-cottage-rangamati-rangamati/01-1200.webp",
+    "path_thumb": "hotels/rangamati/polwel-park-cottage-rangamati-rangamati/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/polwel-park-cottage-rangamati-rangamati/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/polwel-park-cottage-rangamati-rangamati/01-600.webp",
+    "credit": "Al Riaz Uddin",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9D%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A7%8D%E0%A6%A4_%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%81%2C_%E0%A6%AA%E0%A6%B2%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B2_%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/%E0%A6%9D%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A7%8D%E0%A6%A4_%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%81%2C_%E0%A6%AA%E0%A6%B2%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B2_%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95.jpg",
+    "alt": "পলওয়েল পার্ক অ্যান্ড কটেজ"
+   }
+  ],
+  "latitude": 22.645,
+  "longitude": 92.182,
+  "coords_source": "rafintours-schema"
+ },
+ {
   "entry_id": "h001838",
   "slug": "radisson-blu-chattogram-bay-view-chattogram",
   "district": "Chattogram",
@@ -4625,6 +4757,42 @@
   "latitude": 23.8185,
   "longitude": 90.4075,
   "coords_source": "rafintours-schema"
+ },
+ {
+  "entry_id": "h003646",
+  "slug": "radisson-blue-bay-view-chittagong-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/chattogram/radisson-blue-bay-view-chittagong-chattogram/01-1200.webp",
+    "path_thumb": "hotels/chattogram/radisson-blue-bay-view-chittagong-chattogram/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/radisson-blue-bay-view-chittagong-chattogram/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/radisson-blue-bay-view-chittagong-chattogram/01-600.webp",
+    "credit": "Tanvir Anjum Adib",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B9%E0%A7%8B%E0%A6%9F%E0%A7%87%E0%A6%B2_%E0%A6%B0%E2%80%8D%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A6%A8_%E0%A6%AC%E0%A7%8D%E0%A6%B2%E0%A7%81_%E0%A6%AC%E0%A7%87_%E0%A6%AD%E0%A6%BF%E0%A6%89.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/%E0%A6%B9%E0%A7%8B%E0%A6%9F%E0%A7%87%E0%A6%B2_%E0%A6%B0%E2%80%8D%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A6%A8_%E0%A6%AC%E0%A7%8D%E0%A6%B2%E0%A7%81_%E0%A6%AC%E0%A7%87_%E0%A6%AD%E0%A6%BF%E0%A6%89.jpg",
+    "alt": "র‍্যাডিসন ব্লু বে ভিউ চট্টগ্রাম"
+   },
+   {
+    "image_no": 2,
+    "path_large": "hotels/chattogram/radisson-blue-bay-view-chittagong-chattogram/02-1200.webp",
+    "path_thumb": "hotels/chattogram/radisson-blue-bay-view-chittagong-chattogram/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/radisson-blue-bay-view-chittagong-chattogram/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/radisson-blue-bay-view-chittagong-chattogram/02-600.webp",
+    "credit": "Tanvir Anjum Adib",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B9%E0%A7%8B%E0%A6%9F%E0%A7%87%E0%A6%B2_%E0%A6%B0%E2%80%8D%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A6%A8_%E0%A6%AC%E0%A7%8D%E0%A6%B2%E0%A7%81_%E0%A6%AC%E0%A7%87_%E0%A6%AD%E0%A6%BF%E0%A6%89_%E0%A7%A6%E0%A7%A7.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/%E0%A6%B9%E0%A7%8B%E0%A6%9F%E0%A7%87%E0%A6%B2_%E0%A6%B0%E2%80%8D%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A6%A8_%E0%A6%AC%E0%A7%8D%E0%A6%B2%E0%A7%81_%E0%A6%AC%E0%A7%87_%E0%A6%AD%E0%A6%BF%E0%A6%89_%E0%A7%A6%E0%A7%A7.jpg",
+    "alt": "র‍্যাডিসন ব্লু বে ভিউ চট্টগ্রাম"
+   }
+  ],
+  "latitude": 22.34828,
+  "longitude": 91.822936,
+  "coords_source": "openstreetmap"
  },
  {
   "entry_id": "h002490",
@@ -5567,6 +5735,18 @@
     "credit_url": "https://commons.wikimedia.org/wiki/File:In_front_of_Sheraton.jpg",
     "license": "CC BY-SA 3.0",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/In_front_of_Sheraton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "alt": "শেরাটন ঢাকা"
+   },
+   {
+    "image_no": 4,
+    "path_large": "hotels/dhaka/sheraton-dhaka-dhaka/04-1200.webp",
+    "path_thumb": "hotels/dhaka/sheraton-dhaka-dhaka/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/sheraton-dhaka-dhaka/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/dhaka/sheraton-dhaka-dhaka/04-600.webp",
+    "credit": "Bellayet",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sculpture_infront_of_Hotel_Sheraton.jpg",
+    "license": "CC BY 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Sculpture_infront_of_Hotel_Sheraton.jpg",
     "alt": "শেরাটন ঢাকা"
    }
   ],
