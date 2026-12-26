@@ -3528,6 +3528,66 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002264",
+  "slug": "bagerhat-stadium-bagerhat",
+  "district": "Bagerhat",
+  "division": "Khulna",
+  "repo": "Royal-Travel-Guide-Photos-Khulna",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/bagerhat/bagerhat-stadium-bagerhat/01-1200.webp",
+    "path_thumb": "places/bagerhat/bagerhat-stadium-bagerhat/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/bagerhat/bagerhat-stadium-bagerhat/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/bagerhat/bagerhat-stadium-bagerhat/01-600.webp",
+    "credit": "Faisal Photography",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bagerhat_Stadium_16_December_2021.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Bagerhat_Stadium_16_December_2021.jpg",
+    "alt": "শেখ হেলাল উদ্দিন স্টেডিয়াম"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/bagerhat/bagerhat-stadium-bagerhat/02-1200.webp",
+    "path_thumb": "places/bagerhat/bagerhat-stadium-bagerhat/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/bagerhat/bagerhat-stadium-bagerhat/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/bagerhat/bagerhat-stadium-bagerhat/02-600.webp",
+    "credit": "Faisal Photography",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bagerhat_Stadium_16_December_2021_%282%29.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Bagerhat_Stadium_16_December_2021_%282%29.jpg",
+    "alt": "শেখ হেলাল উদ্দিন স্টেডিয়াম"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/bagerhat/bagerhat-stadium-bagerhat/03-1200.webp",
+    "path_thumb": "places/bagerhat/bagerhat-stadium-bagerhat/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/bagerhat/bagerhat-stadium-bagerhat/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/bagerhat/bagerhat-stadium-bagerhat/03-600.webp",
+    "credit": "Faisallutpat2",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bagerhat_Stadium_16_December_2021_%283%29.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Bagerhat_Stadium_16_December_2021_%283%29.jpg",
+    "alt": "শেখ হেলাল উদ্দিন স্টেডিয়াম"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/bagerhat/bagerhat-stadium-bagerhat/04-1200.webp",
+    "path_thumb": "places/bagerhat/bagerhat-stadium-bagerhat/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/bagerhat/bagerhat-stadium-bagerhat/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/bagerhat/bagerhat-stadium-bagerhat/04-600.webp",
+    "credit": "Faisal Photography",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bagerhat_Stadium.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Bagerhat_Stadium.jpg",
+    "alt": "শেখ হেলাল উদ্দিন স্টেডিয়াম"
+   }
+  ],
+  "latitude": 22.65416389,
+  "longitude": 89.79556111,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000081",
   "slug": "bagha-mosque-rajshahi",
   "district": "Rajshahi",
@@ -5583,6 +5643,90 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002277",
+  "slug": "bangladesh-army-stadium-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/bangladesh-army-stadium-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/bangladesh-army-stadium-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-army-stadium-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-army-stadium-dhaka/01-600.webp",
+    "credit": "Shameem Bakhshi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangladesh_Army_Stadium.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Bangladesh_Army_Stadium.jpg",
+    "alt": "বাংলাদেশ আর্মি স্টেডিয়াম"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/dhaka/bangladesh-army-stadium-dhaka/02-1200.webp",
+    "path_thumb": "places/dhaka/bangladesh-army-stadium-dhaka/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-army-stadium-dhaka/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-army-stadium-dhaka/02-600.webp",
+    "credit": "Abir Latifee",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Army_stadium_bd.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Army_stadium_bd.jpg",
+    "alt": "বাংলাদেশ আর্মি স্টেডিয়াম"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/dhaka/bangladesh-army-stadium-dhaka/03-1200.webp",
+    "path_thumb": "places/dhaka/bangladesh-army-stadium-dhaka/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-army-stadium-dhaka/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-army-stadium-dhaka/03-600.webp",
+    "credit": "Abir Latifee",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangladesh_Army_stadium_%28cropped%29.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Bangladesh_Army_stadium_%28cropped%29.jpg",
+    "alt": "বাংলাদেশ আর্মি স্টেডিয়াম"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/dhaka/bangladesh-army-stadium-dhaka/04-1200.webp",
+    "path_thumb": "places/dhaka/bangladesh-army-stadium-dhaka/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-army-stadium-dhaka/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-army-stadium-dhaka/04-600.webp",
+    "credit": "Md Joni Hossain",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangladesh_Army_Stadium_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Bangladesh_Army_Stadium_1.jpg",
+    "alt": "বাংলাদেশ আর্মি স্টেডিয়াম"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/dhaka/bangladesh-army-stadium-dhaka/05-1200.webp",
+    "path_thumb": "places/dhaka/bangladesh-army-stadium-dhaka/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-army-stadium-dhaka/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-army-stadium-dhaka/05-600.webp",
+    "credit": "Md Joni Hossain",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangladesh_Army_Stadium_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bangladesh_Army_Stadium_2.jpg",
+    "alt": "বাংলাদেশ আর্মি স্টেডিয়াম"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/dhaka/bangladesh-army-stadium-dhaka/06-1200.webp",
+    "path_thumb": "places/dhaka/bangladesh-army-stadium-dhaka/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-army-stadium-dhaka/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bangladesh-army-stadium-dhaka/06-600.webp",
+    "credit": "Md Joni Hossain",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangladesh_Army_Stadium_4.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bangladesh_Army_Stadium_4.jpg",
+    "alt": "বাংলাদেশ আর্মি স্টেডিয়াম"
+   }
+  ],
+  "latitude": 23.805533,
+  "longitude": 90.404139,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p001806",
   "slug": "bangladesh-bank-taka-museum",
   "district": "Dhaka",
@@ -6735,6 +6879,30 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002278",
+  "slug": "bashundhara-kings-arena-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/bashundhara-kings-arena-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/bashundhara-kings-arena-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bashundhara-kings-arena-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bashundhara-kings-arena-dhaka/01-600.webp",
+    "credit": "মোহাম্মদ জনি হোসেন",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bashundhara_Kings_Arena_Football_Venu.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Bashundhara_Kings_Arena_Football_Venu.jpg",
+    "alt": "বসুন্ধরা কিংস এরিনা"
+   }
+  ],
+  "latitude": 23.8239025,
+  "longitude": 90.4699552,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000116",
   "slug": "batali-hill-chittagong",
   "district": "Chattogram",
@@ -7669,6 +7837,90 @@
   "latitude": 25.173145,
   "longitude": 91.753533,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002274",
+  "slug": "bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/01-1200.webp",
+    "path_thumb": "places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/01-600.webp",
+    "credit": "RockyMasum",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhuvan_shanti_100_feet_lion_bed_statue_of_Gautama_Buddha.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Bhuvan_shanti_100_feet_lion_bed_statue_of_Gautama_Buddha.jpg",
+    "alt": "ভুবন শান্তি ১০০ ফুট সিংহ শয্যা গৌতম বুদ্ধ মূর্তি"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/02-1200.webp",
+    "path_thumb": "places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/02-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhuvan_shanti_100_feet_lion_bed_statue_of_Gautama_Buddha_%28131033%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Bhuvan_shanti_100_feet_lion_bed_statue_of_Gautama_Buddha_%28131033%29.jpg",
+    "alt": "ভুবন শান্তি ১০০ ফুট সিংহ শয্যা গৌতম বুদ্ধ মূর্তি"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/03-1200.webp",
+    "path_thumb": "places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/03-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhuvan_shanti_100_feet_lion_bed_statue_of_Gautama_Buddha_%28131054%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Bhuvan_shanti_100_feet_lion_bed_statue_of_Gautama_Buddha_%28131054%29.jpg",
+    "alt": "ভুবন শান্তি ১০০ ফুট সিংহ শয্যা গৌতম বুদ্ধ মূর্তি"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/04-1200.webp",
+    "path_thumb": "places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/04-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhuvan_shanti_100_feet_lion_bed_statue_of_Gautama_Buddha_%28132537%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Bhuvan_shanti_100_feet_lion_bed_statue_of_Gautama_Buddha_%28132537%29.jpg",
+    "alt": "ভুবন শান্তি ১০০ ফুট সিংহ শয্যা গৌতম বুদ্ধ মূর্তি"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/05-1200.webp",
+    "path_thumb": "places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/05-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhuvan_shanti_100_feet_lion_bed_statue_of_Gautama_Buddha_%28132857%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Bhuvan_shanti_100_feet_lion_bed_statue_of_Gautama_Buddha_%28132857%29.jpg",
+    "alt": "ভুবন শান্তি ১০০ ফুট সিংহ শয্যা গৌতম বুদ্ধ মূর্তি"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/06-1200.webp",
+    "path_thumb": "places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/bhuvan-shanti-100-feet-lion-bed-statue-of-gautama-buddha-coxs-bazar/06-600.webp",
+    "credit": "RockyMasum",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhuvan_shanti_100_feet_lion_bed_statue_of_Gautama_Buddha_%28cropped%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Bhuvan_shanti_100_feet_lion_bed_statue_of_Gautama_Buddha_%28cropped%29.jpg",
+    "alt": "ভুবন শান্তি ১০০ ফুট সিংহ শয্যা গৌতম বুদ্ধ মূর্তি"
+   }
+  ],
+  "latitude": 21.44786,
+  "longitude": 92.09319,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000136",
@@ -11016,6 +11268,30 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002270",
+  "slug": "chandpur-stadium-chandpur",
+  "district": "Chandpur",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chandpur/chandpur-stadium-chandpur/01-1200.webp",
+    "path_thumb": "places/chandpur/chandpur-stadium-chandpur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/chandpur-stadium-chandpur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/chandpur-stadium-chandpur/01-600.webp",
+    "credit": "Crysis Rubel",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Chandpur_District_Stadium.jpg",
+    "license": "CC BY 2.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Chandpur_District_Stadium.jpg",
+    "alt": "চাঁদপুর স্টেডিয়াম"
+   }
+  ],
+  "latitude": 23.23169167,
+  "longitude": 90.66519167,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000184",
   "slug": "chandra-mahal-eco-park-bagerhat",
   "district": "Bagerhat",
@@ -14160,6 +14436,78 @@
   "coords_source": "wikidata"
  },
  {
+  "entry_id": "p002276",
+  "slug": "comilla-stadium-cumilla",
+  "district": "Cumilla",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/cumilla/comilla-stadium-cumilla/01-1200.webp",
+    "path_thumb": "places/cumilla/comilla-stadium-cumilla/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/comilla-stadium-cumilla/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/comilla-stadium-cumilla/01-600.webp",
+    "credit": "Ibrahim Husain Meraj",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ongoing_renovation_works_in_Comilla_Stadium%2C_13-01-2018_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Ongoing_renovation_works_in_Comilla_Stadium%2C_13-01-2018_01.jpg",
+    "alt": "শহীদ ধীরেন্দ্রনাথ দত্ত স্টেডিয়াম"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/cumilla/comilla-stadium-cumilla/02-1200.webp",
+    "path_thumb": "places/cumilla/comilla-stadium-cumilla/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/comilla-stadium-cumilla/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/comilla-stadium-cumilla/02-600.webp",
+    "credit": "Ibrahim Husain Meraj",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ongoing_renovation_works_in_Comilla_Stadium%2C_13-01-2018_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Ongoing_renovation_works_in_Comilla_Stadium%2C_13-01-2018_02.jpg",
+    "alt": "শহীদ ধীরেন্দ্রনাথ দত্ত স্টেডিয়াম"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/cumilla/comilla-stadium-cumilla/03-1200.webp",
+    "path_thumb": "places/cumilla/comilla-stadium-cumilla/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/comilla-stadium-cumilla/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/comilla-stadium-cumilla/03-600.webp",
+    "credit": "Ibrahim Husain Meraj",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ongoing_renovation_works_in_Comilla_Stadium%2C_13-01-2018_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Ongoing_renovation_works_in_Comilla_Stadium%2C_13-01-2018_03.jpg",
+    "alt": "শহীদ ধীরেন্দ্রনাথ দত্ত স্টেডিয়াম"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/cumilla/comilla-stadium-cumilla/04-1200.webp",
+    "path_thumb": "places/cumilla/comilla-stadium-cumilla/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/comilla-stadium-cumilla/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/comilla-stadium-cumilla/04-600.webp",
+    "credit": "Ibrahim Husain Meraj",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ongoing_renovation_works_in_Comilla_Stadium%2C_13-01-2018_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Ongoing_renovation_works_in_Comilla_Stadium%2C_13-01-2018_04.jpg",
+    "alt": "শহীদ ধীরেন্দ্রনাথ দত্ত স্টেডিয়াম"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/cumilla/comilla-stadium-cumilla/05-1200.webp",
+    "path_thumb": "places/cumilla/comilla-stadium-cumilla/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/comilla-stadium-cumilla/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/comilla-stadium-cumilla/05-600.webp",
+    "credit": "Ibrahim Husain Meraj",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ongoing_renovation_works_in_Comilla_Stadium%2C_13-01-2018_05.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Ongoing_renovation_works_in_Comilla_Stadium%2C_13-01-2018_05.jpg",
+    "alt": "শহীদ ধীরেন্দ্রনাথ দত্ত স্টেডিয়াম"
+   }
+  ],
+  "latitude": 23.46439444,
+  "longitude": 91.18135833,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p001003",
   "slug": "cox-bazar-beach-bangladesh",
   "district": "Cox's Bazar",
@@ -15142,6 +15490,90 @@
   "latitude": 23.526903,
   "longitude": 88.797259,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002038",
+  "slug": "darul-adalat-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chattogram/darul-adalat-chattogram/01-1200.webp",
+    "path_thumb": "places/chattogram/darul-adalat-chattogram/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/darul-adalat-chattogram/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/darul-adalat-chattogram/01-600.webp",
+    "credit": "Tanvir Anjum Adib",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%97%E0%A7%80%E0%A6%9C_%E0%A6%AD%E0%A6%AC%E0%A6%A8%2C_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80_%E0%A6%AE%E0%A7%81%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6_%E0%A6%AE%E0%A6%B9%E0%A6%B8%E0%A6%BF%E0%A6%A8_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C_%E0%A7%A6%E0%A7%AA.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%97%E0%A7%80%E0%A6%9C_%E0%A6%AD%E0%A6%AC%E0%A6%A8%2C_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80_%E0%A6%AE%E0%A7%81%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6_%E0%A6%AE%E0%A6%B9%E0%A6%B8%E0%A6%BF%E0%A6%A8_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C_%E0%A7%A6%E0%A7%AA.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/chattogram/darul-adalat-chattogram/02-1200.webp",
+    "path_thumb": "places/chattogram/darul-adalat-chattogram/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/darul-adalat-chattogram/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/darul-adalat-chattogram/02-600.webp",
+    "credit": "Tanvir Anjum Adib",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%97%E0%A7%80%E0%A6%9C_%E0%A6%AD%E0%A6%AC%E0%A6%A8%2C_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80_%E0%A6%AE%E0%A7%81%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6_%E0%A6%AE%E0%A6%B9%E0%A6%B8%E0%A6%BF%E0%A6%A8_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C_%E0%A7%A6%E0%A7%AC.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%97%E0%A7%80%E0%A6%9C_%E0%A6%AD%E0%A6%AC%E0%A6%A8%2C_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80_%E0%A6%AE%E0%A7%81%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6_%E0%A6%AE%E0%A6%B9%E0%A6%B8%E0%A6%BF%E0%A6%A8_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C_%E0%A7%A6%E0%A7%AC.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/chattogram/darul-adalat-chattogram/03-1200.webp",
+    "path_thumb": "places/chattogram/darul-adalat-chattogram/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/darul-adalat-chattogram/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/darul-adalat-chattogram/03-600.webp",
+    "credit": "Tanvir Anjum Adib",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%97%E0%A7%80%E0%A6%9C_%E0%A6%AD%E0%A6%AC%E0%A6%A8%2C_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80_%E0%A6%AE%E0%A7%81%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6_%E0%A6%AE%E0%A6%B9%E0%A6%B8%E0%A6%BF%E0%A6%A8_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C_%E0%A7%A7%E0%A7%A8.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%97%E0%A7%80%E0%A6%9C_%E0%A6%AD%E0%A6%AC%E0%A6%A8%2C_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80_%E0%A6%AE%E0%A7%81%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6_%E0%A6%AE%E0%A6%B9%E0%A6%B8%E0%A6%BF%E0%A6%A8_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C_%E0%A7%A7%E0%A7%A8.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/chattogram/darul-adalat-chattogram/04-1200.webp",
+    "path_thumb": "places/chattogram/darul-adalat-chattogram/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/darul-adalat-chattogram/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/darul-adalat-chattogram/04-600.webp",
+    "credit": "Tanvir Anjum Adib",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%97%E0%A7%80%E0%A6%9C_%E0%A6%AD%E0%A6%AC%E0%A6%A8%2C_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80_%E0%A6%AE%E0%A7%81%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6_%E0%A6%AE%E0%A6%B9%E0%A6%B8%E0%A6%BF%E0%A6%A8_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C_%E0%A7%A6%E0%A7%AD.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%97%E0%A7%80%E0%A6%9C_%E0%A6%AD%E0%A6%AC%E0%A6%A8%2C_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80_%E0%A6%AE%E0%A7%81%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6_%E0%A6%AE%E0%A6%B9%E0%A6%B8%E0%A6%BF%E0%A6%A8_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C_%E0%A7%A6%E0%A7%AD.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/chattogram/darul-adalat-chattogram/05-1200.webp",
+    "path_thumb": "places/chattogram/darul-adalat-chattogram/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/darul-adalat-chattogram/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/darul-adalat-chattogram/05-600.webp",
+    "credit": "Tanvir Anjum Adib",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%97%E0%A7%80%E0%A6%9C_%E0%A6%AD%E0%A6%AC%E0%A6%A8%2C_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80_%E0%A6%AE%E0%A7%81%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6_%E0%A6%AE%E0%A6%B9%E0%A6%B8%E0%A6%BF%E0%A6%A8_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C_%E0%A7%A7%E0%A7%A7.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%97%E0%A7%80%E0%A6%9C_%E0%A6%AD%E0%A6%AC%E0%A6%A8%2C_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80_%E0%A6%AE%E0%A7%81%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6_%E0%A6%AE%E0%A6%B9%E0%A6%B8%E0%A6%BF%E0%A6%A8_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C_%E0%A7%A7%E0%A7%A7.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/chattogram/darul-adalat-chattogram/06-1200.webp",
+    "path_thumb": "places/chattogram/darul-adalat-chattogram/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/darul-adalat-chattogram/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/darul-adalat-chattogram/06-600.webp",
+    "credit": "Tanvir Anjum Adib",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%97%E0%A7%80%E0%A6%9C_%E0%A6%AD%E0%A6%AC%E0%A6%A8%2C_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80_%E0%A6%AE%E0%A7%81%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6_%E0%A6%AE%E0%A6%B9%E0%A6%B8%E0%A6%BF%E0%A6%A8_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C_%E0%A7%A6%E0%A7%A8.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%97%E0%A7%80%E0%A6%9C_%E0%A6%AD%E0%A6%AC%E0%A6%A8%2C_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80_%E0%A6%AE%E0%A7%81%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6_%E0%A6%AE%E0%A6%B9%E0%A6%B8%E0%A6%BF%E0%A6%A8_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C_%E0%A7%A6%E0%A7%A8.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 22.3519708,
+  "longitude": 91.8319496,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p002198",
@@ -18472,6 +18904,90 @@
   "coords_source": "wikidata"
  },
  {
+  "entry_id": "p002286",
+  "slug": "faridpur-stadium-faridpur",
+  "district": "Faridpur",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/faridpur/faridpur-stadium-faridpur/01-1200.webp",
+    "path_thumb": "places/faridpur/faridpur-stadium-faridpur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-stadium-faridpur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-stadium-faridpur/01-600.webp",
+    "credit": "মোঃ সাকিবুল হাসান",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sheikh_Jamal_Stadium%2C_Faridpur.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Sheikh_Jamal_Stadium%2C_Faridpur.jpg",
+    "alt": "শেখ জামাল স্টেডিয়াম"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/faridpur/faridpur-stadium-faridpur/02-1200.webp",
+    "path_thumb": "places/faridpur/faridpur-stadium-faridpur/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-stadium-faridpur/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-stadium-faridpur/02-600.webp",
+    "credit": "মোঃ সাকিবুল হাসান",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Faridpur_Stadium_on_March_7%2C_2024_%282%29.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Faridpur_Stadium_on_March_7%2C_2024_%282%29.jpg",
+    "alt": "শেখ জামাল স্টেডিয়াম"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/faridpur/faridpur-stadium-faridpur/03-1200.webp",
+    "path_thumb": "places/faridpur/faridpur-stadium-faridpur/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-stadium-faridpur/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-stadium-faridpur/03-600.webp",
+    "credit": "মোঃ সাকিবুল হাসান",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Faridpur_Stadium_on_March_7%2C_2024_%283%29.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Faridpur_Stadium_on_March_7%2C_2024_%283%29.jpg",
+    "alt": "শেখ জামাল স্টেডিয়াম"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/faridpur/faridpur-stadium-faridpur/04-1200.webp",
+    "path_thumb": "places/faridpur/faridpur-stadium-faridpur/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-stadium-faridpur/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-stadium-faridpur/04-600.webp",
+    "credit": "মোঃ সাকিবুল হাসান",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Faridpur_Stadium_on_March_7%2C_2024.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Faridpur_Stadium_on_March_7%2C_2024.jpg",
+    "alt": "শেখ জামাল স্টেডিয়াম"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/faridpur/faridpur-stadium-faridpur/05-1200.webp",
+    "path_thumb": "places/faridpur/faridpur-stadium-faridpur/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-stadium-faridpur/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-stadium-faridpur/05-600.webp",
+    "credit": "Fahad Faisal / facebook.com/fahadtomal",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_Faridpur_Stadium.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Main_entrance_of_Faridpur_Stadium.jpg",
+    "alt": "শেখ জামাল স্টেডিয়াম"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/faridpur/faridpur-stadium-faridpur/06-1200.webp",
+    "path_thumb": "places/faridpur/faridpur-stadium-faridpur/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-stadium-faridpur/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-stadium-faridpur/06-600.webp",
+    "credit": "Sakib8785",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Seating_area_of_Faridpur_stadium.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Seating_area_of_Faridpur_stadium.jpg",
+    "alt": "শেখ জামাল স্টেডিয়াম"
+   }
+  ],
+  "latitude": 23.60446389,
+  "longitude": 89.843375,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p001754",
   "slug": "fatema-khanom-mosque",
   "district": "Bhola",
@@ -18974,6 +19490,30 @@
   "latitude": 25.330703,
   "longitude": 89.546601,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002268",
+  "slug": "gajnabi-stadium-bhola",
+  "district": "Bhola",
+  "division": "Barishal",
+  "repo": "Royal-Travel-Guide-Photos-Barishal",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/bhola/gajnabi-stadium-bhola/01-1200.webp",
+    "path_thumb": "places/bhola/gajnabi-stadium-bhola/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/bhola/gajnabi-stadium-bhola/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/bhola/gajnabi-stadium-bhola/01-600.webp",
+    "credit": "Faysal Bin Darul",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Gajnabi_Stadium_Bhola.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Gajnabi_Stadium_Bhola.jpg",
+    "alt": "গজনবী স্টেডিয়াম"
+   }
+  ],
+  "latitude": 22.6905,
+  "longitude": 90.6466,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000264",
@@ -19814,6 +20354,30 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null
+ },
+ {
+  "entry_id": "p002291",
+  "slug": "gopalganj-old-stadium-gopalganj",
+  "district": "Gopalganj",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/gopalganj/gopalganj-old-stadium-gopalganj/01-1200.webp",
+    "path_thumb": "places/gopalganj/gopalganj-old-stadium-gopalganj/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/gopalganj/gopalganj-old-stadium-gopalganj/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/gopalganj/gopalganj-old-stadium-gopalganj/01-600.webp",
+    "credit": "Abir Latifee",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Gopalganj_Old_Stadium.png",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Gopalganj_Old_Stadium.png",
+    "alt": "গোপালগঞ্জ জেলা স্টেডিয়াম"
+   }
+  ],
+  "latitude": 23.00422222,
+  "longitude": 89.82738056,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p001851",
@@ -21184,6 +21748,90 @@
   "coords_source": null
  },
  {
+  "entry_id": "p000289",
+  "slug": "hajee-mohammad-danesh-science-technology-university",
+  "district": "Dinajpur",
+  "division": "Rangpur",
+  "repo": "Royal-Travel-Guide-Photos-Rangpur",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dinajpur/hajee-mohammad-danesh-science-technology-university/01-1200.webp",
+    "path_thumb": "places/dinajpur/hajee-mohammad-danesh-science-technology-university/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/dinajpur/hajee-mohammad-danesh-science-technology-university/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/dinajpur/hajee-mohammad-danesh-science-technology-university/01-600.webp",
+    "credit": "Sowmittraw roy",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Administrative_Building%2CHSTU%2CDinajpur..JPG",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Administrative_Building%2CHSTU%2CDinajpur..JPG",
+    "alt": "হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/dinajpur/hajee-mohammad-danesh-science-technology-university/02-1200.webp",
+    "path_thumb": "places/dinajpur/hajee-mohammad-danesh-science-technology-university/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/dinajpur/hajee-mohammad-danesh-science-technology-university/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/dinajpur/hajee-mohammad-danesh-science-technology-university/02-600.webp",
+    "credit": "Imran Ahmed",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hazi_Danesh_University_-_Dinajpur.JPG",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Hazi_Danesh_University_-_Dinajpur.JPG",
+    "alt": "হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/dinajpur/hajee-mohammad-danesh-science-technology-university/03-1200.webp",
+    "path_thumb": "places/dinajpur/hajee-mohammad-danesh-science-technology-university/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/dinajpur/hajee-mohammad-danesh-science-technology-university/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/dinajpur/hajee-mohammad-danesh-science-technology-university/03-600.webp",
+    "credit": "Sowmittraw roy",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Tajuddin_Ahmed_Hall%2CHSTU%2CDinajpur.JPG",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Tajuddin_Ahmed_Hall%2CHSTU%2CDinajpur.JPG",
+    "alt": "হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/dinajpur/hajee-mohammad-danesh-science-technology-university/04-1200.webp",
+    "path_thumb": "places/dinajpur/hajee-mohammad-danesh-science-technology-university/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/dinajpur/hajee-mohammad-danesh-science-technology-university/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/dinajpur/hajee-mohammad-danesh-science-technology-university/04-600.webp",
+    "credit": "Hafiz2012",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Dormitory-2.JPG",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Dormitory-2.JPG",
+    "alt": "হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/dinajpur/hajee-mohammad-danesh-science-technology-university/05-1200.webp",
+    "path_thumb": "places/dinajpur/hajee-mohammad-danesh-science-technology-university/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/dinajpur/hajee-mohammad-danesh-science-technology-university/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/dinajpur/hajee-mohammad-danesh-science-technology-university/05-600.webp",
+    "credit": "Sowmittraw roy",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hstu_administrative.jpg",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Hstu_administrative.jpg",
+    "alt": "হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/dinajpur/hajee-mohammad-danesh-science-technology-university/06-1200.webp",
+    "path_thumb": "places/dinajpur/hajee-mohammad-danesh-science-technology-university/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/dinajpur/hajee-mohammad-danesh-science-technology-university/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/dinajpur/hajee-mohammad-danesh-science-technology-university/06-600.webp",
+    "credit": "Sowmittraw roy",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangladesh_In_HSTU.jpg",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Bangladesh_In_HSTU.jpg",
+    "alt": "হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়"
+   }
+  ],
+  "latitude": 25.697732,
+  "longitude": 88.654765,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p001847",
   "slug": "haji-abdus-sattar-mosque",
   "district": "Gazipur",
@@ -21494,6 +22142,42 @@
   "latitude": 24.932465,
   "longitude": 88.971416,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002055",
+  "slug": "hamiduzzaman-sculpture-park-gazipur",
+  "district": "Gazipur",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/gazipur/hamiduzzaman-sculpture-park-gazipur/01-1200.webp",
+    "path_thumb": "places/gazipur/hamiduzzaman-sculpture-park-gazipur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/gazipur/hamiduzzaman-sculpture-park-gazipur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/gazipur/hamiduzzaman-sculpture-park-gazipur/01-600.webp",
+    "credit": "Mohsena.Hassan",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sculpture_Life_%26_The_Lifeless_2019.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Sculpture_Life_%26_The_Lifeless_2019.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/gazipur/hamiduzzaman-sculpture-park-gazipur/02-1200.webp",
+    "path_thumb": "places/gazipur/hamiduzzaman-sculpture-park-gazipur/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/gazipur/hamiduzzaman-sculpture-park-gazipur/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/gazipur/hamiduzzaman-sculpture-park-gazipur/02-600.webp",
+    "credit": "Mohsena.Hassan",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Longest_Mural_in_Bangladesh_2019.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Longest_Mural_in_Bangladesh_2019.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 23.991012,
+  "longitude": 90.338884,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000294",
@@ -25598,6 +26282,90 @@
   "latitude": 25.402252,
   "longitude": 89.420844,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002294",
+  "slug": "jamalpur-stadium-jamalpur",
+  "district": "Jamalpur",
+  "division": "Mymensingh",
+  "repo": "Royal-Travel-Guide-Photos-Mymensingh",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/jamalpur/jamalpur-stadium-jamalpur/01-1200.webp",
+    "path_thumb": "places/jamalpur/jamalpur-stadium-jamalpur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/jamalpur/jamalpur-stadium-jamalpur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/jamalpur/jamalpur-stadium-jamalpur/01-600.webp",
+    "credit": "Anup Sadi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Jamalpur_Stadium_%281%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Jamalpur_Stadium_%281%29.jpg",
+    "alt": "বীর মুক্তিযোদ্ধা এডভোকেট আব্দুল হাকিম স্টেডিয়াম"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/jamalpur/jamalpur-stadium-jamalpur/02-1200.webp",
+    "path_thumb": "places/jamalpur/jamalpur-stadium-jamalpur/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/jamalpur/jamalpur-stadium-jamalpur/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/jamalpur/jamalpur-stadium-jamalpur/02-600.webp",
+    "credit": "Anup Sadi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Jamalpur_Stadium_%282%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Jamalpur_Stadium_%282%29.jpg",
+    "alt": "বীর মুক্তিযোদ্ধা এডভোকেট আব্দুল হাকিম স্টেডিয়াম"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/jamalpur/jamalpur-stadium-jamalpur/03-1200.webp",
+    "path_thumb": "places/jamalpur/jamalpur-stadium-jamalpur/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/jamalpur/jamalpur-stadium-jamalpur/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/jamalpur/jamalpur-stadium-jamalpur/03-600.webp",
+    "credit": "Anup Sadi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Jamalpur_Stadium_%283%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Jamalpur_Stadium_%283%29.jpg",
+    "alt": "বীর মুক্তিযোদ্ধা এডভোকেট আব্দুল হাকিম স্টেডিয়াম"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/jamalpur/jamalpur-stadium-jamalpur/04-1200.webp",
+    "path_thumb": "places/jamalpur/jamalpur-stadium-jamalpur/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/jamalpur/jamalpur-stadium-jamalpur/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/jamalpur/jamalpur-stadium-jamalpur/04-600.webp",
+    "credit": "Anup Sadi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Jamalpur_Stadium_%284%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Jamalpur_Stadium_%284%29.jpg",
+    "alt": "বীর মুক্তিযোদ্ধা এডভোকেট আব্দুল হাকিম স্টেডিয়াম"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/jamalpur/jamalpur-stadium-jamalpur/05-1200.webp",
+    "path_thumb": "places/jamalpur/jamalpur-stadium-jamalpur/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/jamalpur/jamalpur-stadium-jamalpur/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/jamalpur/jamalpur-stadium-jamalpur/05-600.webp",
+    "credit": "Anup Sadi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Jamalpur_Stadium_%285%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Jamalpur_Stadium_%285%29.jpg",
+    "alt": "বীর মুক্তিযোদ্ধা এডভোকেট আব্দুল হাকিম স্টেডিয়াম"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/jamalpur/jamalpur-stadium-jamalpur/06-1200.webp",
+    "path_thumb": "places/jamalpur/jamalpur-stadium-jamalpur/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/jamalpur/jamalpur-stadium-jamalpur/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/jamalpur/jamalpur-stadium-jamalpur/06-600.webp",
+    "credit": "Anup Sadi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Jamalpur_Stadium_%286%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Jamalpur_Stadium_%286%29.jpg",
+    "alt": "বীর মুক্তিযোদ্ধা এডভোকেট আব্দুল হাকিম স্টেডিয়াম"
+   }
+  ],
+  "latitude": 24.93644167,
+  "longitude": 89.93455278,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000341",
@@ -29828,6 +30596,30 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002295",
+  "slug": "khorka-beel-jamalpur",
+  "district": "Jamalpur",
+  "division": "Mymensingh",
+  "repo": "Royal-Travel-Guide-Photos-Mymensingh",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/jamalpur/khorka-beel-jamalpur/01-1200.webp",
+    "path_thumb": "places/jamalpur/khorka-beel-jamalpur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/jamalpur/khorka-beel-jamalpur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/jamalpur/khorka-beel-jamalpur/01-600.webp",
+    "credit": "T.Tuhin",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Khorka_Beel_of_Madarganj.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Khorka_Beel_of_Madarganj.jpg",
+    "alt": "খরকা বিল"
+   }
+  ],
+  "latitude": 24.894722222,
+  "longitude": 89.725555555,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000396",
   "slug": "khulna-divisional-museum",
   "district": "Khulna",
@@ -31268,6 +32060,90 @@
   "coords_source": "wikidata"
  },
  {
+  "entry_id": "p002307",
+  "slug": "kushtia-stadium-kushtia",
+  "district": "Kushtia",
+  "division": "Khulna",
+  "repo": "Royal-Travel-Guide-Photos-Khulna",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/kushtia/kushtia-stadium-kushtia/01-1200.webp",
+    "path_thumb": "places/kushtia/kushtia-stadium-kushtia/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/kushtia-stadium-kushtia/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/kushtia-stadium-kushtia/01-600.webp",
+    "credit": "জান মাহমুদ",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Drone_view_of_Kushtia_Stadium.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Drone_view_of_Kushtia_Stadium.jpg",
+    "alt": "কুষ্টিয়া স্টেডিয়াম"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/kushtia/kushtia-stadium-kushtia/02-1200.webp",
+    "path_thumb": "places/kushtia/kushtia-stadium-kushtia/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/kushtia-stadium-kushtia/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/kushtia-stadium-kushtia/02-600.webp",
+    "credit": "ইমন",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Building_of_Kushtia_Stadium_%282%29.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Building_of_Kushtia_Stadium_%282%29.jpg",
+    "alt": "কুষ্টিয়া স্টেডিয়াম"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/kushtia/kushtia-stadium-kushtia/03-1200.webp",
+    "path_thumb": "places/kushtia/kushtia-stadium-kushtia/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/kushtia-stadium-kushtia/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/kushtia-stadium-kushtia/03-600.webp",
+    "credit": "Sakib8785",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Building_of_Kushtia_Stadium.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Building_of_Kushtia_Stadium.jpg",
+    "alt": "কুষ্টিয়া স্টেডিয়াম"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/kushtia/kushtia-stadium-kushtia/04-1200.webp",
+    "path_thumb": "places/kushtia/kushtia-stadium-kushtia/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/kushtia-stadium-kushtia/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/kushtia-stadium-kushtia/04-600.webp",
+    "credit": "জান মাহমুদ",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Drone_view_of_Kushtia_Stadium_%282%29.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Drone_view_of_Kushtia_Stadium_%282%29.jpg",
+    "alt": "কুষ্টিয়া স্টেডিয়াম"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/kushtia/kushtia-stadium-kushtia/05-1200.webp",
+    "path_thumb": "places/kushtia/kushtia-stadium-kushtia/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/kushtia-stadium-kushtia/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/kushtia-stadium-kushtia/05-600.webp",
+    "credit": "জান মাহমুদ",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Drone_view_of_Kushtia_Stadium_%283%29_%28cropped%29.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Drone_view_of_Kushtia_Stadium_%283%29_%28cropped%29.jpg",
+    "alt": "কুষ্টিয়া স্টেডিয়াম"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/kushtia/kushtia-stadium-kushtia/06-1200.webp",
+    "path_thumb": "places/kushtia/kushtia-stadium-kushtia/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/kushtia-stadium-kushtia/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/kushtia-stadium-kushtia/06-600.webp",
+    "credit": "জান মাহমুদ",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Drone_view_of_Kushtia_Stadium_%283%29.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Drone_view_of_Kushtia_Stadium_%283%29.jpg",
+    "alt": "কুষ্টিয়া স্টেডিয়াম"
+   }
+  ],
+  "latitude": 23.89521944,
+  "longitude": 89.11568333,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000416",
   "slug": "kusumba-mosque-naogaon",
   "district": "Naogaon",
@@ -31554,6 +32430,42 @@
   "latitude": 21.864735,
   "longitude": 91.842519,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002063",
+  "slug": "laal-prasad-narayanganj",
+  "district": "Narayanganj",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/narayanganj/laal-prasad-narayanganj/01-1200.webp",
+    "path_thumb": "places/narayanganj/laal-prasad-narayanganj/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/laal-prasad-narayanganj/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/laal-prasad-narayanganj/01-600.webp",
+    "credit": "Nahid Hossain This work was made by Nahid Hossain and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Nahid Hossain as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Panam_City_of_Panam_Nagor_16.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Panam_City_of_Panam_Nagor_16.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/narayanganj/laal-prasad-narayanganj/02-1200.webp",
+    "path_thumb": "places/narayanganj/laal-prasad-narayanganj/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/laal-prasad-narayanganj/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/laal-prasad-narayanganj/02-600.webp",
+    "credit": "Nasir Khan Saikat",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sonargaon_%28205%29.JPG",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Sonargaon_%28205%29.JPG",
+    "alt": ""
+   }
+  ],
+  "latitude": 23.65592,
+  "longitude": 90.6043,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p001998",
@@ -32585,6 +33497,42 @@
   ],
   "latitude": 23.895789,
   "longitude": 89.152121,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p000431",
+  "slug": "lama-bandarban",
+  "district": "Bandarban",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/bandarban/lama-bandarban/01-1200.webp",
+    "path_thumb": "places/bandarban/lama-bandarban/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/lama-bandarban/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/lama-bandarban/01-600.webp",
+    "credit": "Tanvir Rahat",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Lama_upazila%2C_Bandarban_District%2C_Bangladesh.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Lama_upazila%2C_Bandarban_District%2C_Bangladesh.jpg",
+    "alt": "লামা"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/bandarban/lama-bandarban/02-1200.webp",
+    "path_thumb": "places/bandarban/lama-bandarban/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/lama-bandarban/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/lama-bandarban/02-600.webp",
+    "credit": "Tanvir Rahat",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Lama_upazila%2C_Bandarban_District%2C_Bangladesh_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Lama_upazila%2C_Bandarban_District%2C_Bangladesh_1.jpg",
+    "alt": "লামা"
+   }
+  ],
+  "latitude": 21.742686,
+  "longitude": 92.183309,
   "coords_source": "rafintours-rtg-api"
  },
  {
@@ -34421,6 +35369,90 @@
   ],
   "latitude": 25.68,
   "longitude": 89.38,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p000465",
+  "slug": "marayong-taung-bandarban",
+  "district": "Bandarban",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/bandarban/marayong-taung-bandarban/01-1200.webp",
+    "path_thumb": "places/bandarban/marayong-taung-bandarban/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/marayong-taung-bandarban/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/marayong-taung-bandarban/01-600.webp",
+    "credit": "Yahya",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Marayon_Thong_%2801%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Marayon_Thong_%2801%29.jpg",
+    "alt": "মারায়ন তং"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/bandarban/marayong-taung-bandarban/02-1200.webp",
+    "path_thumb": "places/bandarban/marayong-taung-bandarban/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/marayong-taung-bandarban/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/marayong-taung-bandarban/02-600.webp",
+    "credit": "Yahya",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Marayon_Thong_%2852%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Marayon_Thong_%2852%29.jpg",
+    "alt": "মারায়ন তং"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/bandarban/marayong-taung-bandarban/03-1200.webp",
+    "path_thumb": "places/bandarban/marayong-taung-bandarban/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/marayong-taung-bandarban/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/marayong-taung-bandarban/03-600.webp",
+    "credit": "Yahya",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Marayon_Thong_%2858%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Marayon_Thong_%2858%29.jpg",
+    "alt": "মারায়ন তং"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/bandarban/marayong-taung-bandarban/04-1200.webp",
+    "path_thumb": "places/bandarban/marayong-taung-bandarban/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/marayong-taung-bandarban/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/marayong-taung-bandarban/04-600.webp",
+    "credit": "Yahya",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Marayon_Thong_%2811%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Marayon_Thong_%2811%29.jpg",
+    "alt": "মারায়ন তং"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/bandarban/marayong-taung-bandarban/05-1200.webp",
+    "path_thumb": "places/bandarban/marayong-taung-bandarban/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/marayong-taung-bandarban/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/marayong-taung-bandarban/05-600.webp",
+    "credit": "Yahya",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Marayon_Thong_%2846%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Marayon_Thong_%2846%29.jpg",
+    "alt": "মারায়ন তং"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/bandarban/marayong-taung-bandarban/06-1200.webp",
+    "path_thumb": "places/bandarban/marayong-taung-bandarban/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/marayong-taung-bandarban/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/marayong-taung-bandarban/06-600.webp",
+    "credit": "Yahya",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Marayon_Thong_%2810%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Marayon_Thong_%2810%29.jpg",
+    "alt": "মারায়ন তং"
+   }
+  ],
+  "latitude": 21.669266,
+  "longitude": 92.24787,
   "coords_source": "rafintours-rtg-api"
  },
  {
@@ -37916,6 +38948,66 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002315",
+  "slug": "munshiganj-stadium-munshiganj",
+  "district": "Munshiganj",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/munshiganj/munshiganj-stadium-munshiganj/01-1200.webp",
+    "path_thumb": "places/munshiganj/munshiganj-stadium-munshiganj/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/munshiganj-stadium-munshiganj/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/munshiganj-stadium-munshiganj/01-600.webp",
+    "credit": "Md Maruf Hossain 1",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Munshiganj_Zilla_Stadium.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Munshiganj_Zilla_Stadium.jpg",
+    "alt": "শহীদ বীরশ্রেষ্ঠ ফ্লাইট লেফটেন্যান্ট মতিউর রহমান স্টেডিয়াম"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/munshiganj/munshiganj-stadium-munshiganj/02-1200.webp",
+    "path_thumb": "places/munshiganj/munshiganj-stadium-munshiganj/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/munshiganj-stadium-munshiganj/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/munshiganj-stadium-munshiganj/02-600.webp",
+    "credit": "Abir Latifee",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Munshiganj_District_Stadium.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Munshiganj_District_Stadium.jpg",
+    "alt": "শহীদ বীরশ্রেষ্ঠ ফ্লাইট লেফটেন্যান্ট মতিউর রহমান স্টেডিয়াম"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/munshiganj/munshiganj-stadium-munshiganj/03-1200.webp",
+    "path_thumb": "places/munshiganj/munshiganj-stadium-munshiganj/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/munshiganj-stadium-munshiganj/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/munshiganj-stadium-munshiganj/03-600.webp",
+    "credit": "Abir Latifee",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Munshiganj_District_Stadium.png",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Munshiganj_District_Stadium.png",
+    "alt": "শহীদ বীরশ্রেষ্ঠ ফ্লাইট লেফটেন্যান্ট মতিউর রহমান স্টেডিয়াম"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/munshiganj/munshiganj-stadium-munshiganj/04-1200.webp",
+    "path_thumb": "places/munshiganj/munshiganj-stadium-munshiganj/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/munshiganj-stadium-munshiganj/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/munshiganj-stadium-munshiganj/04-600.webp",
+    "credit": "Abir Latifee",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Munshiganj_Football_stadium.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Munshiganj_Football_stadium.jpg",
+    "alt": "শহীদ বীরশ্রেষ্ঠ ফ্লাইট লেফটেন্যান্ট মতিউর রহমান স্টেডিয়াম"
+   }
+  ],
+  "latitude": 23.54798333,
+  "longitude": 90.53666944,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000512",
   "slug": "muppochora-waterfall-rangamati",
   "district": "Rangamati",
@@ -38525,6 +39617,30 @@
   ],
   "latitude": 23.793837282,
   "longitude": 90.408318576,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002316",
+  "slug": "mymensingh-stadium-mymensingh",
+  "district": "Mymensingh",
+  "division": "Mymensingh",
+  "repo": "Royal-Travel-Guide-Photos-Mymensingh",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/mymensingh/mymensingh-stadium-mymensingh/01-1200.webp",
+    "path_thumb": "places/mymensingh/mymensingh-stadium-mymensingh/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/mymensingh-stadium-mymensingh/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/mymensingh-stadium-mymensingh/01-600.webp",
+    "credit": "Abir Latifee",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Mymensingh_Stadium.png",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Mymensingh_Stadium.png",
+    "alt": "ময়মনসিংহ জেলা স্টেডিয়াম"
+   }
+  ],
+  "latitude": 24.76733611,
+  "longitude": 90.38984444,
   "coords_source": "wikidata"
  },
  {
@@ -39188,6 +40304,30 @@
   "coords_source": "wikidata"
  },
  {
+  "entry_id": "p002317",
+  "slug": "naogaon-district-stadium-naogaon",
+  "district": "Naogaon",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/naogaon/naogaon-district-stadium-naogaon/01-1200.webp",
+    "path_thumb": "places/naogaon/naogaon-district-stadium-naogaon/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/naogaon/naogaon-district-stadium-naogaon/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/naogaon/naogaon-district-stadium-naogaon/01-600.webp",
+    "credit": "Faysal Bin Darul",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Naogaon_District_Stadium_%28Bangladesh%29.png",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Naogaon_District_Stadium_%28Bangladesh%29.png",
+    "alt": "নওগাঁ জেলা স্টেডিয়াম"
+   }
+  ],
+  "latitude": 24.80740278,
+  "longitude": 88.95073611,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p001208",
   "slug": "naogaon-zilla-parishad-park-naogaon",
   "district": "Naogaon",
@@ -39704,6 +40844,102 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002282",
+  "slug": "national-stadium-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/national-stadium-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/national-stadium-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/national-stadium-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/national-stadium-dhaka/01-600.webp",
+    "credit": "Pinu Rahman",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC_%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%87%E0%A6%A1%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AE_%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC_%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%87%E0%A6%A1%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AE_%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE.jpg",
+    "alt": "জাতীয় স্টেডিয়াম, ঢাকা"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/dhaka/national-stadium-dhaka/02-1200.webp",
+    "path_thumb": "places/dhaka/national-stadium-dhaka/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/national-stadium-dhaka/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/national-stadium-dhaka/02-600.webp",
+    "credit": "Abu Ali Farmidi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangabandhu_National_Stadium_%281%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Bangabandhu_National_Stadium_%281%29.jpg",
+    "alt": "জাতীয় স্টেডিয়াম, ঢাকা"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/dhaka/national-stadium-dhaka/03-1200.webp",
+    "path_thumb": "places/dhaka/national-stadium-dhaka/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/national-stadium-dhaka/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/national-stadium-dhaka/03-600.webp",
+    "credit": "Abu Ali Farmidi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangabandhu_National_Stadium_%282%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Bangabandhu_National_Stadium_%282%29.jpg",
+    "alt": "জাতীয় স্টেডিয়াম, ঢাকা"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/dhaka/national-stadium-dhaka/04-1200.webp",
+    "path_thumb": "places/dhaka/national-stadium-dhaka/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/national-stadium-dhaka/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/national-stadium-dhaka/04-600.webp",
+    "credit": "Mahmudul Karim Farsad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangabandhu_National_Stadium_1_by_Farsad.JPG",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Bangabandhu_National_Stadium_1_by_Farsad.JPG",
+    "alt": "জাতীয় স্টেডিয়াম, ঢাকা"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/dhaka/national-stadium-dhaka/05-1200.webp",
+    "path_thumb": "places/dhaka/national-stadium-dhaka/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/national-stadium-dhaka/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/national-stadium-dhaka/05-600.webp",
+    "credit": "Mahmudul Karim Farsad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangabandhu_National_Stadium_2_by_Farsad.JPG",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Bangabandhu_National_Stadium_2_by_Farsad.JPG",
+    "alt": "জাতীয় স্টেডিয়াম, ঢাকা"
+   }
+  ],
+  "latitude": 23.72801,
+  "longitude": 90.41353,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002321",
+  "slug": "natore-district-stadium-natore",
+  "district": "Natore",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/natore/natore-district-stadium-natore/01-1200.webp",
+    "path_thumb": "places/natore/natore-district-stadium-natore/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/natore-district-stadium-natore/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/natore-district-stadium-natore/01-600.webp",
+    "credit": "Habib Rabbi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Natore_Stadium.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Natore_Stadium.jpg",
+    "alt": "শংকর গোবিন্দ চৌধুরী স্টেডিয়াম"
+   }
+  ],
+  "latitude": 24.41684444,
+  "longitude": 89.00015556,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p001948",
   "slug": "natore-rajbari",
   "district": "Natore",
@@ -40136,6 +41372,54 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002167",
+  "slug": "neela-market-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/neela-market-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/neela-market-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/neela-market-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/neela-market-dhaka/01-600.webp",
+    "credit": "Salim_Khandoker",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Dessert_shop%2C_Nila_Market%2C_Bangladesh_.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Dessert_shop%2C_Nila_Market%2C_Bangladesh_.jpg",
+    "alt": "নীলা মার্কেট"
+   }
+  ],
+  "latitude": 23.8341065,
+  "longitude": 90.4847442,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002322",
+  "slug": "netrakona-district-stadium-netrokona",
+  "district": "Netrokona",
+  "division": "Mymensingh",
+  "repo": "Royal-Travel-Guide-Photos-Mymensingh",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/netrokona/netrakona-district-stadium-netrokona/01-1200.webp",
+    "path_thumb": "places/netrokona/netrakona-district-stadium-netrokona/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/netrokona/netrakona-district-stadium-netrokona/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/netrokona/netrakona-district-stadium-netrokona/01-600.webp",
+    "credit": "Faysal Bin Darul",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Netrokona_Stadium_-_Winter_2018.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Netrokona_Stadium_-_Winter_2018.jpg",
+    "alt": "নেত্রকোণা জেলা স্টেডিয়াম"
+   }
+  ],
+  "latitude": 24.88603056,
+  "longitude": 90.72380556,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000956",
   "slug": "neval-beach-chattogram",
   "district": "Chattogram",
@@ -40182,6 +41466,42 @@
   "latitude": 22.333948,
   "longitude": 91.832494,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002269",
+  "slug": "niaz-mohammad-stadium-brahmanbaria",
+  "district": "Brahmanbaria",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/brahmanbaria/niaz-mohammad-stadium-brahmanbaria/01-1200.webp",
+    "path_thumb": "places/brahmanbaria/niaz-mohammad-stadium-brahmanbaria/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/brahmanbaria/niaz-mohammad-stadium-brahmanbaria/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/brahmanbaria/niaz-mohammad-stadium-brahmanbaria/01-600.webp",
+    "credit": "Faysal Bin Darul",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Brahmanbaria_Niaz_Mohammad_Stadium.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Brahmanbaria_Niaz_Mohammad_Stadium.jpg",
+    "alt": "নিয়াজ মোহাম্মদ স্টেডিয়াম"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/brahmanbaria/niaz-mohammad-stadium-brahmanbaria/02-1200.webp",
+    "path_thumb": "places/brahmanbaria/niaz-mohammad-stadium-brahmanbaria/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/brahmanbaria/niaz-mohammad-stadium-brahmanbaria/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/brahmanbaria/niaz-mohammad-stadium-brahmanbaria/02-600.webp",
+    "credit": "শাওন সরকার",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Viewers_At_Niaz_Mohammad_Stadium.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Viewers_At_Niaz_Mohammad_Stadium.jpg",
+    "alt": "নিয়াজ মোহাম্মদ স্টেডিয়াম"
+   }
+  ],
+  "latitude": 23.95940833,
+  "longitude": 91.11331944,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000539",
@@ -40761,6 +42081,42 @@
   "latitude": 21.91138,
   "longitude": 92.32538,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002323",
+  "slug": "nilphamari-international-stadium-nilphamari",
+  "district": "Nilphamari",
+  "division": "Rangpur",
+  "repo": "Royal-Travel-Guide-Photos-Rangpur",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/nilphamari/nilphamari-international-stadium-nilphamari/01-1200.webp",
+    "path_thumb": "places/nilphamari/nilphamari-international-stadium-nilphamari/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/nilphamari/nilphamari-international-stadium-nilphamari/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/nilphamari/nilphamari-international-stadium-nilphamari/01-600.webp",
+    "credit": "Ripon1971",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Nilphamari_Zilla_Stadium.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Nilphamari_Zilla_Stadium.jpg",
+    "alt": "নীলফামারী আন্তর্জাতিক স্টেডিয়াম"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/nilphamari/nilphamari-international-stadium-nilphamari/02-1200.webp",
+    "path_thumb": "places/nilphamari/nilphamari-international-stadium-nilphamari/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/nilphamari/nilphamari-international-stadium-nilphamari/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/nilphamari/nilphamari-international-stadium-nilphamari/02-600.webp",
+    "credit": "RHS02",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sheikh_Kamal_Stadium.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Sheikh_Kamal_Stadium.jpg",
+    "alt": "নীলফামারী আন্তর্জাতিক স্টেডিয়াম"
+   }
+  ],
+  "latitude": 25.93202778,
+  "longitude": 88.84560833,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000543",
@@ -42819,6 +44175,30 @@
   "latitude": 23.49642,
   "longitude": 91.10743,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002335",
+  "slug": "palichara-stadium-rangpur",
+  "district": "Rangpur",
+  "division": "Rangpur",
+  "repo": "Royal-Travel-Guide-Photos-Rangpur",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/rangpur/palichara-stadium-rangpur/01-1200.webp",
+    "path_thumb": "places/rangpur/palichara-stadium-rangpur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/rangpur/palichara-stadium-rangpur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/rangpur/palichara-stadium-rangpur/01-600.webp",
+    "credit": "United States Department of Agriculture , Farm Services Agency",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Palichara_Stadium_11-2022.jpg",
+    "license": "Public domain",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Palichara_Stadium_11-2022.jpg",
+    "alt": "পালিচড়া স্টেডিয়াম"
+   }
+  ],
+  "latitude": 25.669694444,
+  "longitude": 89.187916666,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000572",
@@ -45680,6 +47060,90 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002332",
+  "slug": "rajshahi-district-stadium-rajshahi",
+  "district": "Rajshahi",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/rajshahi/rajshahi-district-stadium-rajshahi/01-1200.webp",
+    "path_thumb": "places/rajshahi/rajshahi-district-stadium-rajshahi/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-district-stadium-rajshahi/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-district-stadium-rajshahi/01-600.webp",
+    "credit": "Sojol Rana",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Rajshahi_District_Stadium.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Rajshahi_District_Stadium.jpg",
+    "alt": "রাজশাহী জেলা স্টেডিয়াম"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/rajshahi/rajshahi-district-stadium-rajshahi/02-1200.webp",
+    "path_thumb": "places/rajshahi/rajshahi-district-stadium-rajshahi/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-district-stadium-rajshahi/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-district-stadium-rajshahi/02-600.webp",
+    "credit": "FaysaLBinDaruL",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Freedom_Fighter%28Muktijoddha%29_Memorial_Stadium_outfield.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Freedom_Fighter%28Muktijoddha%29_Memorial_Stadium_outfield.jpg",
+    "alt": "রাজশাহী জেলা স্টেডিয়াম"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/rajshahi/rajshahi-district-stadium-rajshahi/03-1200.webp",
+    "path_thumb": "places/rajshahi/rajshahi-district-stadium-rajshahi/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-district-stadium-rajshahi/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-district-stadium-rajshahi/03-600.webp",
+    "credit": "Sojol Rana",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Rajshahi_District_Stadium_0001.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Rajshahi_District_Stadium_0001.jpg",
+    "alt": "রাজশাহী জেলা স্টেডিয়াম"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/rajshahi/rajshahi-district-stadium-rajshahi/04-1200.webp",
+    "path_thumb": "places/rajshahi/rajshahi-district-stadium-rajshahi/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-district-stadium-rajshahi/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-district-stadium-rajshahi/04-600.webp",
+    "credit": "Sojol Rana",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Rajshahi_District_Stadium_0002.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Rajshahi_District_Stadium_0002.jpg",
+    "alt": "রাজশাহী জেলা স্টেডিয়াম"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/rajshahi/rajshahi-district-stadium-rajshahi/05-1200.webp",
+    "path_thumb": "places/rajshahi/rajshahi-district-stadium-rajshahi/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-district-stadium-rajshahi/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-district-stadium-rajshahi/05-600.webp",
+    "credit": "Sojol Rana",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Rajshahi_District_Stadium_0003.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Rajshahi_District_Stadium_0003.jpg",
+    "alt": "রাজশাহী জেলা স্টেডিয়াম"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/rajshahi/rajshahi-district-stadium-rajshahi/06-1200.webp",
+    "path_thumb": "places/rajshahi/rajshahi-district-stadium-rajshahi/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-district-stadium-rajshahi/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-district-stadium-rajshahi/06-600.webp",
+    "credit": "Sojol Rana",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Rajshahi_District_Stadium_0004.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Rajshahi_District_Stadium_0004.jpg",
+    "alt": "রাজশাহী জেলা স্টেডিয়াম"
+   }
+  ],
+  "latitude": 24.37671111,
+  "longitude": 88.60640278,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p002178",
   "slug": "rajshahi-public-library-rajshahi",
   "district": "Rajshahi",
@@ -45713,6 +47177,90 @@
   ],
   "latitude": 24.3664784,
   "longitude": 88.6027898,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002333",
+  "slug": "rajshahi-university-stadium-rajshahi",
+  "district": "Rajshahi",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/rajshahi/rajshahi-university-stadium-rajshahi/01-1200.webp",
+    "path_thumb": "places/rajshahi/rajshahi-university-stadium-rajshahi/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-university-stadium-rajshahi/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-university-stadium-rajshahi/01-600.webp",
+    "credit": "Masum-al-hasan",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Rajshahi_university_stadium_1.JPG",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Rajshahi_university_stadium_1.JPG",
+    "alt": "রাজশাহী বিশ্ববিদ্যালয় স্টেডিয়াম"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/rajshahi/rajshahi-university-stadium-rajshahi/02-1200.webp",
+    "path_thumb": "places/rajshahi/rajshahi-university-stadium-rajshahi/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-university-stadium-rajshahi/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-university-stadium-rajshahi/02-600.webp",
+    "credit": "RockyMasum",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Front_side_of_stadium%2C_Rajshai_University.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Front_side_of_stadium%2C_Rajshai_University.jpg",
+    "alt": "রাজশাহী বিশ্ববিদ্যালয় স্টেডিয়াম"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/rajshahi/rajshahi-university-stadium-rajshahi/03-1200.webp",
+    "path_thumb": "places/rajshahi/rajshahi-university-stadium-rajshahi/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-university-stadium-rajshahi/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-university-stadium-rajshahi/03-600.webp",
+    "credit": "Tanvir Rahat",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Habibur_Rahmam_Stadium%2C_Rajshahi_University_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Habibur_Rahmam_Stadium%2C_Rajshahi_University_2.jpg",
+    "alt": "রাজশাহী বিশ্ববিদ্যালয় স্টেডিয়াম"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/rajshahi/rajshahi-university-stadium-rajshahi/04-1200.webp",
+    "path_thumb": "places/rajshahi/rajshahi-university-stadium-rajshahi/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-university-stadium-rajshahi/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-university-stadium-rajshahi/04-600.webp",
+    "credit": "Tanvir Rahat",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Habibur_Rahmam_Stadium%2C_Rajshahi_University.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Habibur_Rahmam_Stadium%2C_Rajshahi_University.jpg",
+    "alt": "রাজশাহী বিশ্ববিদ্যালয় স্টেডিয়াম"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/rajshahi/rajshahi-university-stadium-rajshahi/05-1200.webp",
+    "path_thumb": "places/rajshahi/rajshahi-university-stadium-rajshahi/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-university-stadium-rajshahi/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-university-stadium-rajshahi/05-600.webp",
+    "credit": "FaysaLBinDaruL",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Rajshahi_Stadium_August_2019.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Panoramic_view_of_Rajshahi_Stadium_August_2019.jpg",
+    "alt": "রাজশাহী বিশ্ববিদ্যালয় স্টেডিয়াম"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/rajshahi/rajshahi-university-stadium-rajshahi/06-1200.webp",
+    "path_thumb": "places/rajshahi/rajshahi-university-stadium-rajshahi/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-university-stadium-rajshahi/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/rajshahi-university-stadium-rajshahi/06-600.webp",
+    "credit": "Tanvir Rahat",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Rajshahi_University_Stadium_%2C_Bangladesh_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Rajshahi_University_Stadium_%2C_Bangladesh_2.jpg",
+    "alt": "রাজশাহী বিশ্ববিদ্যালয় স্টেডিয়াম"
+   }
+  ],
+  "latitude": 24.37059722,
+  "longitude": 88.64117222,
   "coords_source": "wikidata"
  },
  {
@@ -48116,6 +49664,30 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002324",
+  "slug": "saidpur-stadium-nilphamari",
+  "district": "Nilphamari",
+  "division": "Rangpur",
+  "repo": "Royal-Travel-Guide-Photos-Rangpur",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/nilphamari/saidpur-stadium-nilphamari/01-1200.webp",
+    "path_thumb": "places/nilphamari/saidpur-stadium-nilphamari/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/nilphamari/saidpur-stadium-nilphamari/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/nilphamari/saidpur-stadium-nilphamari/01-600.webp",
+    "credit": "FaysaLBinDaruL",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Saidpur_stadium_gate.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Saidpur_stadium_gate.jpg",
+    "alt": "সৈয়দপুর উপজেলা মিনি স্টেডিয়াম"
+   }
+  ],
+  "latitude": 25.7751,
+  "longitude": 88.88652778,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p001163",
   "slug": "saint-martin-north-beach-cox-s-bazar",
   "district": "Cox's Bazar",
@@ -49196,6 +50768,30 @@
   "coords_source": "wikipedia-en"
  },
  {
+  "entry_id": "p002337",
+  "slug": "satkhira-stadium-satkhira",
+  "district": "Satkhira",
+  "division": "Khulna",
+  "repo": "Royal-Travel-Guide-Photos-Khulna",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/satkhira/satkhira-stadium-satkhira/01-1200.webp",
+    "path_thumb": "places/satkhira/satkhira-stadium-satkhira/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/satkhira/satkhira-stadium-satkhira/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/satkhira/satkhira-stadium-satkhira/01-600.webp",
+    "credit": "FaysaLBinDaruL",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Satkhira_stadium_gate.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Satkhira_stadium_gate.jpg",
+    "alt": "সাতক্ষীরা স্টেডিয়াম"
+   }
+  ],
+  "latitude": 22.71996944,
+  "longitude": 89.07442222,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000656",
   "slug": "satoir-mosque-faridpur",
   "district": "Faridpur",
@@ -49590,6 +51186,30 @@
   "latitude": 23.872942,
   "longitude": 90.403653,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002121",
+  "slug": "senpara-kalirpat-lalmonirhat",
+  "district": "Lalmonirhat",
+  "division": "Rangpur",
+  "repo": "Royal-Travel-Guide-Photos-Rangpur",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/lalmonirhat/senpara-kalirpat-lalmonirhat/01-1200.webp",
+    "path_thumb": "places/lalmonirhat/senpara-kalirpat-lalmonirhat/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/lalmonirhat/senpara-kalirpat-lalmonirhat/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/lalmonirhat/senpara-kalirpat-lalmonirhat/01-600.webp",
+    "credit": "BadhonCR",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%B0_%E0%A6%AA%E0%A6%BE%E0%A6%A0_%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A8_%E0%A6%A6%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A6%BE_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%B0_%E0%A6%AA%E0%A6%BE%E0%A6%A0_%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A8_%E0%A6%A6%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A6%BE_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0.jpg",
+    "alt": "সেনপাড়া কালিরপাঠ"
+   }
+  ],
+  "latitude": 25.829586,
+  "longitude": 89.515275,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000664",
@@ -50802,6 +52422,30 @@
   "latitude": 23.545133,
   "longitude": 89.165283,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002284",
+  "slug": "shaheed-tajuddin-ahmad-indoor-stadium-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/shaheed-tajuddin-ahmad-indoor-stadium-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/shaheed-tajuddin-ahmad-indoor-stadium-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/shaheed-tajuddin-ahmad-indoor-stadium-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/shaheed-tajuddin-ahmad-indoor-stadium-dhaka/01-600.webp",
+    "credit": "FaysaLBinDaruL",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Seating_gallery_in_Shaheed_Tajuddin_Ahmad_Indoor_Stadium.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Seating_gallery_in_Shaheed_Tajuddin_Ahmad_Indoor_Stadium.jpg",
+    "alt": "শহীদ তাজউদ্দীন আহমদ ইনডোর স্টেডিয়াম"
+   }
+  ],
+  "latitude": 23.725737882,
+  "longitude": 90.414696512,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p001826",
@@ -52043,6 +53687,30 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002338",
+  "slug": "shariatpur-stadium-shariatpur",
+  "district": "Shariatpur",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/shariatpur/shariatpur-stadium-shariatpur/01-1200.webp",
+    "path_thumb": "places/shariatpur/shariatpur-stadium-shariatpur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/shariatpur/shariatpur-stadium-shariatpur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/shariatpur/shariatpur-stadium-shariatpur/01-600.webp",
+    "credit": "Faysal Bin Darul",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Shariyatpur_District_Stadium_2022.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Shariyatpur_District_Stadium_2022.jpg",
+    "alt": "শহীদ বীরশ্রেষ্ঠ ল্যান্স নায়েক মুন্সী আব্দুর রউফ স্টেডিয়াম"
+   }
+  ],
+  "latitude": 23.20178611,
+  "longitude": 90.34040833,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p002112",
   "slug": "sharshadi-shahi-mosque-feni",
   "district": "Feni",
@@ -53121,6 +54789,54 @@
   "latitude": 22.389204,
   "longitude": 91.80905,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002235",
+  "slug": "shrine-of-gulab-shah-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/shrine-of-gulab-shah-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/shrine-of-gulab-shah-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/shrine-of-gulab-shah-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/shrine-of-gulab-shah-dhaka/01-600.webp",
+    "credit": "Ronju65",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:NZF_6055.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/NZF_6055.jpg",
+    "alt": "গোলাপ শাহ মাজার"
+   }
+  ],
+  "latitude": 23.72507,
+  "longitude": 90.4060479,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002146",
+  "slug": "shrine-of-shah-kamal-sherpur",
+  "district": "Sherpur",
+  "division": "Mymensingh",
+  "repo": "Royal-Travel-Guide-Photos-Mymensingh",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/sherpur/shrine-of-shah-kamal-sherpur/01-1200.webp",
+    "path_thumb": "places/sherpur/shrine-of-shah-kamal-sherpur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/sherpur/shrine-of-shah-kamal-sherpur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/sherpur/shrine-of-shah-kamal-sherpur/01-600.webp",
+    "credit": "Rahmat Rumon",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Shah_kamal_majar_sherpur.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Shah_kamal_majar_sherpur.jpg",
+    "alt": "শাহ কামালের মাজার"
+   }
+  ],
+  "latitude": 25.0430625,
+  "longitude": 89.8259375,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p001152",
@@ -55175,6 +56891,30 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002342",
+  "slug": "sunamganj-stadium-sunamganj",
+  "district": "Sunamganj",
+  "division": "Sylhet",
+  "repo": "Royal-Travel-Guide-Photos-Sylhet",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/sunamganj/sunamganj-stadium-sunamganj/01-1200.webp",
+    "path_thumb": "places/sunamganj/sunamganj-stadium-sunamganj/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/sunamganj/sunamganj-stadium-sunamganj/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/sunamganj/sunamganj-stadium-sunamganj/01-600.webp",
+    "credit": "Viet146",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C_%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%87%E0%A6%A1%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AE.webp",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C_%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%87%E0%A6%A1%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AE.webp",
+    "alt": "সুনামগঞ্জ স্টেডিয়াম"
+   }
+  ],
+  "latitude": 25.0699,
+  "longitude": 91.402,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000723",
   "slug": "sundarban",
   "district": "Khulna",
@@ -56325,6 +58065,30 @@
   "latitude": 24.898761,
   "longitude": 91.868095,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002343",
+  "slug": "sylhet-district-stadium-sylhet",
+  "district": "Sylhet",
+  "division": "Sylhet",
+  "repo": "Royal-Travel-Guide-Photos-Sylhet",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/sylhet/sylhet-district-stadium-sylhet/01-1200.webp",
+    "path_thumb": "places/sylhet/sylhet-district-stadium-sylhet/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/sylhet/sylhet-district-stadium-sylhet/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/sylhet/sylhet-district-stadium-sylhet/01-600.webp",
+    "credit": "Ajharul islam tohid patwary",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sylhet_District_Stadium_evening_view_by_Tohid%E2%81%A0.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Sylhet_District_Stadium_evening_view_by_Tohid%E2%81%A0.jpg",
+    "alt": "সিলেট জেলা স্টেডিয়াম"
+   }
+  ],
+  "latitude": 24.8982,
+  "longitude": 91.8636,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000732",
@@ -60443,6 +62207,90 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p000860",
+  "slug": "vasu-vihara-bogura",
+  "district": "Bogura",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/bogura/vasu-vihara-bogura/01-1200.webp",
+    "path_thumb": "places/bogura/vasu-vihara-bogura/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/bogura/vasu-vihara-bogura/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/bogura/vasu-vihara-bogura/01-600.webp",
+    "credit": "Redmin",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhasu_Vihara%2C_Bogura%2C_Bangladesh_18.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Bhasu_Vihara%2C_Bogura%2C_Bangladesh_18.jpg",
+    "alt": "ভাসু বিহার বগুড়া"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/bogura/vasu-vihara-bogura/02-1200.webp",
+    "path_thumb": "places/bogura/vasu-vihara-bogura/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/bogura/vasu-vihara-bogura/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/bogura/vasu-vihara-bogura/02-600.webp",
+    "credit": "Radman Siddiki",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhasu_Vihara%2C_Bogura%2C_Bangladesh_22.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Bhasu_Vihara%2C_Bogura%2C_Bangladesh_22.jpg",
+    "alt": "ভাসু বিহার বগুড়া"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/bogura/vasu-vihara-bogura/03-1200.webp",
+    "path_thumb": "places/bogura/vasu-vihara-bogura/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/bogura/vasu-vihara-bogura/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/bogura/vasu-vihara-bogura/03-600.webp",
+    "credit": "Redmin",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhasu_Vihara%2C_Bogura%2C_Bangladesh_07.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Bhasu_Vihara%2C_Bogura%2C_Bangladesh_07.jpg",
+    "alt": "ভাসু বিহার বগুড়া"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/bogura/vasu-vihara-bogura/04-1200.webp",
+    "path_thumb": "places/bogura/vasu-vihara-bogura/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/bogura/vasu-vihara-bogura/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/bogura/vasu-vihara-bogura/04-600.webp",
+    "credit": "Redmin",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhasu_Vihara%2C_Bogura%2C_Bangladesh_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Bhasu_Vihara%2C_Bogura%2C_Bangladesh_04.jpg",
+    "alt": "ভাসু বিহার বগুড়া"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/bogura/vasu-vihara-bogura/05-1200.webp",
+    "path_thumb": "places/bogura/vasu-vihara-bogura/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/bogura/vasu-vihara-bogura/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/bogura/vasu-vihara-bogura/05-600.webp",
+    "credit": "Radman Siddiki",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhasu_Vihara%2C_Bogura%2C_Bangladesh_08.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Bhasu_Vihara%2C_Bogura%2C_Bangladesh_08.jpg",
+    "alt": "ভাসু বিহার বগুড়া"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/bogura/vasu-vihara-bogura/06-1200.webp",
+    "path_thumb": "places/bogura/vasu-vihara-bogura/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/bogura/vasu-vihara-bogura/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/bogura/vasu-vihara-bogura/06-600.webp",
+    "credit": "Redmin",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bhasu_Vihara%2C_Bogura%2C_Bangladesh_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bhasu_Vihara%2C_Bogura%2C_Bangladesh_03.jpg",
+    "alt": "ভাসু বিহার বগুড়া"
+   }
+  ],
+  "latitude": 24.975,
+  "longitude": 89.312,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p002015",
   "slug": "vati-para-zamindar-bari",
   "district": "Sunamganj",
@@ -60513,6 +62361,42 @@
   "latitude": 24.414787,
   "longitude": 88.99011,
   "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p000966",
+  "slug": "view-of-ship-breaking-bangladesh",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chattogram/view-of-ship-breaking-bangladesh/01-1200.webp",
+    "path_thumb": "places/chattogram/view-of-ship-breaking-bangladesh/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/view-of-ship-breaking-bangladesh/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/view-of-ship-breaking-bangladesh/01-600.webp",
+    "credit": "Nayeemgms",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bulk_carrier_undergoing_ship_recycling_in_Chattogram_%28Chittagong%29%2C_Bangladesh.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Bulk_carrier_undergoing_ship_recycling_in_Chattogram_%28Chittagong%29%2C_Bangladesh.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/chattogram/view-of-ship-breaking-bangladesh/02-1200.webp",
+    "path_thumb": "places/chattogram/view-of-ship-breaking-bangladesh/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/view-of-ship-breaking-bangladesh/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/view-of-ship-breaking-bangladesh/02-600.webp",
+    "credit": "Nayeemgms",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Convention-compliant_ship_recycling_yard_in_Chattogram%2C_Bangladesh_%E2%80%93_aerial_view.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Hong_Kong_Convention-compliant_ship_recycling_yard_in_Chattogram%2C_Bangladesh_%E2%80%93_aerial_view.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 22.504673,
+  "longitude": 91.692352,
+  "coords_source": "rafintours-rtg-api"
  },
  {
   "entry_id": "p001395",
@@ -61329,6 +63213,54 @@
   "latitude": 23.903051,
   "longitude": 89.120715,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002058",
+  "slug": "zila-parishad-rabindra-lalon-udyan-kushtia",
+  "district": "Kushtia",
+  "division": "Khulna",
+  "repo": "Royal-Travel-Guide-Photos-Khulna",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/kushtia/zila-parishad-rabindra-lalon-udyan-kushtia/01-1200.webp",
+    "path_thumb": "places/kushtia/zila-parishad-rabindra-lalon-udyan-kushtia/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/zila-parishad-rabindra-lalon-udyan-kushtia/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/zila-parishad-rabindra-lalon-udyan-kushtia/01-600.webp",
+    "credit": "ইমন",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE_%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B7%E0%A6%A6_%E0%A6%B0%E0%A6%AC%E0%A7%80%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%A8_%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A6%A1%E0%A6%BC%E0%A6%95.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE_%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B7%E0%A6%A6_%E0%A6%B0%E0%A6%AC%E0%A7%80%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%A8_%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A6%A1%E0%A6%BC%E0%A6%95.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/kushtia/zila-parishad-rabindra-lalon-udyan-kushtia/02-1200.webp",
+    "path_thumb": "places/kushtia/zila-parishad-rabindra-lalon-udyan-kushtia/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/zila-parishad-rabindra-lalon-udyan-kushtia/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/zila-parishad-rabindra-lalon-udyan-kushtia/02-600.webp",
+    "credit": "ইমন",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE_%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B7%E0%A6%A6_%E0%A6%B0%E0%A6%AC%E0%A7%80%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%A8_%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%AB%E0%A6%B2%E0%A6%95_%28cropped%29.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE_%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B7%E0%A6%A6_%E0%A6%B0%E0%A6%AC%E0%A7%80%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%A8_%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%AB%E0%A6%B2%E0%A6%95_%28cropped%29.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/kushtia/zila-parishad-rabindra-lalon-udyan-kushtia/03-1200.webp",
+    "path_thumb": "places/kushtia/zila-parishad-rabindra-lalon-udyan-kushtia/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/zila-parishad-rabindra-lalon-udyan-kushtia/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/zila-parishad-rabindra-lalon-udyan-kushtia/03-600.webp",
+    "credit": "ইমন",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE_%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B7%E0%A6%A6_%E0%A6%B0%E0%A6%AC%E0%A7%80%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%A8_%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%AB%E0%A6%B2%E0%A6%95.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE_%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B7%E0%A6%A6_%E0%A6%B0%E0%A6%AC%E0%A7%80%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%A8_%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%AB%E0%A6%B2%E0%A6%95.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 23.901794,
+  "longitude": 89.150969,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000782",
