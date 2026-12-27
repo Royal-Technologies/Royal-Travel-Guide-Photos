@@ -60,6 +60,90 @@
   "coords_source": "rafintours-schema"
  },
  {
+  "entry_id": "h004139",
+  "slug": "aronnak-holiday-cottage-rangamati",
+  "district": "Rangamati",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/rangamati/aronnak-holiday-cottage-rangamati/01-1200.webp",
+    "path_thumb": "hotels/rangamati/aronnak-holiday-cottage-rangamati/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/aronnak-holiday-cottage-rangamati/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/aronnak-holiday-cottage-rangamati/01-600.webp",
+    "credit": "Fahad Faisal",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Aronnak_Holiday_Cottage%2C_Rangamati_01.JPG",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Aronnak_Holiday_Cottage%2C_Rangamati_01.JPG",
+    "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "hotels/rangamati/aronnak-holiday-cottage-rangamati/02-1200.webp",
+    "path_thumb": "hotels/rangamati/aronnak-holiday-cottage-rangamati/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/aronnak-holiday-cottage-rangamati/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/aronnak-holiday-cottage-rangamati/02-600.webp",
+    "credit": "Fahad Faisal",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Aronnak_Holiday_Cottage%2C_Rangamati_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Aronnak_Holiday_Cottage%2C_Rangamati_03.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 3,
+    "path_large": "hotels/rangamati/aronnak-holiday-cottage-rangamati/03-1200.webp",
+    "path_thumb": "hotels/rangamati/aronnak-holiday-cottage-rangamati/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/aronnak-holiday-cottage-rangamati/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/aronnak-holiday-cottage-rangamati/03-600.webp",
+    "credit": "Fahad Faisal",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Aronnak_Holiday_Cottage%2C_Rangamati_04.JPG",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Aronnak_Holiday_Cottage%2C_Rangamati_04.JPG",
+    "alt": ""
+   },
+   {
+    "image_no": 4,
+    "path_large": "hotels/rangamati/aronnak-holiday-cottage-rangamati/04-1200.webp",
+    "path_thumb": "hotels/rangamati/aronnak-holiday-cottage-rangamati/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/aronnak-holiday-cottage-rangamati/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/aronnak-holiday-cottage-rangamati/04-600.webp",
+    "credit": "Fahad Faisal",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Aronnak_Holiday_Cottage%2C_Rangamati010.JPG",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Aronnak_Holiday_Cottage%2C_Rangamati010.JPG",
+    "alt": ""
+   },
+   {
+    "image_no": 5,
+    "path_large": "hotels/rangamati/aronnak-holiday-cottage-rangamati/05-1200.webp",
+    "path_thumb": "hotels/rangamati/aronnak-holiday-cottage-rangamati/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/aronnak-holiday-cottage-rangamati/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/aronnak-holiday-cottage-rangamati/05-600.webp",
+    "credit": "Fahad Faisal",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Aronnak_Holiday_Cottage%2C_Rangamati03.JPG",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Aronnak_Holiday_Cottage%2C_Rangamati03.JPG",
+    "alt": ""
+   },
+   {
+    "image_no": 6,
+    "path_large": "hotels/rangamati/aronnak-holiday-cottage-rangamati/06-1200.webp",
+    "path_thumb": "hotels/rangamati/aronnak-holiday-cottage-rangamati/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/aronnak-holiday-cottage-rangamati/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/rangamati/aronnak-holiday-cottage-rangamati/06-600.webp",
+    "credit": "Fahad Faisal",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Aronnak_Holiday_Cottage%2C_Rangamati06.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Aronnak_Holiday_Cottage%2C_Rangamati06.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 22.6686303,
+  "longitude": 92.1533203,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "h002342",
   "slug": "bagerhat-circuit-house-bagerhat",
   "district": "Bagerhat",

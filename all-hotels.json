@@ -43455,5 +43455,23 @@
   "aliases": [],
   "alias_of": null,
   "link": "https://www.wikidata.org/wiki/Q111860751"
+ },
+ {
+  "entry_id": "h004139",
+  "wp_id": null,
+  "type": "hotels",
+  "name_en": "Aronnak Holiday Cottage",
+  "name_bn": "",
+  "slug": "aronnak-holiday-cottage-rangamati",
+  "district": "Rangamati",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "latitude": 22.6686303,
+  "longitude": 92.1533203,
+  "coords_source": "wikidata",
+  "photo_count": 6,
+  "aliases": [],
+  "alias_of": null,
+  "link": "https://www.wikidata.org/wiki/Q62017578"
  }
 ]
