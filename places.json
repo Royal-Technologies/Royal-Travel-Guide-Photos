@@ -16680,6 +16680,30 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002374",
+  "slug": "dhar-zamindar-bari-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/dhar-zamindar-bari-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/dhar-zamindar-bari-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/dhar-zamindar-bari-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/dhar-zamindar-bari-dhaka/01-600.webp",
+    "credit": "TrikityTikki",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Dhar_Zamindar_Bari_Full_View_with_Pond_03.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Dhar_Zamindar_Bari_Full_View_with_Pond_03.jpg",
+    "alt": "ধর জমিদার বাড়ি"
+   }
+  ],
+  "latitude": 23.9531,
+  "longitude": 90.1742,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000915",
   "slug": "dharanti-brahmanbaria",
   "district": "Brahmanbaria",
@@ -19117,6 +19141,30 @@
   ],
   "latitude": 23.60446389,
   "longitude": 89.843375,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002372",
+  "slug": "fashiakhali-wildlife-sanctuary-coxs-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/cox-s-bazar/fashiakhali-wildlife-sanctuary-coxs-bazar/01-1200.webp",
+    "path_thumb": "places/cox-s-bazar/fashiakhali-wildlife-sanctuary-coxs-bazar/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/fashiakhali-wildlife-sanctuary-coxs-bazar/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/fashiakhali-wildlife-sanctuary-coxs-bazar/01-600.webp",
+    "credit": "Snsadat55",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AB%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A6%BF_%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3_%E0%A6%85%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%A3%E0%A7%8D%E0%A6%AF.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%E0%A6%AB%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A6%BF_%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3_%E0%A6%85%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%A3%E0%A7%8D%E0%A6%AF.jpg",
+    "alt": "ফাসিয়াখালি বন্যপ্রাণ অভয়ারণ্য"
+   }
+  ],
+  "latitude": 21.666666666,
+  "longitude": 92.133333333,
   "coords_source": "wikidata"
  },
  {
@@ -21962,6 +22010,78 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null
+ },
+ {
+  "entry_id": "p002371",
+  "slug": "hajarikhil-wildlife-sanctuary-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/01-1200.webp",
+    "path_thumb": "places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/01-600.webp",
+    "credit": "RadioactivePratik",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bridge_near_the_entry_of_Hajarikhil.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Bridge_near_the_entry_of_Hajarikhil.jpg",
+    "alt": "হাজারিখিল বন্যপ্রাণী অভয়ারণ্য"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/02-1200.webp",
+    "path_thumb": "places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/02-600.webp",
+    "credit": "Ayub Parvez",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%97%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A6%A5%2C_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%96%E0%A6%BF%E0%A6%B2_%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3%E0%A7%80_%E0%A6%85%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%A3%E0%A7%8D%E0%A6%AF%2C_%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%E0%A6%97%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A6%A5%2C_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%96%E0%A6%BF%E0%A6%B2_%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3%E0%A7%80_%E0%A6%85%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%A3%E0%A7%8D%E0%A6%AF%2C_%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE.jpg",
+    "alt": "হাজারিখিল বন্যপ্রাণী অভয়ারণ্য"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/03-1200.webp",
+    "path_thumb": "places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/03-600.webp",
+    "credit": "Mohammad Jovayed",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hajarikhil_Wildlife_Sanctuary%2C_Chittagong.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Hajarikhil_Wildlife_Sanctuary%2C_Chittagong.jpg",
+    "alt": "হাজারিখিল বন্যপ্রাণী অভয়ারণ্য"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/04-1200.webp",
+    "path_thumb": "places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/04-600.webp",
+    "credit": "Ayub Parvez",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%A1%E0%A6%B2%E0%A7%81%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%97%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A6%A5%2C_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%96%E0%A6%BF%E0%A6%B2_%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3%E0%A7%80_%E0%A6%85%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%A3%E0%A7%8D%E0%A6%AF%2C_%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/%E0%A6%A1%E0%A6%B2%E0%A7%81%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%97%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A6%A5%2C_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%96%E0%A6%BF%E0%A6%B2_%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3%E0%A7%80_%E0%A6%85%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%A3%E0%A7%8D%E0%A6%AF%2C_%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE.jpg",
+    "alt": "হাজারিখিল বন্যপ্রাণী অভয়ারণ্য"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/05-1200.webp",
+    "path_thumb": "places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/hajarikhil-wildlife-sanctuary-chattogram/05-600.webp",
+    "credit": "RadioactivePratik",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hills_at_Hajarikhil.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Hills_at_Hajarikhil.jpg",
+    "alt": "হাজারিখিল বন্যপ্রাণী অভয়ারণ্য"
+   }
+  ],
+  "latitude": 22.742226,
+  "longitude": 91.646895,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000289",
@@ -31628,6 +31748,30 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002370",
+  "slug": "kotwali-gate-chapai-nawabganj",
+  "district": "Chapai Nawabganj",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chapai-nawabganj/kotwali-gate-chapai-nawabganj/01-1200.webp",
+    "path_thumb": "places/chapai-nawabganj/kotwali-gate-chapai-nawabganj/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/kotwali-gate-chapai-nawabganj/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/kotwali-gate-chapai-nawabganj/01-600.webp",
+    "credit": "Thomas Edward Ravenshaw",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Gaur_Kotwali_Gate_by_Ravenshaw_1860.jpg",
+    "license": "Public domain",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Gaur_Kotwali_Gate_by_Ravenshaw_1860.jpg",
+    "alt": "কোতয়ালী দরওয়াজা"
+   }
+  ],
+  "latitude": 24.8432336,
+  "longitude": 88.1408248,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p002150",
   "slug": "kreikung-taung-bandarban",
   "district": "Bandarban",
@@ -34772,6 +34916,66 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002362",
+  "slug": "madhabkunda-eco-park-moulvibazar",
+  "district": "Moulvibazar",
+  "division": "Sylhet",
+  "repo": "Royal-Travel-Guide-Photos-Sylhet",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/moulvibazar/madhabkunda-eco-park-moulvibazar/01-1200.webp",
+    "path_thumb": "places/moulvibazar/madhabkunda-eco-park-moulvibazar/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/madhabkunda-eco-park-moulvibazar/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/madhabkunda-eco-park-moulvibazar/01-600.webp",
+    "credit": "Raisrulez",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Madhabkunda_Eco-Park_%2805%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Madhabkunda_Eco-Park_%2805%29.jpg",
+    "alt": "মাধবকুণ্ড ইকোপার্ক"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/moulvibazar/madhabkunda-eco-park-moulvibazar/02-1200.webp",
+    "path_thumb": "places/moulvibazar/madhabkunda-eco-park-moulvibazar/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/madhabkunda-eco-park-moulvibazar/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/madhabkunda-eco-park-moulvibazar/02-600.webp",
+    "credit": "NirjharBasak280",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Water_lilies_in_Madhabkunda_Eco-Park.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Water_lilies_in_Madhabkunda_Eco-Park.jpg",
+    "alt": "মাধবকুণ্ড ইকোপার্ক"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/moulvibazar/madhabkunda-eco-park-moulvibazar/03-1200.webp",
+    "path_thumb": "places/moulvibazar/madhabkunda-eco-park-moulvibazar/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/madhabkunda-eco-park-moulvibazar/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/madhabkunda-eco-park-moulvibazar/03-600.webp",
+    "credit": "NirjharBasak280",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Beautiful_Green_Madhabkunda_Eco-Park.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Beautiful_Green_Madhabkunda_Eco-Park.jpg",
+    "alt": "মাধবকুণ্ড ইকোপার্ক"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/moulvibazar/madhabkunda-eco-park-moulvibazar/04-1200.webp",
+    "path_thumb": "places/moulvibazar/madhabkunda-eco-park-moulvibazar/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/madhabkunda-eco-park-moulvibazar/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/madhabkunda-eco-park-moulvibazar/04-600.webp",
+    "credit": "NirjharBasak280",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Water_lily_of_Madhabkunda_Eco-Park.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Water_lily_of_Madhabkunda_Eco-Park.jpg",
+    "alt": "মাধবকুণ্ড ইকোপার্ক"
+   }
+  ],
+  "latitude": 24.629717,
+  "longitude": 92.221218,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000002",
   "slug": "madhabkunda-waterfall",
   "district": "Moulvibazar",
@@ -37748,6 +37952,90 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002376",
+  "slug": "moder-gorob-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/moder-gorob-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/moder-gorob-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/moder-gorob-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/moder-gorob-dhaka/01-600.webp",
+    "credit": "Farhana Murtaza",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Moder_Gorob_%28Front_View%29.JPG",
+    "license": "GFDL",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Moder_Gorob_%28Front_View%29.JPG",
+    "alt": "মোদের গরব"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/dhaka/moder-gorob-dhaka/02-1200.webp",
+    "path_thumb": "places/dhaka/moder-gorob-dhaka/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/moder-gorob-dhaka/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/moder-gorob-dhaka/02-600.webp",
+    "credit": "Pritam Saha",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Moder_Gorob_%28In_Front_of_Bangla_Academy%29.JPG",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Moder_Gorob_%28In_Front_of_Bangla_Academy%29.JPG",
+    "alt": "মোদের গরব"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/dhaka/moder-gorob-dhaka/03-1200.webp",
+    "path_thumb": "places/dhaka/moder-gorob-dhaka/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/moder-gorob-dhaka/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/moder-gorob-dhaka/03-600.webp",
+    "credit": "https://www.flickr.com/people/62100564@N06/",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Moder_Gorob_back_side_%E0%A6%AE%E0%A7%8B%E0%A6%A6%E0%A7%87%E0%A6%B0_%E0%A6%97%E0%A6%B0%E0%A6%AC_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF.jpg",
+    "license": "CC BY-SA 2.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Moder_Gorob_back_side_%E0%A6%AE%E0%A7%8B%E0%A6%A6%E0%A7%87%E0%A6%B0_%E0%A6%97%E0%A6%B0%E0%A6%AC_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF.jpg",
+    "alt": "মোদের গরব"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/dhaka/moder-gorob-dhaka/04-1200.webp",
+    "path_thumb": "places/dhaka/moder-gorob-dhaka/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/moder-gorob-dhaka/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/moder-gorob-dhaka/04-600.webp",
+    "credit": "Basir Shikder",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Moder_Gorob_Bangla_Academi-2.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Moder_Gorob_Bangla_Academi-2.jpg",
+    "alt": "মোদের গরব"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/dhaka/moder-gorob-dhaka/05-1200.webp",
+    "path_thumb": "places/dhaka/moder-gorob-dhaka/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/moder-gorob-dhaka/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/moder-gorob-dhaka/05-600.webp",
+    "credit": "No machine-readable author provided. Shmunmun assumed (based on copyright claims).",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Moder_Gorob_Bangla_Academy_Dhaka_Bangladesh_01.JPG",
+    "license": "CC BY 2.5",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Moder_Gorob_Bangla_Academy_Dhaka_Bangladesh_01.JPG",
+    "alt": "মোদের গরব"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/dhaka/moder-gorob-dhaka/06-1200.webp",
+    "path_thumb": "places/dhaka/moder-gorob-dhaka/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/moder-gorob-dhaka/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/moder-gorob-dhaka/06-600.webp",
+    "credit": "Shmunmun",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Moder_Gorob_Bangla_Academy_Dhaka_Bangladesh_02.JPG",
+    "license": "CC BY 2.5",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Moder_Gorob_Bangla_Academy_Dhaka_Bangladesh_02.JPG",
+    "alt": "মোদের গরব"
+   }
+  ],
+  "latitude": 23.730243,
+  "longitude": 90.3971965,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p002226",
   "slug": "modhumita-dhaka",
   "district": "Dhaka",
@@ -39318,6 +39606,30 @@
   "latitude": 24.769371,
   "longitude": 90.255454,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002120",
+  "slug": "mukti-maitre-kushtia",
+  "district": "Kushtia",
+  "division": "Khulna",
+  "repo": "Royal-Travel-Guide-Photos-Khulna",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/kushtia/mukti-maitre-kushtia/01-1200.webp",
+    "path_thumb": "places/kushtia/mukti-maitre-kushtia/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/mukti-maitre-kushtia/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/mukti-maitre-kushtia/01-600.webp",
+    "credit": "মোঃ সাকিবুল হাসান",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Mukti_Maitre_Memorial.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Mukti_Maitre_Memorial.jpg",
+    "alt": "মুক্তি মৈত্রী"
+   }
+  ],
+  "latitude": 23.890635,
+  "longitude": 89.110163,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p001426",
@@ -54609,6 +54921,30 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null
+ },
+ {
+  "entry_id": "p002090",
+  "slug": "shekh-bahar-ullah-jame-masjid-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chattogram/shekh-bahar-ullah-jame-masjid-chattogram/01-1200.webp",
+    "path_thumb": "places/chattogram/shekh-bahar-ullah-jame-masjid-chattogram/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/shekh-bahar-ullah-jame-masjid-chattogram/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/shekh-bahar-ullah-jame-masjid-chattogram/01-600.webp",
+    "credit": "Giash Uddin Islamabadi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B6%E0%A7%87%E0%A6%96_%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%B0_%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B9_%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80_%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A7%87_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/%E0%A6%B6%E0%A7%87%E0%A6%96_%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%B0_%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B9_%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80_%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A7%87_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
+    "alt": "শেখ বাহার উল্লাহ জামে মসজিদ"
+   }
+  ],
+  "latitude": 22.362695,
+  "longitude": 91.838778,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000601",

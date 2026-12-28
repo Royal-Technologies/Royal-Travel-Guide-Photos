@@ -1,7 +1,7 @@
 {
- "last_updated": "2026-12-27",
- "total_photos": 4689,
- "total_entries_covered": 1236,
+ "last_updated": "2026-12-28",
+ "total_photos": 4709,
+ "total_entries_covered": 1244,
  "unique_entries_after_dedupe": 4374,
  "unique_entries_covered_after_dedupe": 817,
  "duplicate_groups_merged": 30,
@@ -132,11 +132,11 @@
    ]
   }
  ],
- "total_entries_in_library_index": 4782,
+ "total_entries_in_library_index": 4791,
  "places": {
-  "entries_with_photos": 1085,
-  "photos": 4269,
-  "total_place_entries": 2368
+  "entries_with_photos": 1093,
+  "photos": 4289,
+  "total_place_entries": 2377
  },
  "hotels": {
   "entries_with_photos": 151,
@@ -144,13 +144,13 @@
   "total_hotel_entries": 2414
  },
  "entries_by_photo_count": {
-  "0": 3552,
-  "1": 332,
+  "0": 3553,
+  "1": 337,
   "2": 145,
   "3": 93,
-  "4": 61,
-  "5": 76,
-  "6": 523
+  "4": 62,
+  "5": 77,
+  "6": 524
  },
  "per_repo": {
   "Royal-Travel-Guide-Photos-Barishal": {
@@ -162,42 +162,42 @@
    "entries": 34
   },
   "Royal-Travel-Guide-Photos-Chattogram-Place": {
-   "photos": 1060,
-   "entries": 274
+   "photos": 1067,
+   "entries": 277
   },
   "Royal-Travel-Guide-Photos-Dhaka-Hotel": {
    "photos": 132,
    "entries": 43
   },
   "Royal-Travel-Guide-Photos-Dhaka-Place": {
-   "photos": 1206,
-   "entries": 306
+   "photos": 1213,
+   "entries": 308
   },
   "Royal-Travel-Guide-Photos-Khulna": {
-   "photos": 507,
-   "entries": 136
+   "photos": 508,
+   "entries": 137
   },
   "Royal-Travel-Guide-Photos-Mymensingh": {
    "photos": 184,
    "entries": 52
   },
   "Royal-Travel-Guide-Photos-Rajshahi": {
-   "photos": 624,
-   "entries": 152
+   "photos": 625,
+   "entries": 153
   },
   "Royal-Travel-Guide-Photos-Rangpur": {
    "photos": 335,
    "entries": 88
   },
   "Royal-Travel-Guide-Photos-Sylhet": {
-   "photos": 324,
-   "entries": 87
+   "photos": 328,
+   "entries": 88
   }
  },
- "unique_source_photos": 4682,
- "wikimedia_commons_photos": 4689,
- "photos_with_license": 4689,
- "photos_with_author_credit": 4682,
+ "unique_source_photos": 4702,
+ "wikimedia_commons_photos": 4709,
+ "photos_with_license": 4709,
+ "photos_with_author_credit": 4702,
  "duplicates_merged": [
   {
    "canonical": "dusai-resort-spa-moulvibazar",
