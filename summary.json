@@ -1,7 +1,7 @@
 {
- "last_updated": "2026-12-28",
- "total_photos": 4709,
- "total_entries_covered": 1244,
+ "last_updated": "2026-12-29",
+ "total_photos": 4874,
+ "total_entries_covered": 1295,
  "unique_entries_after_dedupe": 4374,
  "unique_entries_covered_after_dedupe": 817,
  "duplicate_groups_merged": 30,
@@ -132,72 +132,72 @@
    ]
   }
  ],
- "total_entries_in_library_index": 4791,
+ "total_entries_in_library_index": 4815,
  "places": {
-  "entries_with_photos": 1093,
-  "photos": 4289,
-  "total_place_entries": 2377
+  "entries_with_photos": 1141,
+  "photos": 4449,
+  "total_place_entries": 2401
  },
  "hotels": {
-  "entries_with_photos": 151,
-  "photos": 420,
+  "entries_with_photos": 154,
+  "photos": 425,
   "total_hotel_entries": 2414
  },
  "entries_by_photo_count": {
-  "0": 3553,
-  "1": 337,
-  "2": 145,
-  "3": 93,
-  "4": 62,
-  "5": 77,
-  "6": 524
+  "0": 3526,
+  "1": 355,
+  "2": 153,
+  "3": 96,
+  "4": 66,
+  "5": 79,
+  "6": 540
  },
  "per_repo": {
   "Royal-Travel-Guide-Photos-Barishal": {
-   "photos": 219,
-   "entries": 64
+   "photos": 223,
+   "entries": 66
   },
   "Royal-Travel-Guide-Photos-Chattogram-Hotel": {
-   "photos": 98,
-   "entries": 34
+   "photos": 101,
+   "entries": 36
   },
   "Royal-Travel-Guide-Photos-Chattogram-Place": {
-   "photos": 1067,
-   "entries": 277
+   "photos": 1093,
+   "entries": 288
   },
   "Royal-Travel-Guide-Photos-Dhaka-Hotel": {
    "photos": 132,
    "entries": 43
   },
   "Royal-Travel-Guide-Photos-Dhaka-Place": {
-   "photos": 1213,
-   "entries": 308
+   "photos": 1288,
+   "entries": 328
   },
   "Royal-Travel-Guide-Photos-Khulna": {
-   "photos": 508,
-   "entries": 137
+   "photos": 511,
+   "entries": 138
   },
   "Royal-Travel-Guide-Photos-Mymensingh": {
-   "photos": 184,
-   "entries": 52
+   "photos": 191,
+   "entries": 54
   },
   "Royal-Travel-Guide-Photos-Rajshahi": {
-   "photos": 625,
-   "entries": 153
+   "photos": 655,
+   "entries": 160
   },
   "Royal-Travel-Guide-Photos-Rangpur": {
-   "photos": 335,
-   "entries": 88
+   "photos": 344,
+   "entries": 91
   },
   "Royal-Travel-Guide-Photos-Sylhet": {
-   "photos": 328,
-   "entries": 88
+   "photos": 336,
+   "entries": 91
   }
  },
- "unique_source_photos": 4702,
- "wikimedia_commons_photos": 4709,
- "photos_with_license": 4709,
- "photos_with_author_credit": 4702,
+ "unique_source_photos": 4867,
+ "wikimedia_commons_photos": 4874,
+ "photos_with_license": 4874,
+ "photos_with_author_credit": 4867,
  "duplicates_merged": [
   {
    "canonical": "dusai-resort-spa-moulvibazar",

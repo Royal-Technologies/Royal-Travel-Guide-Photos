@@ -300,6 +300,54 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002358",
+  "slug": "adamya71-jashore",
+  "district": "Jashore",
+  "division": "Khulna",
+  "repo": "Royal-Travel-Guide-Photos-Khulna",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/jashore/adamya71-jashore/01-1200.webp",
+    "path_thumb": "places/jashore/adamya71-jashore/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/jashore/adamya71-jashore/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/jashore/adamya71-jashore/01-600.webp",
+    "credit": "Tanvir Rahat",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Irresistible_%2771_%2C_Monument_of_Jessore_University_of_Science_and_Technology_%2C_Jessore.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Irresistible_%2771_%2C_Monument_of_Jessore_University_of_Science_and_Technology_%2C_Jessore.jpg",
+    "alt": "অদম্য' ৭১"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/jashore/adamya71-jashore/02-1200.webp",
+    "path_thumb": "places/jashore/adamya71-jashore/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/jashore/adamya71-jashore/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/jashore/adamya71-jashore/02-600.webp",
+    "credit": "Tanvir Rahat",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Irresistible_%2771_%2C_Monument_of_Jessore_University_of_Science_and_Technology_%2C_Bangladesh.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Irresistible_%2771_%2C_Monument_of_Jessore_University_of_Science_and_Technology_%2C_Bangladesh.jpg",
+    "alt": "অদম্য' ৭১"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/jashore/adamya71-jashore/03-1200.webp",
+    "path_thumb": "places/jashore/adamya71-jashore/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/jashore/adamya71-jashore/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/jashore/adamya71-jashore/03-600.webp",
+    "credit": "Tanvir Rahat",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Irresistible_%2771_%2C_Monument_of_Jessore_University_of_Science_and_Technology.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Irresistible_%2771_%2C_Monument_of_Jessore_University_of_Science_and_Technology.jpg",
+    "alt": "অদম্য' ৭১"
+   }
+  ],
+  "latitude": 23.2332052,
+  "longitude": 89.1235763,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000042",
   "slug": "adinath-temple",
   "district": "Cox's Bazar",
@@ -1212,6 +1260,30 @@
   "coords_source": null
  },
  {
+  "entry_id": "p002399",
+  "slug": "alokbortika-rangpur",
+  "district": "Rangpur",
+  "division": "Rangpur",
+  "repo": "Royal-Travel-Guide-Photos-Rangpur",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/rangpur/alokbortika-rangpur/01-1200.webp",
+    "path_thumb": "places/rangpur/alokbortika-rangpur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/rangpur/alokbortika-rangpur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/rangpur/alokbortika-rangpur/01-600.webp",
+    "credit": "BadhonCR",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%95%E0%A6%BE%2C_%E0%A6%AC%E0%A7%87%E0%A6%97%E0%A6%AE_%E0%A6%B0%E0%A7%8B%E0%A6%95%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%2C_%E0%A6%B0%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%95%E0%A6%BE%2C_%E0%A6%AC%E0%A7%87%E0%A6%97%E0%A6%AE_%E0%A6%B0%E0%A7%8B%E0%A6%95%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%2C_%E0%A6%B0%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0.jpg",
+    "alt": "আলোকবর্তিকা"
+   }
+  ],
+  "latitude": 25.749222222,
+  "longitude": 89.260972222,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000052",
   "slug": "alta-dighi-naogaon",
   "district": "Naogaon",
@@ -1536,6 +1608,114 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002382",
+  "slug": "amara-tomader-vulbo-naa-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/amara-tomader-vulbo-naa-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/amara-tomader-vulbo-naa-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/amara-tomader-vulbo-naa-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/amara-tomader-vulbo-naa-dhaka/01-600.webp",
+    "credit": "Nibir2738",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%86%E0%A6%AE%E0%A6%B0%E0%A6%BE_%E0%A6%A4%E0%A7%8B%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0_%E0%A6%AD%E0%A7%81%E0%A6%B2%E0%A6%AC%E0%A7%8B_%E0%A6%A8%E0%A6%BE.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/%E0%A6%86%E0%A6%AE%E0%A6%B0%E0%A6%BE_%E0%A6%A4%E0%A7%8B%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0_%E0%A6%AD%E0%A7%81%E0%A6%B2%E0%A6%AC%E0%A7%8B_%E0%A6%A8%E0%A6%BE.jpg",
+    "alt": "আমরা তোমাদের ভুলবো না"
+   }
+  ],
+  "latitude": 23.817088888,
+  "longitude": 90.398602777,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002107",
+  "slug": "ambikapur-railway-bridge-faridpur",
+  "district": "Faridpur",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/faridpur/ambikapur-railway-bridge-faridpur/01-1200.webp",
+    "path_thumb": "places/faridpur/ambikapur-railway-bridge-faridpur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/ambikapur-railway-bridge-faridpur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/ambikapur-railway-bridge-faridpur/01-600.webp",
+    "credit": "মোঃ সাকিবুল হাসান",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ambikapur_Railway_Bridge_2.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Ambikapur_Railway_Bridge_2.jpg",
+    "alt": "অম্বিকাপুর রেল সেতু"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/faridpur/ambikapur-railway-bridge-faridpur/02-1200.webp",
+    "path_thumb": "places/faridpur/ambikapur-railway-bridge-faridpur/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/ambikapur-railway-bridge-faridpur/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/ambikapur-railway-bridge-faridpur/02-600.webp",
+    "credit": "মোঃ সাকিবুল হাসান",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ambikapur_Railway_Bridge_3.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ambikapur_Railway_Bridge_3.jpg",
+    "alt": "অম্বিকাপুর রেল সেতু"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/faridpur/ambikapur-railway-bridge-faridpur/03-1200.webp",
+    "path_thumb": "places/faridpur/ambikapur-railway-bridge-faridpur/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/ambikapur-railway-bridge-faridpur/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/ambikapur-railway-bridge-faridpur/03-600.webp",
+    "credit": "মোঃ সাকিবুল হাসান",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ambikapur_Railway_Bridge_4.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ambikapur_Railway_Bridge_4.jpg",
+    "alt": "অম্বিকাপুর রেল সেতু"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/faridpur/ambikapur-railway-bridge-faridpur/04-1200.webp",
+    "path_thumb": "places/faridpur/ambikapur-railway-bridge-faridpur/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/ambikapur-railway-bridge-faridpur/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/ambikapur-railway-bridge-faridpur/04-600.webp",
+    "credit": "মোঃ সাকিবুল হাসান",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ambikapur_Railway_Bridge_5.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ambikapur_Railway_Bridge_5.jpg",
+    "alt": "অম্বিকাপুর রেল সেতু"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/faridpur/ambikapur-railway-bridge-faridpur/05-1200.webp",
+    "path_thumb": "places/faridpur/ambikapur-railway-bridge-faridpur/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/ambikapur-railway-bridge-faridpur/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/ambikapur-railway-bridge-faridpur/05-600.webp",
+    "credit": "মোঃ সাকিবুল হাসান",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ambikapur_Railway_Bridge_6.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Ambikapur_Railway_Bridge_6.jpg",
+    "alt": "অম্বিকাপুর রেল সেতু"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/faridpur/ambikapur-railway-bridge-faridpur/06-1200.webp",
+    "path_thumb": "places/faridpur/ambikapur-railway-bridge-faridpur/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/ambikapur-railway-bridge-faridpur/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/ambikapur-railway-bridge-faridpur/06-600.webp",
+    "credit": "মোঃ সাকিবুল হাসান",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ambikapur_Railway_Bridge.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ambikapur_Railway_Bridge.jpg",
+    "alt": "অম্বিকাপুর রেল সেতু"
+   }
+  ],
+  "latitude": 23.609862,
+  "longitude": 89.816647,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000056",
   "slug": "amiakum-waterfall-bandarban",
   "district": "Bandarban",
@@ -1785,6 +1965,30 @@
   ],
   "latitude": 23.9776,
   "longitude": 91.108,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002402",
+  "slug": "anarosh-chottor-tangail",
+  "district": "Tangail",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/tangail/anarosh-chottor-tangail/01-1200.webp",
+    "path_thumb": "places/tangail/anarosh-chottor-tangail/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/anarosh-chottor-tangail/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/anarosh-chottor-tangail/01-600.webp",
+    "credit": "Nahid Sultan This work was made by Nahid Sultan and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Nahid Sultan as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Pineapple_monument%2C_Madhupur%2C_Tangail.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Pineapple_monument%2C_Madhupur%2C_Tangail.jpg",
+    "alt": "আনারস চত্বর"
+   }
+  ],
+  "latitude": 24.6072257,
+  "longitude": 90.0266102,
   "coords_source": "wikidata"
  },
  {
@@ -2194,6 +2398,30 @@
   "latitude": 23.769157,
   "longitude": 90.366347,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002397",
+  "slug": "apratirodhyo-chatmohar-pabna",
+  "district": "Pabna",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/pabna/apratirodhyo-chatmohar-pabna/01-1200.webp",
+    "path_thumb": "places/pabna/apratirodhyo-chatmohar-pabna/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/pabna/apratirodhyo-chatmohar-pabna/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/pabna/apratirodhyo-chatmohar-pabna/01-600.webp",
+    "credit": "Niriho khoka",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Opotirodh_chatmohar.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Opotirodh_chatmohar.jpg",
+    "alt": "‘অপ্রতিরোধ্য চাটমোহর"
+   }
+  ],
+  "latitude": 24.2120002,
+  "longitude": 89.2762227,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p001869",
@@ -3070,6 +3298,66 @@
   "latitude": 24.343333,
   "longitude": 90.74,
   "coords_source": "wikipedia-en"
+ },
+ {
+  "entry_id": "p002062",
+  "slug": "awal-manzil-narayanganj",
+  "district": "Narayanganj",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/narayanganj/awal-manzil-narayanganj/01-1200.webp",
+    "path_thumb": "places/narayanganj/awal-manzil-narayanganj/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/awal-manzil-narayanganj/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/awal-manzil-narayanganj/01-600.webp",
+    "credit": "Nasir Khan Saikat",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sonargaon_%28171%29.JPG",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Sonargaon_%28171%29.JPG",
+    "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/narayanganj/awal-manzil-narayanganj/02-1200.webp",
+    "path_thumb": "places/narayanganj/awal-manzil-narayanganj/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/awal-manzil-narayanganj/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/awal-manzil-narayanganj/02-600.webp",
+    "credit": "Nasir Khan Saikat",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sonargaon_%28172%29.JPG",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Sonargaon_%28172%29.JPG",
+    "alt": ""
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/narayanganj/awal-manzil-narayanganj/03-1200.webp",
+    "path_thumb": "places/narayanganj/awal-manzil-narayanganj/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/awal-manzil-narayanganj/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/awal-manzil-narayanganj/03-600.webp",
+    "credit": "Nasir Khan Saikat",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sonargaon_%28173%29.JPG",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Sonargaon_%28173%29.JPG",
+    "alt": ""
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/narayanganj/awal-manzil-narayanganj/04-1200.webp",
+    "path_thumb": "places/narayanganj/awal-manzil-narayanganj/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/awal-manzil-narayanganj/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/awal-manzil-narayanganj/04-600.webp",
+    "credit": "Nasir Khan Saikat",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sonargaon_%28176%29.JPG",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Sonargaon_%28176%29.JPG",
+    "alt": ""
+   }
+  ],
+  "latitude": 23.65533,
+  "longitude": 90.60037,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p002215",
@@ -8499,6 +8787,90 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002395",
+  "slug": "bijoy-71-mymensingh",
+  "district": "Mymensingh",
+  "division": "Mymensingh",
+  "repo": "Royal-Travel-Guide-Photos-Mymensingh",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/mymensingh/bijoy-71-mymensingh/01-1200.webp",
+    "path_thumb": "places/mymensingh/bijoy-71-mymensingh/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/bijoy-71-mymensingh/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/bijoy-71-mymensingh/01-600.webp",
+    "credit": "No machine-readable author provided. Hermitage17 assumed (based on copyright claims).",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:BAU_71monument1.jpg",
+    "license": "Public domain",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/BAU_71monument1.jpg",
+    "alt": "বিজয় '৭১"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/mymensingh/bijoy-71-mymensingh/02-1200.webp",
+    "path_thumb": "places/mymensingh/bijoy-71-mymensingh/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/bijoy-71-mymensingh/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/bijoy-71-mymensingh/02-600.webp",
+    "credit": "Wasiul Bahar",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bijoy_71_at_Bangladesh_Agricultural_University_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Bijoy_71_at_Bangladesh_Agricultural_University_2.jpg",
+    "alt": "বিজয় '৭১"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/mymensingh/bijoy-71-mymensingh/03-1200.webp",
+    "path_thumb": "places/mymensingh/bijoy-71-mymensingh/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/bijoy-71-mymensingh/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/bijoy-71-mymensingh/03-600.webp",
+    "credit": "Wasiul Bahar",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bijoy_71_at_Bangladesh_Agricultural_University%28BAU%29_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bijoy_71_at_Bangladesh_Agricultural_University%28BAU%29_2.jpg",
+    "alt": "বিজয় '৭১"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/mymensingh/bijoy-71-mymensingh/04-1200.webp",
+    "path_thumb": "places/mymensingh/bijoy-71-mymensingh/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/bijoy-71-mymensingh/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/bijoy-71-mymensingh/04-600.webp",
+    "credit": "Wasiul Bahar",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bijoy_71_at_Bangladesh_Agricultural_University%28BAU%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Bijoy_71_at_Bangladesh_Agricultural_University%28BAU%29.jpg",
+    "alt": "বিজয় '৭১"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/mymensingh/bijoy-71-mymensingh/05-1200.webp",
+    "path_thumb": "places/mymensingh/bijoy-71-mymensingh/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/bijoy-71-mymensingh/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/bijoy-71-mymensingh/05-600.webp",
+    "credit": "Wasiul Bahar",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bijoy_71_at_Bangladesh_Agricultural_University.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Bijoy_71_at_Bangladesh_Agricultural_University.jpg",
+    "alt": "বিজয় '৭১"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/mymensingh/bijoy-71-mymensingh/06-1200.webp",
+    "path_thumb": "places/mymensingh/bijoy-71-mymensingh/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/bijoy-71-mymensingh/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/bijoy-71-mymensingh/06-600.webp",
+    "credit": "Mrb Rafi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%AF%E0%A6%BC_%E0%A7%AD%E0%A7%A7%2C_%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A7%83%E0%A6%AC%E0%A6%BF.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%AF%E0%A6%BC_%E0%A7%AD%E0%A7%A7%2C_%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A7%83%E0%A6%AC%E0%A6%BF.jpg",
+    "alt": "বিজয় '৭১"
+   }
+  ],
+  "latitude": 24.7246712,
+  "longitude": 90.4377813,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p001427",
   "slug": "bijoy-bihongo-barishal",
   "district": "Barishal",
@@ -8533,6 +8905,54 @@
   "latitude": 22.68761,
   "longitude": 90.356258,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002369",
+  "slug": "bijoy-ekattor-tangail",
+  "district": "Tangail",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/tangail/bijoy-ekattor-tangail/01-1200.webp",
+    "path_thumb": "places/tangail/bijoy-ekattor-tangail/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/bijoy-ekattor-tangail/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/bijoy-ekattor-tangail/01-600.webp",
+    "credit": "Abdullah Al Miraz",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:BTEC_Bijoy_71_by_miraz.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/BTEC_Bijoy_71_by_miraz.jpg",
+    "alt": "বিজয় একাত্তর"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/tangail/bijoy-ekattor-tangail/02-1200.webp",
+    "path_thumb": "places/tangail/bijoy-ekattor-tangail/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/bijoy-ekattor-tangail/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/bijoy-ekattor-tangail/02-600.webp",
+    "credit": "Abdullah Al Miraz",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bijoy_Ekattor%2C_BTEC.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Bijoy_Ekattor%2C_BTEC.jpg",
+    "alt": "বিজয় একাত্তর"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/tangail/bijoy-ekattor-tangail/03-1200.webp",
+    "path_thumb": "places/tangail/bijoy-ekattor-tangail/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/bijoy-ekattor-tangail/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/bijoy-ekattor-tangail/03-600.webp",
+    "credit": "Abdullah Al Miraz",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:BTEC_Bijoy_71.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/BTEC_Bijoy_71.jpg",
+    "alt": "বিজয় একাত্তর"
+   }
+  ],
+  "latitude": 24.375294,
+  "longitude": 89.9697702,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000141",
@@ -8880,6 +9300,90 @@
   ],
   "latitude": 23.740301372,
   "longitude": 90.431220429,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002383",
+  "slug": "bir-sculpture-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/bir-sculpture-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/bir-sculpture-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bir-sculpture-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bir-sculpture-dhaka/01-600.webp",
+    "credit": "Md Joni Hossain",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%A9.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%A9.jpg",
+    "alt": "বীর (ভাস্কর্য)"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/dhaka/bir-sculpture-dhaka/02-1200.webp",
+    "path_thumb": "places/dhaka/bir-sculpture-dhaka/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bir-sculpture-dhaka/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bir-sculpture-dhaka/02-600.webp",
+    "credit": "Md Joni Hossain",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%A7.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%A7.jpg",
+    "alt": "বীর (ভাস্কর্য)"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/dhaka/bir-sculpture-dhaka/03-1200.webp",
+    "path_thumb": "places/dhaka/bir-sculpture-dhaka/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bir-sculpture-dhaka/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bir-sculpture-dhaka/03-600.webp",
+    "credit": "Md Joni Hossain",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%A7%E0%A7%A6.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%A7%E0%A7%A6.jpg",
+    "alt": "বীর (ভাস্কর্য)"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/dhaka/bir-sculpture-dhaka/04-1200.webp",
+    "path_thumb": "places/dhaka/bir-sculpture-dhaka/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bir-sculpture-dhaka/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bir-sculpture-dhaka/04-600.webp",
+    "credit": "Md Joni Hossain",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%A8.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%A8.jpg",
+    "alt": "বীর (ভাস্কর্য)"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/dhaka/bir-sculpture-dhaka/05-1200.webp",
+    "path_thumb": "places/dhaka/bir-sculpture-dhaka/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bir-sculpture-dhaka/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bir-sculpture-dhaka/05-600.webp",
+    "credit": "Md Joni Hossain",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%AB.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%AB.jpg",
+    "alt": "বীর (ভাস্কর্য)"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/dhaka/bir-sculpture-dhaka/06-1200.webp",
+    "path_thumb": "places/dhaka/bir-sculpture-dhaka/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bir-sculpture-dhaka/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/bir-sculpture-dhaka/06-600.webp",
+    "credit": "Md Joni Hossain",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%AC.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%AC.jpg",
+    "alt": "বীর (ভাস্কর্য)"
+   }
+  ],
+  "latitude": 23.820656,
+  "longitude": 90.417184,
   "coords_source": "wikidata"
  },
  {
@@ -10098,6 +10602,30 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002219",
+  "slug": "brahma-society-temple-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/brahma-society-temple-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/brahma-society-temple-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/brahma-society-temple-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/brahma-society-temple-dhaka/01-600.webp",
+    "credit": "অভিজিৎ দাস",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0_%E0%A6%89%E0%A6%AA%E0%A6%BE%E0%A6%B8%E0%A6%A8%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC%2C_%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0_%E0%A6%89%E0%A6%AA%E0%A6%BE%E0%A6%B8%E0%A6%A8%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC%2C_%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE.jpg",
+    "alt": "ব্রাহ্ম সমাজ মন্দির, ঢাকা"
+   }
+  ],
+  "latitude": 23.707916545,
+  "longitude": 90.410541413,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000805",
   "slug": "brahmaputra-char-riverside",
   "district": "Jamalpur",
@@ -11289,6 +11817,90 @@
   ],
   "latitude": 23.084,
   "longitude": 91.495,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002096",
+  "slug": "chandi-mura-cumilla",
+  "district": "Cumilla",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/cumilla/chandi-mura-cumilla/01-1200.webp",
+    "path_thumb": "places/cumilla/chandi-mura-cumilla/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/chandi-mura-cumilla/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/chandi-mura-cumilla/01-600.webp",
+    "credit": "Ferdous",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%2812%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Chondimura_temple_%2812%29.jpg",
+    "alt": "চন্ডীমুড়া"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/cumilla/chandi-mura-cumilla/02-1200.webp",
+    "path_thumb": "places/cumilla/chandi-mura-cumilla/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/chandi-mura-cumilla/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/chandi-mura-cumilla/02-600.webp",
+    "credit": "Ferdous",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%2810%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Chondimura_temple_%2810%29.jpg",
+    "alt": "চন্ডীমুড়া"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/cumilla/chandi-mura-cumilla/03-1200.webp",
+    "path_thumb": "places/cumilla/chandi-mura-cumilla/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/chandi-mura-cumilla/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/chandi-mura-cumilla/03-600.webp",
+    "credit": "Ferdous",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%2811%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Chondimura_temple_%2811%29.jpg",
+    "alt": "চন্ডীমুড়া"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/cumilla/chandi-mura-cumilla/04-1200.webp",
+    "path_thumb": "places/cumilla/chandi-mura-cumilla/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/chandi-mura-cumilla/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/chandi-mura-cumilla/04-600.webp",
+    "credit": "Ferdous",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%2813%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Chondimura_temple_%2813%29.jpg",
+    "alt": "চন্ডীমুড়া"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/cumilla/chandi-mura-cumilla/05-1200.webp",
+    "path_thumb": "places/cumilla/chandi-mura-cumilla/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/chandi-mura-cumilla/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/chandi-mura-cumilla/05-600.webp",
+    "credit": "Ferdous",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%2814%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Chondimura_temple_%2814%29.jpg",
+    "alt": "চন্ডীমুড়া"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/cumilla/chandi-mura-cumilla/06-1200.webp",
+    "path_thumb": "places/cumilla/chandi-mura-cumilla/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/chandi-mura-cumilla/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/chandi-mura-cumilla/06-600.webp",
+    "credit": "Ferdous",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%286%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Chondimura_temple_%286%29.jpg",
+    "alt": "চন্ডীমুড়া"
+   }
+  ],
+  "latitude": 23.3532667,
+  "longitude": 91.1295573,
   "coords_source": "wikidata"
  },
  {
@@ -18916,6 +19528,90 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002391",
+  "slug": "faridpur-central-eidgah-faridpur",
+  "district": "Faridpur",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/faridpur/faridpur-central-eidgah-faridpur/01-1200.webp",
+    "path_thumb": "places/faridpur/faridpur-central-eidgah-faridpur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-central-eidgah-faridpur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-central-eidgah-faridpur/01-600.webp",
+    "credit": "মোঃ সাকিবুল হাসান",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Kamlapur_Eidgah_Maidan%2C_Faridpur.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Kamlapur_Eidgah_Maidan%2C_Faridpur.jpg",
+    "alt": "ফরিদপুর কেন্দ্রীয় ঈদগাহ"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/faridpur/faridpur-central-eidgah-faridpur/02-1200.webp",
+    "path_thumb": "places/faridpur/faridpur-central-eidgah-faridpur/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-central-eidgah-faridpur/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-central-eidgah-faridpur/02-600.webp",
+    "credit": "ইমন",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Faridpur_Central_Eidgah_%282%29.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Faridpur_Central_Eidgah_%282%29.jpg",
+    "alt": "ফরিদপুর কেন্দ্রীয় ঈদগাহ"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/faridpur/faridpur-central-eidgah-faridpur/03-1200.webp",
+    "path_thumb": "places/faridpur/faridpur-central-eidgah-faridpur/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-central-eidgah-faridpur/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-central-eidgah-faridpur/03-600.webp",
+    "credit": "ইমন",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Faridpur_Central_Eidgah_%283%29.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Faridpur_Central_Eidgah_%283%29.jpg",
+    "alt": "ফরিদপুর কেন্দ্রীয় ঈদগাহ"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/faridpur/faridpur-central-eidgah-faridpur/04-1200.webp",
+    "path_thumb": "places/faridpur/faridpur-central-eidgah-faridpur/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-central-eidgah-faridpur/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-central-eidgah-faridpur/04-600.webp",
+    "credit": "ইমন",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Faridpur_Central_Eidgah_%284%29.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Faridpur_Central_Eidgah_%284%29.jpg",
+    "alt": "ফরিদপুর কেন্দ্রীয় ঈদগাহ"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/faridpur/faridpur-central-eidgah-faridpur/05-1200.webp",
+    "path_thumb": "places/faridpur/faridpur-central-eidgah-faridpur/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-central-eidgah-faridpur/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-central-eidgah-faridpur/05-600.webp",
+    "credit": "ইমন",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Faridpur_Central_Eidgah_%285%29.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Faridpur_Central_Eidgah_%285%29.jpg",
+    "alt": "ফরিদপুর কেন্দ্রীয় ঈদগাহ"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/faridpur/faridpur-central-eidgah-faridpur/06-1200.webp",
+    "path_thumb": "places/faridpur/faridpur-central-eidgah-faridpur/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-central-eidgah-faridpur/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/faridpur-central-eidgah-faridpur/06-600.webp",
+    "credit": "Sakib8785",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Faridpur_Central_Eidgah.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Faridpur_Central_Eidgah.jpg",
+    "alt": "ফরিদপুর কেন্দ্রীয় ঈদগাহ"
+   }
+  ],
+  "latitude": 23.599946,
+  "longitude": 89.845523,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p001096",
   "slug": "faridpur-museum-faridpur",
   "district": "Faridpur",
@@ -19393,6 +20089,30 @@
   ],
   "latitude": 24.366045,
   "longitude": 88.594006,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002039",
+  "slug": "fisheries-museum-cvasu-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chattogram/fisheries-museum-cvasu-chattogram/01-1200.webp",
+    "path_thumb": "places/chattogram/fisheries-museum-cvasu-chattogram/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/fisheries-museum-cvasu-chattogram/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/fisheries-museum-cvasu-chattogram/01-600.webp",
+    "credit": "Rafi Bin Tofa",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Fisheries_Museum_%28cropped%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Fisheries_Museum_%28cropped%29.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 22.361916666,
+  "longitude": 91.808525,
   "coords_source": "wikidata"
  },
  {
@@ -27092,6 +27812,90 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p000345",
+  "slug": "jangalbari-fort",
+  "district": "Kishoreganj",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/kishoreganj/jangalbari-fort/01-1200.webp",
+    "path_thumb": "places/kishoreganj/jangalbari-fort/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/jangalbari-fort/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/jangalbari-fort/01-600.webp",
+    "credit": "Babul abdul malek",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:DG_18-08_EGARO_SINDUR_JANGAL_BARI_KISORE_GONJ_IMG_2667.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/DG_18-08_EGARO_SINDUR_JANGAL_BARI_KISORE_GONJ_IMG_2667.jpg",
+    "alt": "জঙ্গলবাড়ি দূর্গ"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/kishoreganj/jangalbari-fort/02-1200.webp",
+    "path_thumb": "places/kishoreganj/jangalbari-fort/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/jangalbari-fort/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/jangalbari-fort/02-600.webp",
+    "credit": "Babul abdul malek",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:DG_18-08_EGARO_SINDUR_JANGAL_BARI_KISORE_GONJ_IMG_2672.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/DG_18-08_EGARO_SINDUR_JANGAL_BARI_KISORE_GONJ_IMG_2672.jpg",
+    "alt": "জঙ্গলবাড়ি দূর্গ"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/kishoreganj/jangalbari-fort/03-1200.webp",
+    "path_thumb": "places/kishoreganj/jangalbari-fort/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/jangalbari-fort/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/jangalbari-fort/03-600.webp",
+    "credit": "Farhan alvee",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ishakha_fort_back_side_door.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ishakha_fort_back_side_door.jpg",
+    "alt": "জঙ্গলবাড়ি দূর্গ"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/kishoreganj/jangalbari-fort/04-1200.webp",
+    "path_thumb": "places/kishoreganj/jangalbari-fort/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/jangalbari-fort/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/jangalbari-fort/04-600.webp",
+    "credit": "Farhan alvee",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ishakha_fort_back_wall.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Ishakha_fort_back_wall.jpg",
+    "alt": "জঙ্গলবাড়ি দূর্গ"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/kishoreganj/jangalbari-fort/05-1200.webp",
+    "path_thumb": "places/kishoreganj/jangalbari-fort/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/jangalbari-fort/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/jangalbari-fort/05-600.webp",
+    "credit": "Farhan alvee",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ishakha_fort_corner_view.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Ishakha_fort_corner_view.jpg",
+    "alt": "জঙ্গলবাড়ি দূর্গ"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/kishoreganj/jangalbari-fort/06-1200.webp",
+    "path_thumb": "places/kishoreganj/jangalbari-fort/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/jangalbari-fort/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/kishoreganj/jangalbari-fort/06-600.webp",
+    "credit": "Farhan alvee",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ishakha_fort_front_entrance.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Ishakha_fort_front_entrance.jpg",
+    "alt": "জঙ্গলবাড়ি দূর্গ"
+   }
+  ],
+  "latitude": 24.45078,
+  "longitude": 90.84207,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p001839",
   "slug": "japamala-rani-mariar-tirtha-mandir",
   "district": "Dinajpur",
@@ -27812,6 +28616,30 @@
   "coords_source": "wikipedia-en"
  },
  {
+  "entry_id": "p002384",
+  "slug": "joy-bangla-joy-tarunyo-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/joy-bangla-joy-tarunyo-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/joy-bangla-joy-tarunyo-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/joy-bangla-joy-tarunyo-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/joy-bangla-joy-tarunyo-dhaka/01-600.webp",
+    "credit": "A.M.R.",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Dada_Chatwar_1.A.M.R.jpg",
+    "license": "CC BY 2.5",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Dada_Chatwar_1.A.M.R.jpg",
+    "alt": "জয় বাংলা, জয় তারুণ্য"
+   }
+  ],
+  "latitude": 23.7314282,
+  "longitude": 90.3945133,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p001432",
   "slug": "joy-bangla-patuakhali",
   "district": "Patuakhali",
@@ -27918,6 +28746,54 @@
   "latitude": 23.7216,
   "longitude": 90.4167,
   "coords_source": "wikipedia-en"
+ },
+ {
+  "entry_id": "p002385",
+  "slug": "joy-of-mother-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/joy-of-mother-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/joy-of-mother-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/joy-of-mother-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/joy-of-mother-dhaka/01-600.webp",
+    "credit": "ITeachThem",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:The_Joy_of_Mother_Statue_at_Hatirjheel.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/The_Joy_of_Mother_Statue_at_Hatirjheel.jpg",
+    "alt": "জয় অব মাদার"
+   }
+  ],
+  "latitude": 23.7676718,
+  "longitude": 90.4225733,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002381",
+  "slug": "juddho-joy-cumilla",
+  "district": "Cumilla",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/cumilla/juddho-joy-cumilla/01-1200.webp",
+    "path_thumb": "places/cumilla/juddho-joy-cumilla/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/juddho-joy-cumilla/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/juddho-joy-cumilla/01-600.webp",
+    "credit": "Abdul Kuddus",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7_%E0%A6%9C%E0%A6%AF%E0%A6%BC_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%2C%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%2CBangladesh.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7_%E0%A6%9C%E0%A6%AF%E0%A6%BC_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%2C%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%2CBangladesh.jpg",
+    "alt": "যুদ্ধ জয়"
+   }
+  ],
+  "latitude": 23.476731,
+  "longitude": 91.136072,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p001423",
@@ -28688,6 +29564,90 @@
   "coords_source": "wikidata"
  },
  {
+  "entry_id": "p002375",
+  "slug": "kamalapur-dharmarajika-bauddha-vihara-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/01-600.webp",
+    "credit": "Ifteebd10",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bangladesh_Bauddha_Kristi_Prachar_Sangha.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Bangladesh_Bauddha_Kristi_Prachar_Sangha.jpg",
+    "alt": "কমলাপুর ধর্মরাজিক বৌদ্ধবিহার"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/02-1200.webp",
+    "path_thumb": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/02-600.webp",
+    "credit": "Ifteebd10",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bathing_place_of_corpses%2C_Dharmarajika_Bauddha_Vihara%2C_Dhaka.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Bathing_place_of_corpses%2C_Dharmarajika_Bauddha_Vihara%2C_Dhaka.jpg",
+    "alt": "কমলাপুর ধর্মরাজিক বৌদ্ধবিহার"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/03-1200.webp",
+    "path_thumb": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/03-600.webp",
+    "credit": "Ifteebd10",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Buddha_behind_candles_dharmarajik_mahabihar.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Buddha_behind_candles_dharmarajik_mahabihar.jpg",
+    "alt": "কমলাপুর ধর্মরাজিক বৌদ্ধবিহার"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/04-1200.webp",
+    "path_thumb": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/04-600.webp",
+    "credit": "Ifteebd10",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Buddha_mural_inside_the_prayer_hall_of_Dharmarajika_Bauddha_Vihara%2C_Dhaka.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Buddha_mural_inside_the_prayer_hall_of_Dharmarajika_Bauddha_Vihara%2C_Dhaka.jpg",
+    "alt": "কমলাপুর ধর্মরাজিক বৌদ্ধবিহার"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/05-1200.webp",
+    "path_thumb": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/05-600.webp",
+    "credit": "Ifteebd10",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Buddha_sayings_at_Dharmarajika_Bauddha_Vihara_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Buddha_sayings_at_Dharmarajika_Bauddha_Vihara_1.jpg",
+    "alt": "কমলাপুর ধর্মরাজিক বৌদ্ধবিহার"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/06-1200.webp",
+    "path_thumb": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/06-600.webp",
+    "credit": "Ifteebd10",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Buddha_sayings_at_Dharmarajika_Bauddha_Vihara%2C_Dhaka_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Buddha_sayings_at_Dharmarajika_Bauddha_Vihara%2C_Dhaka_2.jpg",
+    "alt": "কমলাপুর ধর্মরাজিক বৌদ্ধবিহার"
+   }
+  ],
+  "latitude": 23.735529,
+  "longitude": 90.429335,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p001744",
   "slug": "kamalapur-mosque",
   "district": "Barishal",
@@ -28746,6 +29706,30 @@
   "latitude": 23.0466,
   "longitude": 90.2281,
   "coords_source": "wikipedia-en"
+ },
+ {
+  "entry_id": "p002114",
+  "slug": "kamalpur-battlefield-jamalpur",
+  "district": "Jamalpur",
+  "division": "Mymensingh",
+  "repo": "Royal-Travel-Guide-Photos-Mymensingh",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/jamalpur/kamalpur-battlefield-jamalpur/01-1200.webp",
+    "path_thumb": "places/jamalpur/kamalpur-battlefield-jamalpur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/jamalpur/kamalpur-battlefield-jamalpur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/jamalpur/kamalpur-battlefield-jamalpur/01-600.webp",
+    "credit": "Firuz Ahmmed",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Kamalpur_Memorial%2C_Bakshigonj%2C_Jamalpur.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kamalpur_Memorial%2C_Bakshigonj%2C_Jamalpur.jpg",
+    "alt": "কামালপুর যুদ্ধক্ষেত্র"
+   }
+  ],
+  "latitude": 25.2769,
+  "longitude": 89.8603,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p001196",
@@ -28914,6 +29898,90 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null
+ },
+ {
+  "entry_id": "p002034",
+  "slug": "kansat-zamindar-bari-chapai-nawabganj",
+  "district": "Chapai Nawabganj",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/01-1200.webp",
+    "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/01-600.webp",
+    "credit": "Porag61",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_PRG_8320.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Kansat_Palace_PRG_8320.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/02-1200.webp",
+    "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/02-600.webp",
+    "credit": "Nahid.rajbd",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Kansat_Palace_01.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/03-1200.webp",
+    "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/03-600.webp",
+    "credit": "Nahid.rajbd",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Kansat_Palace_02.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/04-1200.webp",
+    "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/04-600.webp",
+    "credit": "NahidHossain",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Kansat_Palace_03.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/05-1200.webp",
+    "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/05-600.webp",
+    "credit": "Nahid.rajbd",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Kansat_Palace_04.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/06-1200.webp",
+    "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/06-600.webp",
+    "credit": "Nahid.rajbd",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_05.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Kansat_Palace_05.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 24.73165,
+  "longitude": 88.16969,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000376",
@@ -31016,6 +32084,90 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p000395",
+  "slug": "khoniadighi-mosque-chapainawabganj",
+  "district": "Chapai Nawabganj",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/01-1200.webp",
+    "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/01-600.webp",
+    "credit": "Tawkir.ahmad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:A_corner_view_of_Khania_Dighi_Mosque.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/A_corner_view_of_Khania_Dighi_Mosque.jpg",
+    "alt": "খনিয়াদিঘি মসজিদ"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/02-1200.webp",
+    "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/02-600.webp",
+    "credit": "Tosikul bd",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Chamachika_Mosjid_%281%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Chamachika_Mosjid_%281%29.jpg",
+    "alt": "খনিয়াদিঘি মসজিদ"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/03-1200.webp",
+    "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/03-600.webp",
+    "credit": "Kazi Rashed Abdallah",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Chapai_KhaniaDighiMosque_03Jun16_MG_4933.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Chapai_KhaniaDighiMosque_03Jun16_MG_4933.jpg",
+    "alt": "খনিয়াদিঘি মসজিদ"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/04-1200.webp",
+    "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/04-600.webp",
+    "credit": "Kazi Rashed Abdallah",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Chapai_KhaniaDighiMosque_03Jun16_MG_4934.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Chapai_KhaniaDighiMosque_03Jun16_MG_4934.jpg",
+    "alt": "খনিয়াদিঘি মসজিদ"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/05-1200.webp",
+    "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/05-600.webp",
+    "credit": "Kazi Rashed Abdallah",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Chapai_KhaniaDighiMosque_03Jun16_MG_4937.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Chapai_KhaniaDighiMosque_03Jun16_MG_4937.jpg",
+    "alt": "খনিয়াদিঘি মসজিদ"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/06-1200.webp",
+    "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/06-600.webp",
+    "credit": "Kazi Rashed Abdallah",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Chapai_KhaniaDighiMosque_03Jun16_MG_4940.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Chapai_KhaniaDighiMosque_03Jun16_MG_4940.jpg",
+    "alt": "খনিয়াদিঘি মসজিদ"
+   }
+  ],
+  "latitude": 24.839286,
+  "longitude": 88.148181,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p002295",
   "slug": "khorka-beel-jamalpur",
   "district": "Jamalpur",
@@ -32046,6 +33198,42 @@
   "latitude": 21.816144,
   "longitude": 90.120555,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002133",
+  "slug": "kuakata-ecopark-patuakhali",
+  "district": "Patuakhali",
+  "division": "Barishal",
+  "repo": "Royal-Travel-Guide-Photos-Barishal",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/patuakhali/kuakata-ecopark-patuakhali/01-1200.webp",
+    "path_thumb": "places/patuakhali/kuakata-ecopark-patuakhali/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/patuakhali/kuakata-ecopark-patuakhali/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/patuakhali/kuakata-ecopark-patuakhali/01-600.webp",
+    "credit": "Abdul kadirbappy",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:1kuakata_eco_park.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/1kuakata_eco_park.jpg",
+    "alt": "কুয়াকাটা ইকোপার্ক"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/patuakhali/kuakata-ecopark-patuakhali/02-1200.webp",
+    "path_thumb": "places/patuakhali/kuakata-ecopark-patuakhali/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/patuakhali/kuakata-ecopark-patuakhali/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/patuakhali/kuakata-ecopark-patuakhali/02-600.webp",
+    "credit": "Abdul kadirbappy",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:3kuakata_eco_park.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/3kuakata_eco_park.jpg",
+    "alt": "কুয়াকাটা ইকোপার্ক"
+   }
+  ],
+  "latitude": 21.812326,
+  "longitude": 90.137519,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p001549",
@@ -33668,6 +34856,42 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002161",
+  "slug": "lalmai-hill-cumilla",
+  "district": "Cumilla",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/cumilla/lalmai-hill-cumilla/01-1200.webp",
+    "path_thumb": "places/cumilla/lalmai-hill-cumilla/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/lalmai-hill-cumilla/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/lalmai-hill-cumilla/01-600.webp",
+    "credit": "Ferdous",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Lalmai%2C_comilla_%285%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Lalmai%2C_comilla_%285%29.jpg",
+    "alt": "লালমাই পাহাড়"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/cumilla/lalmai-hill-cumilla/02-1200.webp",
+    "path_thumb": "places/cumilla/lalmai-hill-cumilla/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/lalmai-hill-cumilla/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/lalmai-hill-cumilla/02-600.webp",
+    "credit": "Shamim 737",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:At_lalmai_Hill.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/At_lalmai_Hill.jpg",
+    "alt": "লালমাই পাহাড়"
+   }
+  ],
+  "latitude": 23.4188875,
+  "longitude": 91.1069348,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p001797",
   "slug": "lalmai-lakeland-park",
   "district": "Cumilla",
@@ -34038,6 +35262,90 @@
   "latitude": 21.742686,
   "longitude": 92.183309,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002364",
+  "slug": "langalbandh-narayanganj",
+  "district": "Narayanganj",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/narayanganj/langalbandh-narayanganj/01-1200.webp",
+    "path_thumb": "places/narayanganj/langalbandh-narayanganj/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/langalbandh-narayanganj/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/langalbandh-narayanganj/01-600.webp",
+    "credit": "Anup Sadi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Langalbandh_Bridge_%281%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Langalbandh_Bridge_%281%29.jpg",
+    "alt": "লাঙ্গলবন্দ"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/narayanganj/langalbandh-narayanganj/02-1200.webp",
+    "path_thumb": "places/narayanganj/langalbandh-narayanganj/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/langalbandh-narayanganj/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/langalbandh-narayanganj/02-600.webp",
+    "credit": "Anup Sadi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Langalbandh_Bridge_%282%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Langalbandh_Bridge_%282%29.jpg",
+    "alt": "লাঙ্গলবন্দ"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/narayanganj/langalbandh-narayanganj/03-1200.webp",
+    "path_thumb": "places/narayanganj/langalbandh-narayanganj/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/langalbandh-narayanganj/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/langalbandh-narayanganj/03-600.webp",
+    "credit": "CAPTAIN RAJU",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sunset_%28Langalbandh%29_in_2021.01.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Sunset_%28Langalbandh%29_in_2021.01.jpg",
+    "alt": "লাঙ্গলবন্দ"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/narayanganj/langalbandh-narayanganj/04-1200.webp",
+    "path_thumb": "places/narayanganj/langalbandh-narayanganj/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/langalbandh-narayanganj/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/langalbandh-narayanganj/04-600.webp",
+    "credit": "CAPTAIN RAJU",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sunset_%28Langalbandh%29_in_2021.02.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sunset_%28Langalbandh%29_in_2021.02.jpg",
+    "alt": "লাঙ্গলবন্দ"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/narayanganj/langalbandh-narayanganj/05-1200.webp",
+    "path_thumb": "places/narayanganj/langalbandh-narayanganj/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/langalbandh-narayanganj/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/langalbandh-narayanganj/05-600.webp",
+    "credit": "CAPTAIN RAJU",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sunset_%28Langalbandh%29_in_2021.03.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Sunset_%28Langalbandh%29_in_2021.03.jpg",
+    "alt": "লাঙ্গলবন্দ"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/narayanganj/langalbandh-narayanganj/06-1200.webp",
+    "path_thumb": "places/narayanganj/langalbandh-narayanganj/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/langalbandh-narayanganj/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/narayanganj/langalbandh-narayanganj/06-600.webp",
+    "credit": "CAPTAIN RAJU",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sunset_%28Langalbandh%29_in_2021.04.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Sunset_%28Langalbandh%29_in_2021.04.jpg",
+    "alt": "লাঙ্গলবন্দ"
+   }
+  ],
+  "latitude": 23.6468,
+  "longitude": 90.5631,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000434",
@@ -35802,6 +37110,30 @@
   "latitude": 23.423612,
   "longitude": 91.137253,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002181",
+  "slug": "maithai-jama-haphong-rangamati",
+  "district": "Rangamati",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/rangamati/maithai-jama-haphong-rangamati/01-1200.webp",
+    "path_thumb": "places/rangamati/maithai-jama-haphong-rangamati/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/rangamati/maithai-jama-haphong-rangamati/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/rangamati/maithai-jama-haphong-rangamati/01-600.webp",
+    "credit": "Fahimhasan",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Maithaijama_Haphong.JPG",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Maithaijama_Haphong.JPG",
+    "alt": ""
+   }
+  ],
+  "latitude": 22.011944,
+  "longitude": 92.59777,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000456",
@@ -39654,6 +40986,30 @@
   "latitude": 22.695433,
   "longitude": 90.373661,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002401",
+  "slug": "muktir-sangram-sirajganj",
+  "district": "Sirajganj",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/sirajganj/muktir-sangram-sirajganj/01-1200.webp",
+    "path_thumb": "places/sirajganj/muktir-sangram-sirajganj/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/sirajganj/muktir-sangram-sirajganj/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/sirajganj/muktir-sangram-sirajganj/01-600.webp",
+    "credit": "Jadu Debnath",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0_%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0_%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF.jpg",
+    "alt": "মুক্তির সংগ্রাম"
+   }
+  ],
+  "latitude": 24.479138888,
+  "longitude": 89.71325,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p001864",
@@ -43715,6 +45071,42 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002388",
+  "slug": "old-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/old-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/old-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/old-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/old-dhaka/01-600.webp",
+    "credit": "Tanvir Rahat",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC_%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%BF%E0%A6%9A%E0%A6%BE_%E0%A6%AC%E0%A6%A1%E0%A6%BC_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_%E0%A6%8F%E0%A6%B0_%E0%A6%B8%E0%A6%BF%E0%A6%A1%E0%A6%BC%E0%A6%BF_%2C_%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A6%A8_%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%2C_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC_%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%BF%E0%A6%9A%E0%A6%BE_%E0%A6%AC%E0%A6%A1%E0%A6%BC_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_%E0%A6%8F%E0%A6%B0_%E0%A6%B8%E0%A6%BF%E0%A6%A1%E0%A6%BC%E0%A6%BF_%2C_%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A6%A8_%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%2C_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6.jpg",
+    "alt": "পুরান ঢাকা"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/dhaka/old-dhaka/02-1200.webp",
+    "path_thumb": "places/dhaka/old-dhaka/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/old-dhaka/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/old-dhaka/02-600.webp",
+    "credit": "Tanvir Rahat",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC_%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%BF%E0%A6%9A%E0%A6%BE_%E0%A6%AC%E0%A6%A1%E0%A6%BC_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_%E0%A6%8F%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0_%2C_%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A6%A8_%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%2C_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC_%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%BF%E0%A6%9A%E0%A6%BE_%E0%A6%AC%E0%A6%A1%E0%A6%BC_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_%E0%A6%8F%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0_%2C_%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A6%A8_%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%2C_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6.jpg",
+    "alt": "পুরান ঢাকা"
+   }
+  ],
+  "latitude": 23.718888888,
+  "longitude": 90.388055555,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p001043",
   "slug": "old-steam-engine-chattogram",
   "district": "Chattogram",
@@ -43964,6 +45356,102 @@
   ],
   "latitude": 24.963333333,
   "longitude": 91.866944444,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002068",
+  "slug": "osmany-museum-sylhet",
+  "district": "Sylhet",
+  "division": "Sylhet",
+  "repo": "Royal-Travel-Guide-Photos-Sylhet",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/sylhet/osmany-museum-sylhet/01-1200.webp",
+    "path_thumb": "places/sylhet/osmany-museum-sylhet/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/sylhet/osmany-museum-sylhet/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/sylhet/osmany-museum-sylhet/01-600.webp",
+    "credit": "Rafi Bin Tofa",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%93%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%80_%E0%A6%9C%E0%A6%BE%E0%A6%A6%E0%A7%81%E0%A6%98%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A6%AA%E0%A6%A5.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/%E0%A6%93%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%80_%E0%A6%9C%E0%A6%BE%E0%A6%A6%E0%A7%81%E0%A6%98%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A6%AA%E0%A6%A5.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/sylhet/osmany-museum-sylhet/02-1200.webp",
+    "path_thumb": "places/sylhet/osmany-museum-sylhet/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/sylhet/osmany-museum-sylhet/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/sylhet/osmany-museum-sylhet/02-600.webp",
+    "credit": "David Stanley from Nanaimo, Canada",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Osmani_Museum_%2828530961001%29.jpg",
+    "license": "CC BY 2.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Osmani_Museum_%2828530961001%29.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 24.894,
+  "longitude": 91.8773,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002087",
+  "slug": "our-lady-of-the-holy-rosary-cathedral-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chattogram/our-lady-of-the-holy-rosary-cathedral-chattogram/01-1200.webp",
+    "path_thumb": "places/chattogram/our-lady-of-the-holy-rosary-cathedral-chattogram/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/our-lady-of-the-holy-rosary-cathedral-chattogram/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/our-lady-of-the-holy-rosary-cathedral-chattogram/01-600.webp",
+    "credit": "Bazaan",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Patharghatta_Catholic_Church_Chittagong.JPG",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Patharghatta_Catholic_Church_Chittagong.JPG",
+    "alt": "আওয়ার লেডি অব দ্য হলি রোজারি ক্যাথেড্রাল"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/chattogram/our-lady-of-the-holy-rosary-cathedral-chattogram/02-1200.webp",
+    "path_thumb": "places/chattogram/our-lady-of-the-holy-rosary-cathedral-chattogram/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/our-lady-of-the-holy-rosary-cathedral-chattogram/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/our-lady-of-the-holy-rosary-cathedral-chattogram/02-600.webp",
+    "credit": "Krypto20",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Chittagong_portuguese_church.JPG",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Chittagong_portuguese_church.JPG",
+    "alt": "আওয়ার লেডি অব দ্য হলি রোজারি ক্যাথেড্রাল"
+   }
+  ],
+  "latitude": 22.33241,
+  "longitude": 91.8394,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002202",
+  "slug": "oxygen-square-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chattogram/oxygen-square-chattogram/01-1200.webp",
+    "path_thumb": "places/chattogram/oxygen-square-chattogram/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/oxygen-square-chattogram/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/oxygen-square-chattogram/01-600.webp",
+    "credit": "চিত্রকথক",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Oxygen_Circle.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Oxygen_Circle.jpg",
+    "alt": "অক্সিজেন মোড়"
+   }
+  ],
+  "latitude": 22.3934973,
+  "longitude": 91.821526,
   "coords_source": "wikidata"
  },
  {
@@ -47768,6 +49256,90 @@
   "coords_source": "wikidata"
  },
  {
+  "entry_id": "p002389",
+  "slug": "rajosik-bihar-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/rajosik-bihar-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/rajosik-bihar-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/rajosik-bihar-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/rajosik-bihar-dhaka/01-600.webp",
+    "credit": "Mrinal Haque",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:The_Rajoshik%2C_a_sculpture_by_Mrinal_Haque.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/The_Rajoshik%2C_a_sculpture_by_Mrinal_Haque.jpg",
+    "alt": "রাজসিক বিহার"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/dhaka/rajosik-bihar-dhaka/02-1200.webp",
+    "path_thumb": "places/dhaka/rajosik-bihar-dhaka/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/rajosik-bihar-dhaka/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/rajosik-bihar-dhaka/02-600.webp",
+    "credit": "Md Joni Hossain",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Rajosik_Bihar_Dhaka_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Rajosik_Bihar_Dhaka_1.jpg",
+    "alt": "রাজসিক বিহার"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/dhaka/rajosik-bihar-dhaka/03-1200.webp",
+    "path_thumb": "places/dhaka/rajosik-bihar-dhaka/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/rajosik-bihar-dhaka/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/rajosik-bihar-dhaka/03-600.webp",
+    "credit": "Md Joni Hossain",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Rajosik_Bihar_Dhaka_3.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Rajosik_Bihar_Dhaka_3.jpg",
+    "alt": "রাজসিক বিহার"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/dhaka/rajosik-bihar-dhaka/04-1200.webp",
+    "path_thumb": "places/dhaka/rajosik-bihar-dhaka/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/rajosik-bihar-dhaka/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/rajosik-bihar-dhaka/04-600.webp",
+    "credit": "Md Joni Hossain",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Rajosik_Bihar_dhaka.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Rajosik_Bihar_dhaka.jpg",
+    "alt": "রাজসিক বিহার"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/dhaka/rajosik-bihar-dhaka/05-1200.webp",
+    "path_thumb": "places/dhaka/rajosik-bihar-dhaka/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/rajosik-bihar-dhaka/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/rajosik-bihar-dhaka/05-600.webp",
+    "credit": "Md Joni Hossain",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Rajosik_Bihar.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Rajosik_Bihar.jpg",
+    "alt": "রাজসিক বিহার"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/dhaka/rajosik-bihar-dhaka/06-1200.webp",
+    "path_thumb": "places/dhaka/rajosik-bihar-dhaka/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/rajosik-bihar-dhaka/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/rajosik-bihar-dhaka/06-600.webp",
+    "credit": "Md Joni Hossain",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B8%E0%A6%BF%E0%A6%95_%E0%A6%AC%E0%A6%BF%E0%A6%B9%E0%A6%BE%E0%A6%B0_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0_%E0%A6%AE%E0%A7%83%E0%A6%A3%E0%A6%BE%E0%A6%B2_%E0%A6%B9%E0%A6%95.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B8%E0%A6%BF%E0%A6%95_%E0%A6%AC%E0%A6%BF%E0%A6%B9%E0%A6%BE%E0%A6%B0_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0_%E0%A6%AE%E0%A7%83%E0%A6%A3%E0%A6%BE%E0%A6%B2_%E0%A6%B9%E0%A6%95.jpg",
+    "alt": "রাজসিক বিহার"
+   }
+  ],
+  "latitude": 23.741579,
+  "longitude": 90.396152,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000613",
   "slug": "rajshahi-central-zoo",
   "district": "Rajshahi",
@@ -48390,6 +49962,90 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null
+ },
+ {
+  "entry_id": "p002095",
+  "slug": "ramkot-tirthadham-coxs-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/01-1200.webp",
+    "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/01-600.webp",
+    "credit": "Archaeologist Mahbub",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%97%E0%A7%8E%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%A4%E0%A6%BF-%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%A4%E0%A6%BF_%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/%E0%A6%9C%E0%A6%97%E0%A7%8E%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%A4%E0%A6%BF-%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%A4%E0%A6%BF_%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0.jpg",
+    "alt": "রামকোট তীর্থধাম"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/02-1200.webp",
+    "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/02-600.webp",
+    "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ramkot_Tirthdham_%281%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Ramkot_Tirthdham_%281%29.jpg",
+    "alt": "রামকোট তীর্থধাম"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/03-1200.webp",
+    "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/03-600.webp",
+    "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ramkot_Tirthdham_%2810%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Ramkot_Tirthdham_%2810%29.jpg",
+    "alt": "রামকোট তীর্থধাম"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/04-1200.webp",
+    "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/04-600.webp",
+    "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ramkot_Tirthdham_%2811%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Ramkot_Tirthdham_%2811%29.jpg",
+    "alt": "রামকোট তীর্থধাম"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/05-1200.webp",
+    "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/05-600.webp",
+    "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ramkot_Tirthdham_%2812%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Ramkot_Tirthdham_%2812%29.jpg",
+    "alt": "রামকোট তীর্থধাম"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/06-1200.webp",
+    "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/06-600.webp",
+    "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Ramkot_Tirthdham_%2813%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Ramkot_Tirthdham_%2813%29.jpg",
+    "alt": "রামকোট তীর্থধাম"
+   }
+  ],
+  "latitude": 21.4009324,
+  "longitude": 92.1121196,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p001824",
@@ -49196,6 +50852,78 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002172",
+  "slug": "razkandi-reserve-forest-moulvibazar",
+  "district": "Moulvibazar",
+  "division": "Sylhet",
+  "repo": "Royal-Travel-Guide-Photos-Sylhet",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/01-1200.webp",
+    "path_thumb": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/razkandi-reserve-forest-moulvibazar/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/razkandi-reserve-forest-moulvibazar/01-600.webp",
+    "credit": "Nahid Sultan This work was made by Nahid Sultan and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Nahid Sultan as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Razkandi_Reserve_Forest_%282%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Razkandi_Reserve_Forest_%282%29.jpg",
+    "alt": "রাজকান্দি সংরক্ষিত বনাঞ্চল"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/02-1200.webp",
+    "path_thumb": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/razkandi-reserve-forest-moulvibazar/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/razkandi-reserve-forest-moulvibazar/02-600.webp",
+    "credit": "Nahid Sultan This work was made by Nahid Sultan and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Nahid Sultan as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Razkandi_Reserve_Forest_%283%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Razkandi_Reserve_Forest_%283%29.jpg",
+    "alt": "রাজকান্দি সংরক্ষিত বনাঞ্চল"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/03-1200.webp",
+    "path_thumb": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/razkandi-reserve-forest-moulvibazar/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/razkandi-reserve-forest-moulvibazar/03-600.webp",
+    "credit": "Nahid Sultan This work was made by Nahid Sultan and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Nahid Sultan as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Razkandi_Reserve_Forest_%284%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Razkandi_Reserve_Forest_%284%29.jpg",
+    "alt": "রাজকান্দি সংরক্ষিত বনাঞ্চল"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/04-1200.webp",
+    "path_thumb": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/razkandi-reserve-forest-moulvibazar/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/razkandi-reserve-forest-moulvibazar/04-600.webp",
+    "credit": "Nahid Sultan This work was made by Nahid Sultan and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Nahid Sultan as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Razkandi_Reserve_Forest_%285%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Razkandi_Reserve_Forest_%285%29.jpg",
+    "alt": "রাজকান্দি সংরক্ষিত বনাঞ্চল"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/05-1200.webp",
+    "path_thumb": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/razkandi-reserve-forest-moulvibazar/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/razkandi-reserve-forest-moulvibazar/05-600.webp",
+    "credit": "Nahid Sultan This work was made by Nahid Sultan and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Nahid Sultan as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Razkandi_Reserve_Forest_%286%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Razkandi_Reserve_Forest_%286%29.jpg",
+    "alt": "রাজকান্দি সংরক্ষিত বনাঞ্চল"
+   }
+  ],
+  "latitude": 24.2623507,
+  "longitude": 91.9163406,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p001215",
   "slug": "rebati-mohan-lodge-dhaka",
   "district": "Dhaka",
@@ -49290,6 +51018,90 @@
   "latitude": 22.015748,
   "longitude": 92.401933,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002128",
+  "slug": "rin-sri-sri-jayakali-mother-temple-natore",
+  "district": "Natore",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/01-1200.webp",
+    "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/rin-sri-sri-jayakali-mother-temple-natore/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/rin-sri-sri-jayakali-mother-temple-natore/01-600.webp",
+    "credit": "BadhonCR",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A7%E0%A7%A7.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A7%E0%A7%A7.jpg",
+    "alt": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/02-1200.webp",
+    "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/rin-sri-sri-jayakali-mother-temple-natore/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/rin-sri-sri-jayakali-mother-temple-natore/02-600.webp",
+    "credit": "BadhonCR",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%A7.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%A7.jpg",
+    "alt": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/03-1200.webp",
+    "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/rin-sri-sri-jayakali-mother-temple-natore/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/rin-sri-sri-jayakali-mother-temple-natore/03-600.webp",
+    "credit": "BadhonCR",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%A8.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%A8.jpg",
+    "alt": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/04-1200.webp",
+    "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/rin-sri-sri-jayakali-mother-temple-natore/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/rin-sri-sri-jayakali-mother-temple-natore/04-600.webp",
+    "credit": "BadhonCR",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%A9.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%A9.jpg",
+    "alt": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/05-1200.webp",
+    "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/rin-sri-sri-jayakali-mother-temple-natore/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/rin-sri-sri-jayakali-mother-temple-natore/05-600.webp",
+    "credit": "BadhonCR",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%AA.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%AA.jpg",
+    "alt": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/06-1200.webp",
+    "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/rin-sri-sri-jayakali-mother-temple-natore/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/rin-sri-sri-jayakali-mother-temple-natore/06-600.webp",
+    "credit": "BadhonCR",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%AB.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%AB.jpg",
+    "alt": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির"
+   }
+  ],
+  "latitude": 24.416059,
+  "longitude": 88.990563,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000628",
@@ -49901,6 +51713,90 @@
   ],
   "latitude": 23.718307,
   "longitude": 90.426344,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p000634",
+  "slug": "ru-martyrs-memorial-museum",
+  "district": "Rajshahi",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/rajshahi/ru-martyrs-memorial-museum/01-1200.webp",
+    "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/ru-martyrs-memorial-museum/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/ru-martyrs-memorial-museum/01-600.webp",
+    "credit": "Imran Ahmed",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Smrity_71_-_RU_-_3.JPG",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Smrity_71_-_RU_-_3.JPG",
+    "alt": "শহীদ স্মৃতি সংগ্রহশালা"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/rajshahi/ru-martyrs-memorial-museum/02-1200.webp",
+    "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/ru-martyrs-memorial-museum/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/ru-martyrs-memorial-museum/02-600.webp",
+    "credit": "Mmrsafy",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sahid_Smriti_Songrohosala_of_University_of_Rajshahi_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Sahid_Smriti_Songrohosala_of_University_of_Rajshahi_01.jpg",
+    "alt": "শহীদ স্মৃতি সংগ্রহশালা"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/rajshahi/ru-martyrs-memorial-museum/03-1200.webp",
+    "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/ru-martyrs-memorial-museum/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/ru-martyrs-memorial-museum/03-600.webp",
+    "credit": "Mmrsafy",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sahid_Smriti_Songrohosala_of_University_of_Rajshahi_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Sahid_Smriti_Songrohosala_of_University_of_Rajshahi_02.jpg",
+    "alt": "শহীদ স্মৃতি সংগ্রহশালা"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/rajshahi/ru-martyrs-memorial-museum/04-1200.webp",
+    "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/ru-martyrs-memorial-museum/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/ru-martyrs-memorial-museum/04-600.webp",
+    "credit": "Mmrsafy",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sahid_Smriti_Songrohosala_of_University_of_Rajshahi_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Sahid_Smriti_Songrohosala_of_University_of_Rajshahi_03.jpg",
+    "alt": "শহীদ স্মৃতি সংগ্রহশালা"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/rajshahi/ru-martyrs-memorial-museum/05-1200.webp",
+    "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/ru-martyrs-memorial-museum/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/ru-martyrs-memorial-museum/05-600.webp",
+    "credit": "Masum-al-hasan",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Shaeed_smriti_songrohosala%2C_rajshahi_university.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Shaeed_smriti_songrohosala%2C_rajshahi_university.jpg",
+    "alt": "শহীদ স্মৃতি সংগ্রহশালা"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/rajshahi/ru-martyrs-memorial-museum/06-1200.webp",
+    "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/ru-martyrs-memorial-museum/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/ru-martyrs-memorial-museum/06-600.webp",
+    "credit": "Imran Ahmed",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Smrity_71_-_RU_-_1.JPG",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Smrity_71_-_RU_-_1.JPG",
+    "alt": "শহীদ স্মৃতি সংগ্রহশালা"
+   }
+  ],
+  "latitude": 24.368075,
+  "longitude": 88.640233,
   "coords_source": "rafintours-rtg-api"
  },
  {
@@ -52146,6 +54042,54 @@
   "latitude": 23.872942,
   "longitude": 90.403653,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002168",
+  "slug": "selim-al-deen-muktomanch-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/selim-al-deen-muktomanch-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/selim-al-deen-muktomanch-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/selim-al-deen-muktomanch-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/selim-al-deen-muktomanch-dhaka/01-600.webp",
+    "credit": "Frameofashik",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Open_Satge_Of_JahangirNagar_University.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Open_Satge_Of_JahangirNagar_University.jpg",
+    "alt": "সেলিম আল দীন মুক্তমঞ্চ"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/dhaka/selim-al-deen-muktomanch-dhaka/02-1200.webp",
+    "path_thumb": "places/dhaka/selim-al-deen-muktomanch-dhaka/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/selim-al-deen-muktomanch-dhaka/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/selim-al-deen-muktomanch-dhaka/02-600.webp",
+    "credit": "Frameofashik",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Open_Satge_Of_JahangirNagar_University_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Open_Satge_Of_JahangirNagar_University_01.jpg",
+    "alt": "সেলিম আল দীন মুক্তমঞ্চ"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/dhaka/selim-al-deen-muktomanch-dhaka/03-1200.webp",
+    "path_thumb": "places/dhaka/selim-al-deen-muktomanch-dhaka/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/selim-al-deen-muktomanch-dhaka/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/selim-al-deen-muktomanch-dhaka/03-600.webp",
+    "credit": "Frameofashik",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Open_Satge_Of_JahangirNagar_University_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Open_Satge_Of_JahangirNagar_University_02.jpg",
+    "alt": "সেলিম আল দীন মুক্তমঞ্চ"
+   }
+  ],
+  "latitude": 23.8787718,
+  "longitude": 90.2707999,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p002121",
@@ -54503,6 +56447,66 @@
   "coords_source": "wikidata"
  },
  {
+  "entry_id": "p002390",
+  "slug": "shantir-paakhi-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/shantir-paakhi-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/shantir-paakhi-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/shantir-paakhi-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/shantir-paakhi-dhaka/01-600.webp",
+    "credit": "Nuhu Abdullah",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Steel_birds.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Steel_birds.jpg",
+    "alt": "শান্তির পাখি"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/dhaka/shantir-paakhi-dhaka/02-1200.webp",
+    "path_thumb": "places/dhaka/shantir-paakhi-dhaka/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/shantir-paakhi-dhaka/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/shantir-paakhi-dhaka/02-600.webp",
+    "credit": "Ziaul Huque Jahed",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%BF_%E0%A6%95%E0%A6%AC%E0%A7%81%E0%A6%A4%E0%A6%B0_%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0_%E0%A6%AA%E0%A6%BE%E0%A6%96%E0%A6%BF.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/%E0%A6%9C%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%BF_%E0%A6%95%E0%A6%AC%E0%A7%81%E0%A6%A4%E0%A6%B0_%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0_%E0%A6%AA%E0%A6%BE%E0%A6%96%E0%A6%BF.jpg",
+    "alt": "শান্তির পাখি"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/dhaka/shantir-paakhi-dhaka/03-1200.webp",
+    "path_thumb": "places/dhaka/shantir-paakhi-dhaka/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/shantir-paakhi-dhaka/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/shantir-paakhi-dhaka/03-600.webp",
+    "credit": "Ziaul Huque Jahed",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0_%E0%A6%AA%E0%A6%BE%E0%A6%96%E0%A6%BF_%E0%A6%9C%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%BF_%E0%A6%95%E0%A6%AC%E0%A7%81%E0%A6%A4%E0%A6%B0.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0_%E0%A6%AA%E0%A6%BE%E0%A6%96%E0%A6%BF_%E0%A6%9C%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%BF_%E0%A6%95%E0%A6%AC%E0%A7%81%E0%A6%A4%E0%A6%B0.jpg",
+    "alt": "শান্তির পাখি"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/dhaka/shantir-paakhi-dhaka/04-1200.webp",
+    "path_thumb": "places/dhaka/shantir-paakhi-dhaka/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/shantir-paakhi-dhaka/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/shantir-paakhi-dhaka/04-600.webp",
+    "credit": "Ziaul Huque Jahed",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0_%E0%A6%AA%E0%A6%BE%E0%A6%96%E0%A6%BF.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0_%E0%A6%AA%E0%A6%BE%E0%A6%96%E0%A6%BF.jpg",
+    "alt": "শান্তির পাখি"
+   }
+  ],
+  "latitude": 23.7322482,
+  "longitude": 90.3950343,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p001189",
   "slug": "shapla-chattar-kurigram",
   "district": "Kurigram",
@@ -54620,6 +56624,30 @@
   ],
   "latitude": 25.740429,
   "longitude": 89.254329,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p000680",
+  "slug": "shapuree-island-coxsbazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/cox-s-bazar/shapuree-island-coxsbazar/01-1200.webp",
+    "path_thumb": "places/cox-s-bazar/shapuree-island-coxsbazar/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/shapuree-island-coxsbazar/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/shapuree-island-coxsbazar/01-600.webp",
+    "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Golar_chor%2C_Shapuree_Island_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Golar_chor%2C_Shapuree_Island_01.jpg",
+    "alt": "শাহপরীর দ্বীপ"
+   }
+  ],
+  "latitude": 20.770122,
+  "longitude": 92.329627,
   "coords_source": "rafintours-rtg-api"
  },
  {
@@ -56915,6 +58943,47 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p000793",
+  "slug": "sonarchar-wildlife-sanctuary",
+  "district": "Barguna",
+  "division": "Barishal",
+  "repo": "Royal-Travel-Guide-Photos-Barishal",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/barguna/sonarchar-wildlife-sanctuary/01-1200.webp",
+    "path_thumb": "places/barguna/sonarchar-wildlife-sanctuary/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barguna/sonarchar-wildlife-sanctuary/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barguna/sonarchar-wildlife-sanctuary/01-600.webp",
+    "credit": "Rokib p",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:MG_0679_%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%9A%E0%A6%B0.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/MG_0679_%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%9A%E0%A6%B0.jpg",
+    "alt": "সোনারচর অভয়ারণ্য"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/barguna/sonarchar-wildlife-sanctuary/02-1200.webp",
+    "path_thumb": "places/barguna/sonarchar-wildlife-sanctuary/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barguna/sonarchar-wildlife-sanctuary/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barguna/sonarchar-wildlife-sanctuary/02-600.webp",
+    "credit": "Ashif Anam Siddique",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Natural_Beauty_of_Sonarchar_with_few_human_interference.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Natural_Beauty_of_Sonarchar_with_few_human_interference.jpg",
+    "alt": "সোনারচর অভয়ারণ্য"
+   }
+  ],
+  "latitude": 21.839952,
+  "longitude": 90.503542,
+  "coords_source": "rafintours-schema",
+  "aliases": [
+   "shonarchar-wildlife-sanctuary",
+   "sonarchar-patuakhali",
+   "sonarchar-wildlife-sanctuary-patuakhali"
+  ]
+ },
+ {
   "entry_id": "p000710",
   "slug": "sonarong-jora-moth-munshiganj",
   "district": "Munshiganj",
@@ -57227,6 +59296,30 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002091",
+  "slug": "sreepur-bura-mosque-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chattogram/sreepur-bura-mosque-chattogram/01-1200.webp",
+    "path_thumb": "places/chattogram/sreepur-bura-mosque-chattogram/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/sreepur-bura-mosque-chattogram/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/sreepur-bura-mosque-chattogram/01-600.webp",
+    "credit": "MustafaKamal",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Shreepur_Bura_Masjid.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Shreepur_Bura_Masjid.jpg",
+    "alt": "শ্রীপুর বুড়া মসজিদ"
+   }
+  ],
+  "latitude": 22.4019636,
+  "longitude": 91.9712986,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p002236",
   "slug": "sri-sri-bura-shivdham-dhaka",
   "district": "Dhaka",
@@ -57311,6 +59404,174 @@
   "coords_source": "wikidata"
  },
  {
+  "entry_id": "p002113",
+  "slug": "sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha",
+  "district": "Gaibandha",
+  "division": "Rangpur",
+  "repo": "Royal-Travel-Guide-Photos-Rangpur",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/01-1200.webp",
+    "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/01-600.webp",
+    "credit": "BadhonCR",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_01.jpg",
+    "alt": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/02-1200.webp",
+    "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/02-600.webp",
+    "credit": "BadhonCR",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_02.jpg",
+    "alt": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/03-1200.webp",
+    "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/03-600.webp",
+    "credit": "BadhonCR",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_03.jpg",
+    "alt": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/04-1200.webp",
+    "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/04-600.webp",
+    "credit": "BadhonCR",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_04.jpg",
+    "alt": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/05-1200.webp",
+    "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/05-600.webp",
+    "credit": "BadhonCR",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_05.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_05.jpg",
+    "alt": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/06-1200.webp",
+    "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/06-600.webp",
+    "credit": "BadhonCR",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_06.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_06.jpg",
+    "alt": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী"
+   }
+  ],
+  "latitude": 25.232552,
+  "longitude": 89.355994,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002208",
+  "slug": "sri-sri-sita-tample-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chattogram/sri-sri-sita-tample-chattogram/01-1200.webp",
+    "path_thumb": "places/chattogram/sri-sri-sita-tample-chattogram/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/sri-sri-sita-tample-chattogram/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/sri-sri-sita-tample-chattogram/01-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Sita_Temple_%2801%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Sri_Sri_Sita_Temple_%2801%29.jpg",
+    "alt": "শ্রী শ্রী সীতা মন্দির"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/chattogram/sri-sri-sita-tample-chattogram/02-1200.webp",
+    "path_thumb": "places/chattogram/sri-sri-sita-tample-chattogram/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/sri-sri-sita-tample-chattogram/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/sri-sri-sita-tample-chattogram/02-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Inside%2C_Sri_Sri_Sita_Temple_%2801%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Inside%2C_Sri_Sri_Sita_Temple_%2801%29.jpg",
+    "alt": "শ্রী শ্রী সীতা মন্দির"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/chattogram/sri-sri-sita-tample-chattogram/03-1200.webp",
+    "path_thumb": "places/chattogram/sri-sri-sita-tample-chattogram/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/sri-sri-sita-tample-chattogram/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/sri-sri-sita-tample-chattogram/03-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Nameplate%2C_Sri_Sri_Sita_Temple_%2801%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Nameplate%2C_Sri_Sri_Sita_Temple_%2801%29.jpg",
+    "alt": "শ্রী শ্রী সীতা মন্দির"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/chattogram/sri-sri-sita-tample-chattogram/04-1200.webp",
+    "path_thumb": "places/chattogram/sri-sri-sita-tample-chattogram/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/sri-sri-sita-tample-chattogram/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/sri-sri-sita-tample-chattogram/04-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Sita_Temple_%2802%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Sri_Sri_Sita_Temple_%2802%29.jpg",
+    "alt": "শ্রী শ্রী সীতা মন্দির"
+   }
+  ],
+  "latitude": 22.6293528,
+  "longitude": 91.6745707,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002104",
+  "slug": "st-marys-cathedral-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/st-marys-cathedral-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/st-marys-cathedral-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/st-marys-cathedral-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/st-marys-cathedral-dhaka/01-600.webp",
+    "credit": "Grentidez",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Dhaka%2C_Catholic_Cathedral_of_the_Immaculate_Conception.JPG",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Dhaka%2C_Catholic_Cathedral_of_the_Immaculate_Conception.JPG",
+    "alt": "সেন্ট মেরি'স ক্যাথেড্রাল, ঢাকা"
+   }
+  ],
+  "latitude": 23.7371,
+  "longitude": 90.4051,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000718",
   "slug": "st-nicholas-church-gazipur",
   "district": "Gazipur",
@@ -57333,6 +59594,30 @@
   "latitude": 23.914522,
   "longitude": 90.506534,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002260",
+  "slug": "st-patricks-church-sylhet",
+  "district": "Sylhet",
+  "division": "Sylhet",
+  "repo": "Royal-Travel-Guide-Photos-Sylhet",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/sylhet/st-patricks-church-sylhet/01-1200.webp",
+    "path_thumb": "places/sylhet/st-patricks-church-sylhet/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/sylhet/st-patricks-church-sylhet/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/sylhet/st-patricks-church-sylhet/01-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:St._Patrick%27s_Church%2C_Khasia_community%2C_Jaflong.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/St._Patrick%27s_Church%2C_Khasia_community%2C_Jaflong.jpg",
+    "alt": "সেন্ট প্যাট্রিক চার্চ"
+   }
+  ],
+  "latitude": 25.1772153,
+  "longitude": 92.0037181,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p002072",
@@ -58437,6 +60722,78 @@
   "latitude": 24.919613,
   "longitude": 91.833075,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002392",
+  "slug": "swadhinata-sculpture-faridpur",
+  "district": "Faridpur",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/faridpur/swadhinata-sculpture-faridpur/01-1200.webp",
+    "path_thumb": "places/faridpur/swadhinata-sculpture-faridpur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/swadhinata-sculpture-faridpur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/swadhinata-sculpture-faridpur/01-600.webp",
+    "credit": "মোঃ সাকিবুল হাসান",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29%2C_%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29%2C_%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0.jpg",
+    "alt": "স্বাধীনতা (ভাস্কর্য)"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/faridpur/swadhinata-sculpture-faridpur/02-1200.webp",
+    "path_thumb": "places/faridpur/swadhinata-sculpture-faridpur/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/swadhinata-sculpture-faridpur/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/swadhinata-sculpture-faridpur/02-600.webp",
+    "credit": "Sakib8785",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%9C%E0%A6%9C_%E0%A6%95%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F_%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87_%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%9C%E0%A6%9C_%E0%A6%95%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F_%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87_%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF.jpg",
+    "alt": "স্বাধীনতা (ভাস্কর্য)"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/faridpur/swadhinata-sculpture-faridpur/03-1200.webp",
+    "path_thumb": "places/faridpur/swadhinata-sculpture-faridpur/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/swadhinata-sculpture-faridpur/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/swadhinata-sculpture-faridpur/03-600.webp",
+    "credit": "Sakib8785",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF.jpg",
+    "alt": "স্বাধীনতা (ভাস্কর্য)"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/faridpur/swadhinata-sculpture-faridpur/04-1200.webp",
+    "path_thumb": "places/faridpur/swadhinata-sculpture-faridpur/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/swadhinata-sculpture-faridpur/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/swadhinata-sculpture-faridpur/04-600.webp",
+    "credit": "Sakib8785",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A6%BF%E0%A6%AA%E0%A6%BF%2C_%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0_%28cropped%29.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A6%BF%E0%A6%AA%E0%A6%BF%2C_%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0_%28cropped%29.jpg",
+    "alt": "স্বাধীনতা (ভাস্কর্য)"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/faridpur/swadhinata-sculpture-faridpur/05-1200.webp",
+    "path_thumb": "places/faridpur/swadhinata-sculpture-faridpur/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/swadhinata-sculpture-faridpur/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/faridpur/swadhinata-sculpture-faridpur/05-600.webp",
+    "credit": "Sakib8785",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A6%BF%E0%A6%AA%E0%A6%BF%2C_%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A6%BF%E0%A6%AA%E0%A6%BF%2C_%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0.jpg",
+    "alt": "স্বাধীনতা (ভাস্কর্য)"
+   }
+  ],
+  "latitude": 23.605956,
+  "longitude": 89.842573,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p001193",
@@ -62951,6 +65308,66 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002064",
+  "slug": "uttara-ganabhaban-museum-natore",
+  "district": "Natore",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/natore/uttara-ganabhaban-museum-natore/01-1200.webp",
+    "path_thumb": "places/natore/uttara-ganabhaban-museum-natore/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/uttara-ganabhaban-museum-natore/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/uttara-ganabhaban-museum-natore/01-600.webp",
+    "credit": "ShahadatHossain",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:A_Monkey%2C_Mini_Zoo%2C_Uttara_Ganabhaban.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/A_Monkey%2C_Mini_Zoo%2C_Uttara_Ganabhaban.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/natore/uttara-ganabhaban-museum-natore/02-1200.webp",
+    "path_thumb": "places/natore/uttara-ganabhaban-museum-natore/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/uttara-ganabhaban-museum-natore/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/uttara-ganabhaban-museum-natore/02-600.webp",
+    "credit": "Mzz Tanmay",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Artillery_%28_weapons_%29_of_Uttara_Gonobhaban.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Artillery_%28_weapons_%29_of_Uttara_Gonobhaban.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/natore/uttara-ganabhaban-museum-natore/03-1200.webp",
+    "path_thumb": "places/natore/uttara-ganabhaban-museum-natore/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/uttara-ganabhaban-museum-natore/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/uttara-ganabhaban-museum-natore/03-600.webp",
+    "credit": "Shariful iea",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Beside_the_Building_of_Uttara_Gonobhaban_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Beside_the_Building_of_Uttara_Gonobhaban_03.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/natore/uttara-ganabhaban-museum-natore/04-1200.webp",
+    "path_thumb": "places/natore/uttara-ganabhaban-museum-natore/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/uttara-ganabhaban-museum-natore/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/natore/uttara-ganabhaban-museum-natore/04-600.webp",
+    "credit": "Shariful iea",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Building_of_Uttara_Gonobhaban_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Building_of_Uttara_Gonobhaban_02.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 24.42,
+  "longitude": 88.99111111,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000773",
   "slug": "uttara-gonovobon-natore",
   "district": "Natore",
@@ -63464,6 +65881,90 @@
   ],
   "latitude": 22.504673,
   "longitude": 91.692352,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p001628",
+  "slug": "vikrampuri-buddhist-vihara-munshiganj",
+  "district": "Munshiganj",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/01-1200.webp",
+    "path_thumb": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/01-600.webp",
+    "credit": "অভিজিৎ দাস",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bikrampur_Vihara_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bikrampur_Vihara_2.jpg",
+    "alt": "বিক্রমপুর বিহার"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/02-1200.webp",
+    "path_thumb": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/02-600.webp",
+    "credit": "অভিজিৎ দাস",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bikrampur_Vihara_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Bikrampur_Vihara_1.jpg",
+    "alt": "বিক্রমপুর বিহার"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/03-1200.webp",
+    "path_thumb": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/03-600.webp",
+    "credit": "অভিজিৎ দাস",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bikrampur_Vihara_3.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Bikrampur_Vihara_3.jpg",
+    "alt": "বিক্রমপুর বিহার"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/04-1200.webp",
+    "path_thumb": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/04-600.webp",
+    "credit": "অভিজিৎ দাস",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bikrampur_Vihara_4.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Bikrampur_Vihara_4.jpg",
+    "alt": "বিক্রমপুর বিহার"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/05-1200.webp",
+    "path_thumb": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/05-600.webp",
+    "credit": "অভিজিৎ দাস",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bikrampur_Vihara_5.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bikrampur_Vihara_5.jpg",
+    "alt": "বিক্রমপুর বিহার"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/06-1200.webp",
+    "path_thumb": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/06-600.webp",
+    "credit": "অভিজিৎ দাস",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bricks_of_Bikrampur_Vihara.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bricks_of_Bikrampur_Vihara.jpg",
+    "alt": "বিক্রমপুর বিহার"
+   }
+  ],
+  "latitude": 23.53424,
+  "longitude": 90.489975,
   "coords_source": "rafintours-rtg-api"
  },
  {

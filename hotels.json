@@ -868,6 +868,30 @@
   "coords_source": "rafintours-schema"
  },
  {
+  "entry_id": "h004103",
+  "slug": "courtyard-marriott-hotel-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/chattogram/courtyard-marriott-hotel-chattogram/01-1200.webp",
+    "path_thumb": "hotels/chattogram/courtyard-marriott-hotel-chattogram/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/courtyard-marriott-hotel-chattogram/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/courtyard-marriott-hotel-chattogram/01-600.webp",
+    "credit": "Farhanrakeen332",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Courtyardmarriott.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Courtyardmarriott.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 22.3215757,
+  "longitude": 91.8115452,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "h003367",
   "slug": "crescent-park-dhaka",
   "district": "Dhaka",
@@ -1310,6 +1334,42 @@
   "latitude": 23.6055,
   "longitude": 89.8425,
   "coords_source": "rafintours-schema"
+ },
+ {
+  "entry_id": "h004130",
+  "slug": "gopal-lal-hostel-rangpur",
+  "district": "Rangpur",
+  "division": "Rangpur",
+  "repo": "Royal-Travel-Guide-Photos-Rangpur",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/rangpur/gopal-lal-hostel-rangpur/01-1200.webp",
+    "path_thumb": "hotels/rangpur/gopal-lal-hostel-rangpur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/hotels/rangpur/gopal-lal-hostel-rangpur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/hotels/rangpur/gopal-lal-hostel-rangpur/01-600.webp",
+    "credit": "Masnad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2_%E0%A6%B2%E0%A6%BE%E0%A6%B2_%E0%A6%B9%E0%A6%B2%2C_%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C%2C_%E0%A6%B0%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A5%A4.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2_%E0%A6%B2%E0%A6%BE%E0%A6%B2_%E0%A6%B9%E0%A6%B2%2C_%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C%2C_%E0%A6%B0%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A5%A4.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "hotels/rangpur/gopal-lal-hostel-rangpur/02-1200.webp",
+    "path_thumb": "hotels/rangpur/gopal-lal-hostel-rangpur/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/hotels/rangpur/gopal-lal-hostel-rangpur/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/hotels/rangpur/gopal-lal-hostel-rangpur/02-600.webp",
+    "credit": "Masnad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%BF%E0%A6%8F%E0%A6%B2_%E0%A6%B9%E0%A6%B2%28%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2_%E0%A6%B9%E0%A6%B2%29%2C_%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C%E0%A5%A4.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/%E0%A6%9C%E0%A6%BF%E0%A6%8F%E0%A6%B2_%E0%A6%B9%E0%A6%B2%28%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2_%E0%A6%B9%E0%A6%B2%29%2C_%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C%E0%A5%A4.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 25.7211181,
+  "longitude": 89.251784,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "h001736",
@@ -3749,6 +3809,42 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null
+ },
+ {
+  "entry_id": "h004133",
+  "slug": "mermaid-beach-house-collection-coxs-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/01-1200.webp",
+    "path_thumb": "hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/01-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Mermaid_Beach_House_Collection_%2801%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Mermaid_Beach_House_Collection_%2801%29.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/02-1200.webp",
+    "path_thumb": "hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/02-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Mermaid_Beach_House_Collection_%2802%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mermaid_Beach_House_Collection_%2802%29.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 21.3267631,
+  "longitude": 92.0359922,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "h001745",
