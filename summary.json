@@ -1,7 +1,7 @@
 {
- "last_updated": "2026-12-29",
- "total_photos": 4874,
- "total_entries_covered": 1295,
+ "last_updated": "2026-12-30",
+ "total_photos": 4894,
+ "total_entries_covered": 1302,
  "unique_entries_after_dedupe": 4374,
  "unique_entries_covered_after_dedupe": 817,
  "duplicate_groups_merged": 30,
@@ -132,38 +132,38 @@
    ]
   }
  ],
- "total_entries_in_library_index": 4815,
+ "total_entries_in_library_index": 4819,
  "places": {
-  "entries_with_photos": 1141,
-  "photos": 4449,
-  "total_place_entries": 2401
+  "entries_with_photos": 1147,
+  "photos": 4468,
+  "total_place_entries": 2405
  },
  "hotels": {
-  "entries_with_photos": 154,
-  "photos": 425,
+  "entries_with_photos": 155,
+  "photos": 426,
   "total_hotel_entries": 2414
  },
  "entries_by_photo_count": {
-  "0": 3526,
-  "1": 355,
-  "2": 153,
-  "3": 96,
-  "4": 66,
+  "0": 3523,
+  "1": 357,
+  "2": 154,
+  "3": 98,
+  "4": 67,
   "5": 79,
-  "6": 540
+  "6": 541
  },
  "per_repo": {
   "Royal-Travel-Guide-Photos-Barishal": {
-   "photos": 223,
-   "entries": 66
+   "photos": 228,
+   "entries": 68
   },
   "Royal-Travel-Guide-Photos-Chattogram-Hotel": {
-   "photos": 101,
-   "entries": 36
+   "photos": 102,
+   "entries": 37
   },
   "Royal-Travel-Guide-Photos-Chattogram-Place": {
-   "photos": 1093,
-   "entries": 288
+   "photos": 1105,
+   "entries": 291
   },
   "Royal-Travel-Guide-Photos-Dhaka-Hotel": {
    "photos": 132,
@@ -182,8 +182,8 @@
    "entries": 54
   },
   "Royal-Travel-Guide-Photos-Rajshahi": {
-   "photos": 655,
-   "entries": 160
+   "photos": 657,
+   "entries": 161
   },
   "Royal-Travel-Guide-Photos-Rangpur": {
    "photos": 344,
@@ -194,10 +194,10 @@
    "entries": 91
   }
  },
- "unique_source_photos": 4867,
- "wikimedia_commons_photos": 4874,
- "photos_with_license": 4874,
- "photos_with_author_credit": 4867,
+ "unique_source_photos": 4887,
+ "wikimedia_commons_photos": 4894,
+ "photos_with_license": 4894,
+ "photos_with_author_credit": 4887,
  "duplicates_merged": [
   {
    "canonical": "dusai-resort-spa-moulvibazar",

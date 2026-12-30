@@ -7275,6 +7275,90 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002403",
+  "slug": "beas-kund-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chattogram/beas-kund-chattogram/01-1200.webp",
+    "path_thumb": "places/chattogram/beas-kund-chattogram/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/01-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Beas_Kund_%2801%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Beas_Kund_%2801%29.jpg",
+    "alt": "ব্যাস কুন্ড"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/chattogram/beas-kund-chattogram/02-1200.webp",
+    "path_thumb": "places/chattogram/beas-kund-chattogram/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/02-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Beas_Kund_%2802%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Beas_Kund_%2802%29.jpg",
+    "alt": "ব্যাস কুন্ড"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/chattogram/beas-kund-chattogram/03-1200.webp",
+    "path_thumb": "places/chattogram/beas-kund-chattogram/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/03-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Beas_Kund_%2803%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Beas_Kund_%2803%29.jpg",
+    "alt": "ব্যাস কুন্ড"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/chattogram/beas-kund-chattogram/04-1200.webp",
+    "path_thumb": "places/chattogram/beas-kund-chattogram/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/04-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Beas_Kund_%2804%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Beas_Kund_%2804%29.jpg",
+    "alt": "ব্যাস কুন্ড"
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/chattogram/beas-kund-chattogram/05-1200.webp",
+    "path_thumb": "places/chattogram/beas-kund-chattogram/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/05-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Rangabala_Chowdhury%27s_grave%2C_Beas_Kund_%2801%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Rangabala_Chowdhury%27s_grave%2C_Beas_Kund_%2801%29.jpg",
+    "alt": "ব্যাস কুন্ড"
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/chattogram/beas-kund-chattogram/06-1200.webp",
+    "path_thumb": "places/chattogram/beas-kund-chattogram/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/06-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Unknown_graves%2C_Beas_Kund_%2801%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Unknown_graves%2C_Beas_Kund_%2801%29.jpg",
+    "alt": "ব্যাস কুন্ড"
+   }
+  ],
+  "latitude": 22.6259991,
+  "longitude": 91.6696791,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000118",
   "slug": "beauty-boarding-dhaka",
   "district": "Dhaka",
@@ -35876,6 +35960,54 @@
   "coords_source": null
  },
  {
+  "entry_id": "p000438",
+  "slug": "lohagarh-moth-chandpur",
+  "district": "Chandpur",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chandpur/lohagarh-moth-chandpur/01-1200.webp",
+    "path_thumb": "places/chandpur/lohagarh-moth-chandpur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/01-600.webp",
+    "credit": "User:Mehdi Hassan Rana",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Historical_Tomb_%40_Lohagore%2C_Faridgonj%2C_Chandpur%2C_Bangladesh_2013-12-29_17-38.jpg",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Historical_Tomb_%40_Lohagore%2C_Faridgonj%2C_Chandpur%2C_Bangladesh_2013-12-29_17-38.jpg",
+    "alt": "লোহাগড়া মঠ"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/chandpur/lohagarh-moth-chandpur/02-1200.webp",
+    "path_thumb": "places/chandpur/lohagarh-moth-chandpur/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/02-600.webp",
+    "credit": "User:Mehdi Hassan Rana",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Historical_Tomb_%40_Lohagore%2C_Faridgonj%2C_Chandpur%2C_Bangladesh_2013-12-29_17-39.jpg",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Historical_Tomb_%40_Lohagore%2C_Faridgonj%2C_Chandpur%2C_Bangladesh_2013-12-29_17-39.jpg",
+    "alt": "লোহাগড়া মঠ"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/chandpur/lohagarh-moth-chandpur/03-1200.webp",
+    "path_thumb": "places/chandpur/lohagarh-moth-chandpur/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/03-600.webp",
+    "credit": "Hamim Ebne Alam",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Lohagorh_Temple.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Lohagorh_Temple.jpg",
+    "alt": "লোহাগড়া মঠ"
+   }
+  ],
+  "latitude": 23.182634,
+  "longitude": 90.724002,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p000442",
   "slug": "loknath-bramhachari-ashram",
   "district": "Narayanganj",
@@ -45431,6 +45563,66 @@
   "coords_source": "wikidata"
  },
  {
+  "entry_id": "p000559",
+  "slug": "oxford-mission-epiphany-church-barishal",
+  "district": "Barishal",
+  "division": "Barishal",
+  "repo": "Royal-Travel-Guide-Photos-Barishal",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/barishal/oxford-mission-epiphany-church-barishal/01-1200.webp",
+    "path_thumb": "places/barishal/oxford-mission-epiphany-church-barishal/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/oxford-mission-epiphany-church-barishal/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/oxford-mission-epiphany-church-barishal/01-600.webp",
+    "credit": "Shazrina Mariam Karobi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:A_clear_view_of_oxford_mission.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/A_clear_view_of_oxford_mission.jpg",
+    "alt": "অক্সফোর্ড মিশন এপিফানি গির্জা বরিশাল"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/barishal/oxford-mission-epiphany-church-barishal/02-1200.webp",
+    "path_thumb": "places/barishal/oxford-mission-epiphany-church-barishal/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/oxford-mission-epiphany-church-barishal/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/oxford-mission-epiphany-church-barishal/02-600.webp",
+    "credit": "Shazrina Mariam Karobi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:A_side_view_of_Oxford_Mission_Church.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/A_side_view_of_Oxford_Mission_Church.jpg",
+    "alt": "অক্সফোর্ড মিশন এপিফানি গির্জা বরিশাল"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/barishal/oxford-mission-epiphany-church-barishal/03-1200.webp",
+    "path_thumb": "places/barishal/oxford-mission-epiphany-church-barishal/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/oxford-mission-epiphany-church-barishal/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/oxford-mission-epiphany-church-barishal/03-600.webp",
+    "credit": "Shazrina Mariam Karobi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:A_stormy_picture_of_oxford_mission_church.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/A_stormy_picture_of_oxford_mission_church.jpg",
+    "alt": "অক্সফোর্ড মিশন এপিফানি গির্জা বরিশাল"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/barishal/oxford-mission-epiphany-church-barishal/04-1200.webp",
+    "path_thumb": "places/barishal/oxford-mission-epiphany-church-barishal/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/oxford-mission-epiphany-church-barishal/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/oxford-mission-epiphany-church-barishal/04-600.webp",
+    "credit": "Shazrina Mariam Karobi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:A_view_of_oxford_Mission_church%2CBarishal.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/A_view_of_oxford_Mission_church%2CBarishal.jpg",
+    "alt": "অক্সফোর্ড মিশন এপিফানি গির্জা বরিশাল"
+   }
+  ],
+  "latitude": 22.705,
+  "longitude": 90.365,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p002202",
   "slug": "oxygen-square-chattogram",
   "district": "Chattogram",
@@ -54440,6 +54632,30 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p001425",
+  "slug": "shadhinota-park-barishal",
+  "district": "Barishal",
+  "division": "Barishal",
+  "repo": "Royal-Travel-Guide-Photos-Barishal",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/barishal/shadhinota-park-barishal/01-1200.webp",
+    "path_thumb": "places/barishal/shadhinota-park-barishal/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/shadhinota-park-barishal/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/shadhinota-park-barishal/01-600.webp",
+    "credit": "Syfur007",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Swadhinata_Park_Lake.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Swadhinata_Park_Lake.jpg",
+    "alt": "স্বাধীনতা পার্ক"
+   }
+  ],
+  "latitude": 22.688693,
+  "longitude": 90.356309,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p001940",
   "slug": "shah-agricultural-information-library-and-museum",
   "district": "Naogaon",
@@ -57933,6 +58149,42 @@
   "latitude": 22.712501,
   "longitude": 92.248622,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002406",
+  "slug": "shyam-sarovar-rajshahi",
+  "district": "Rajshahi",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/rajshahi/shyam-sarovar-rajshahi/01-1200.webp",
+    "path_thumb": "places/rajshahi/shyam-sarovar-rajshahi/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/shyam-sarovar-rajshahi/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/shyam-sarovar-rajshahi/01-600.webp",
+    "credit": "Gangulybiswarup",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Fishing_At_The_Shyam_Sarovar_-_Puthia_Rajbari_Complex_-_Rajshahi_2026-11-01_08983.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Fishing_At_The_Shyam_Sarovar_-_Puthia_Rajbari_Complex_-_Rajshahi_2026-11-01_08983.jpg",
+    "alt": "শ্যাম সরোবর"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/rajshahi/shyam-sarovar-rajshahi/02-1200.webp",
+    "path_thumb": "places/rajshahi/shyam-sarovar-rajshahi/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/shyam-sarovar-rajshahi/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/shyam-sarovar-rajshahi/02-600.webp",
+    "credit": "Gangulybiswarup",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Fishing_At_The_Shyam_Sarovar_-_Puthia_Rajbari_Complex_-_Rajshahi_2026-11-01_08977.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Fishing_At_The_Shyam_Sarovar_-_Puthia_Rajbari_Complex_-_Rajshahi_2026-11-01_08977.jpg",
+    "alt": "শ্যাম সরোবর"
+   }
+  ],
+  "latitude": 24.3627607,
+  "longitude": 88.8338533,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p001723",
@@ -65966,6 +66218,54 @@
   "latitude": 23.53424,
   "longitude": 90.489975,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002405",
+  "slug": "vimutti-vipassana-meditation-centre-coxs-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/01-1200.webp",
+    "path_thumb": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/01-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Statues_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132114%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Statues_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132114%29.jpg",
+    "alt": "বিমুক্তি বিদর্শন ভাবনা কেন্দ্র"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/02-1200.webp",
+    "path_thumb": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/02-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132132%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Statue_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132132%29.jpg",
+    "alt": "বিমুক্তি বিদর্শন ভাবনা কেন্দ্র"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/03-1200.webp",
+    "path_thumb": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/03-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132148%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Statue_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132148%29.jpg",
+    "alt": "বিমুক্তি বিদর্শন ভাবনা কেন্দ্র"
+   }
+  ],
+  "latitude": 21.447895,
+  "longitude": 92.095176,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p001395",

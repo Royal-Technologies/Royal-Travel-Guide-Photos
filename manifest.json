@@ -1260,7 +1260,7 @@
   "slug": "courtyard-marriott-hotel-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
   "path_large": "hotels/chattogram/courtyard-marriott-hotel-chattogram/01-1200.webp",
   "path_thumb": "hotels/chattogram/courtyard-marriott-hotel-chattogram/01-600.webp",
@@ -1272,8 +1272,8 @@
   "credit": "Farhanrakeen332",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Courtyardmarriott.jpg",
   "alt_bn": "",
-  "width": 734,
-  "height": 1200
+  "width": "734",
+  "height": "1200"
  },
  {
   "entry_id": "h001840",
@@ -1428,6 +1428,28 @@
   "alt_bn": "",
   "width": "1200",
   "height": "798"
+ },
+ {
+  "entry_id": "h004104",
+  "wp_id": "",
+  "type": "hotels",
+  "slug": "hotel-saintmartin-ltd-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "path_large": "hotels/chattogram/hotel-saintmartin-ltd-chattogram/01-1200.webp",
+  "path_thumb": "hotels/chattogram/hotel-saintmartin-ltd-chattogram/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/hotel-saintmartin-ltd-chattogram/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/hotel-saintmartin-ltd-chattogram/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Hotel_Saintmartin_%2801%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_Saintmartin_%2801%29.jpg",
+  "alt_bn": "",
+  "width": 1200,
+  "height": 798
  },
  {
   "entry_id": "h001838",
@@ -1964,7 +1986,7 @@
   "slug": "mermaid-beach-house-collection-coxs-bazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
   "path_large": "hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/01-1200.webp",
   "path_thumb": "hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/01-600.webp",
@@ -1976,8 +1998,8 @@
   "credit": "Moheen Reeyad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Mermaid_Beach_House_Collection_%2801%29.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 679
+  "width": "1200",
+  "height": "679"
  },
  {
   "entry_id": "h004133",
@@ -1986,7 +2008,7 @@
   "slug": "mermaid-beach-house-collection-coxs-bazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
   "path_large": "hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/02-1200.webp",
   "path_thumb": "hotels/cox-s-bazar/mermaid-beach-house-collection-coxs-bazar/02-600.webp",
@@ -1998,8 +2020,8 @@
   "credit": "Moheen Reeyad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Mermaid_Beach_House_Collection_%2802%29.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 679
+  "width": "1200",
+  "height": "679"
  },
  {
   "entry_id": "h001745",
@@ -8564,7 +8586,7 @@
   "slug": "gopal-lal-hostel-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "hotels/rangpur/gopal-lal-hostel-rangpur/01-1200.webp",
   "path_thumb": "hotels/rangpur/gopal-lal-hostel-rangpur/01-600.webp",
@@ -8576,8 +8598,8 @@
   "credit": "Masnad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2_%E0%A6%B2%E0%A6%BE%E0%A6%B2_%E0%A6%B9%E0%A6%B2%2C_%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C%2C_%E0%A6%B0%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A5%A4.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "h004130",
@@ -8586,7 +8608,7 @@
   "slug": "gopal-lal-hostel-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "hotels/rangpur/gopal-lal-hostel-rangpur/02-1200.webp",
   "path_thumb": "hotels/rangpur/gopal-lal-hostel-rangpur/02-600.webp",
@@ -8598,8 +8620,8 @@
   "credit": "Masnad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%BF%E0%A6%8F%E0%A6%B2_%E0%A6%B9%E0%A6%B2%28%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2_%E0%A6%B9%E0%A6%B2%29%2C_%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C%E0%A5%A4.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "h002626",
@@ -15643,12 +15665,12 @@
  },
  {
   "entry_id": "p000793",
-  "wp_id": 1332,
+  "wp_id": "1332",
   "type": "places",
   "slug": "sonarchar-wildlife-sanctuary",
   "district": "Barguna",
   "division": "Barishal",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Barishal",
   "path_large": "places/barguna/sonarchar-wildlife-sanctuary/01-1200.webp",
   "path_thumb": "places/barguna/sonarchar-wildlife-sanctuary/01-600.webp",
@@ -15660,17 +15682,17 @@
   "credit": "Rokib p",
   "credit_url": "https://commons.wikimedia.org/wiki/File:MG_0679_%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%9A%E0%A6%B0.jpg",
   "alt_bn": "সোনারচর অভয়ারণ্য",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p000793",
-  "wp_id": 1332,
+  "wp_id": "1332",
   "type": "places",
   "slug": "sonarchar-wildlife-sanctuary",
   "district": "Barguna",
   "division": "Barishal",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Barishal",
   "path_large": "places/barguna/sonarchar-wildlife-sanctuary/02-1200.webp",
   "path_thumb": "places/barguna/sonarchar-wildlife-sanctuary/02-600.webp",
@@ -15682,8 +15704,8 @@
   "credit": "Ashif Anam Siddique",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Natural_Beauty_of_Sonarchar_with_few_human_interference.jpg",
   "alt_bn": "সোনারচর অভয়ারণ্য",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p000742",
@@ -17380,6 +17402,94 @@
   "height": "900"
  },
  {
+  "entry_id": "p000559",
+  "wp_id": 1079,
+  "type": "places",
+  "slug": "oxford-mission-epiphany-church-barishal",
+  "district": "Barishal",
+  "division": "Barishal",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Barishal",
+  "path_large": "places/barishal/oxford-mission-epiphany-church-barishal/01-1200.webp",
+  "path_thumb": "places/barishal/oxford-mission-epiphany-church-barishal/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/oxford-mission-epiphany-church-barishal/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/oxford-mission-epiphany-church-barishal/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/A_clear_view_of_oxford_mission.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Shazrina Mariam Karobi",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:A_clear_view_of_oxford_mission.jpg",
+  "alt_bn": "অক্সফোর্ড মিশন এপিফানি গির্জা বরিশাল",
+  "width": 1200,
+  "height": 900
+ },
+ {
+  "entry_id": "p000559",
+  "wp_id": 1079,
+  "type": "places",
+  "slug": "oxford-mission-epiphany-church-barishal",
+  "district": "Barishal",
+  "division": "Barishal",
+  "image_no": 2,
+  "repo": "Royal-Travel-Guide-Photos-Barishal",
+  "path_large": "places/barishal/oxford-mission-epiphany-church-barishal/02-1200.webp",
+  "path_thumb": "places/barishal/oxford-mission-epiphany-church-barishal/02-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/oxford-mission-epiphany-church-barishal/02-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/oxford-mission-epiphany-church-barishal/02-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/A_side_view_of_Oxford_Mission_Church.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Shazrina Mariam Karobi",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:A_side_view_of_Oxford_Mission_Church.jpg",
+  "alt_bn": "অক্সফোর্ড মিশন এপিফানি গির্জা বরিশাল",
+  "width": 1200,
+  "height": 900
+ },
+ {
+  "entry_id": "p000559",
+  "wp_id": 1079,
+  "type": "places",
+  "slug": "oxford-mission-epiphany-church-barishal",
+  "district": "Barishal",
+  "division": "Barishal",
+  "image_no": 3,
+  "repo": "Royal-Travel-Guide-Photos-Barishal",
+  "path_large": "places/barishal/oxford-mission-epiphany-church-barishal/03-1200.webp",
+  "path_thumb": "places/barishal/oxford-mission-epiphany-church-barishal/03-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/oxford-mission-epiphany-church-barishal/03-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/oxford-mission-epiphany-church-barishal/03-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/A_stormy_picture_of_oxford_mission_church.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Shazrina Mariam Karobi",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:A_stormy_picture_of_oxford_mission_church.jpg",
+  "alt_bn": "অক্সফোর্ড মিশন এপিফানি গির্জা বরিশাল",
+  "width": 1021,
+  "height": 1200
+ },
+ {
+  "entry_id": "p000559",
+  "wp_id": 1079,
+  "type": "places",
+  "slug": "oxford-mission-epiphany-church-barishal",
+  "district": "Barishal",
+  "division": "Barishal",
+  "image_no": 4,
+  "repo": "Royal-Travel-Guide-Photos-Barishal",
+  "path_large": "places/barishal/oxford-mission-epiphany-church-barishal/04-1200.webp",
+  "path_thumb": "places/barishal/oxford-mission-epiphany-church-barishal/04-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/oxford-mission-epiphany-church-barishal/04-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/oxford-mission-epiphany-church-barishal/04-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/A_view_of_oxford_Mission_church%2CBarishal.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Shazrina Mariam Karobi",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:A_view_of_oxford_Mission_church%2CBarishal.jpg",
+  "alt_bn": "অক্সফোর্ড মিশন এপিফানি গির্জা বরিশাল",
+  "width": 1200,
+  "height": 900
+ },
+ {
   "entry_id": "p001747",
   "wp_id": "",
   "type": "places",
@@ -17642,6 +17752,28 @@
   "alt_bn": "কসবা মসজিদ",
   "width": "1200",
   "height": "900"
+ },
+ {
+  "entry_id": "p001425",
+  "wp_id": 5567,
+  "type": "places",
+  "slug": "shadhinota-park-barishal",
+  "district": "Barishal",
+  "division": "Barishal",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Barishal",
+  "path_large": "places/barishal/shadhinota-park-barishal/01-1200.webp",
+  "path_thumb": "places/barishal/shadhinota-park-barishal/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/shadhinota-park-barishal/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal@main/places/barishal/shadhinota-park-barishal/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Swadhinata_Park_Lake.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Syfur007",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Swadhinata_Park_Lake.jpg",
+  "alt_bn": "স্বাধীনতা পার্ক",
+  "width": 1200,
+  "height": 898
  },
  {
   "entry_id": "p002071",
@@ -21626,6 +21758,72 @@
   "height": "900"
  },
  {
+  "entry_id": "p000438",
+  "wp_id": 945,
+  "type": "places",
+  "slug": "lohagarh-moth-chandpur",
+  "district": "Chandpur",
+  "division": "Chattogram",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chandpur/lohagarh-moth-chandpur/01-1200.webp",
+  "path_thumb": "places/chandpur/lohagarh-moth-chandpur/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Historical_Tomb_%40_Lohagore%2C_Faridgonj%2C_Chandpur%2C_Bangladesh_2013-12-29_17-38.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 3.0",
+  "credit": "User:Mehdi Hassan Rana",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Historical_Tomb_%40_Lohagore%2C_Faridgonj%2C_Chandpur%2C_Bangladesh_2013-12-29_17-38.jpg",
+  "alt_bn": "লোহাগড়া মঠ",
+  "width": 1200,
+  "height": 675
+ },
+ {
+  "entry_id": "p000438",
+  "wp_id": 945,
+  "type": "places",
+  "slug": "lohagarh-moth-chandpur",
+  "district": "Chandpur",
+  "division": "Chattogram",
+  "image_no": 2,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chandpur/lohagarh-moth-chandpur/02-1200.webp",
+  "path_thumb": "places/chandpur/lohagarh-moth-chandpur/02-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/02-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/02-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Historical_Tomb_%40_Lohagore%2C_Faridgonj%2C_Chandpur%2C_Bangladesh_2013-12-29_17-39.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 3.0",
+  "credit": "User:Mehdi Hassan Rana",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Historical_Tomb_%40_Lohagore%2C_Faridgonj%2C_Chandpur%2C_Bangladesh_2013-12-29_17-39.jpg",
+  "alt_bn": "লোহাগড়া মঠ",
+  "width": 675,
+  "height": 1200
+ },
+ {
+  "entry_id": "p000438",
+  "wp_id": 945,
+  "type": "places",
+  "slug": "lohagarh-moth-chandpur",
+  "district": "Chandpur",
+  "division": "Chattogram",
+  "image_no": 3,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chandpur/lohagarh-moth-chandpur/03-1200.webp",
+  "path_thumb": "places/chandpur/lohagarh-moth-chandpur/03-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/03-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chandpur/lohagarh-moth-chandpur/03-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Lohagorh_Temple.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Hamim Ebne Alam",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Lohagorh_Temple.jpg",
+  "alt_bn": "লোহাগড়া মঠ",
+  "width": 1200,
+  "height": 998
+ },
+ {
   "entry_id": "p000493",
   "wp_id": "1005",
   "type": "places",
@@ -22644,7 +22842,7 @@
   "slug": "kansat-zamindar-bari-chapai-nawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/01-1200.webp",
   "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/01-600.webp",
@@ -22656,8 +22854,8 @@
   "credit": "Porag61",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_PRG_8320.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 801
+  "width": "1200",
+  "height": "801"
  },
  {
   "entry_id": "p002034",
@@ -22666,7 +22864,7 @@
   "slug": "kansat-zamindar-bari-chapai-nawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/02-1200.webp",
   "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/02-600.webp",
@@ -22678,8 +22876,8 @@
   "credit": "Nahid.rajbd",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_01.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 694
+  "width": "1200",
+  "height": "694"
  },
  {
   "entry_id": "p002034",
@@ -22688,7 +22886,7 @@
   "slug": "kansat-zamindar-bari-chapai-nawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/03-1200.webp",
   "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/03-600.webp",
@@ -22700,8 +22898,8 @@
   "credit": "Nahid.rajbd",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_02.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 744
+  "width": "1200",
+  "height": "744"
  },
  {
   "entry_id": "p002034",
@@ -22710,7 +22908,7 @@
   "slug": "kansat-zamindar-bari-chapai-nawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/04-1200.webp",
   "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/04-600.webp",
@@ -22722,8 +22920,8 @@
   "credit": "NahidHossain",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_03.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 1011
+  "width": "1200",
+  "height": "1011"
  },
  {
   "entry_id": "p002034",
@@ -22732,7 +22930,7 @@
   "slug": "kansat-zamindar-bari-chapai-nawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/05-1200.webp",
   "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/05-600.webp",
@@ -22744,8 +22942,8 @@
   "credit": "Nahid.rajbd",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_04.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 631
+  "width": "1200",
+  "height": "631"
  },
  {
   "entry_id": "p002034",
@@ -22754,7 +22952,7 @@
   "slug": "kansat-zamindar-bari-chapai-nawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/06-1200.webp",
   "path_thumb": "places/chapai-nawabganj/kansat-zamindar-bari-chapai-nawabganj/06-600.webp",
@@ -22766,8 +22964,8 @@
   "credit": "Nahid.rajbd",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Kansat_Palace_05.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 710
+  "width": "1200",
+  "height": "710"
  },
  {
   "entry_id": "p001772",
@@ -22903,12 +23101,12 @@
  },
  {
   "entry_id": "p000395",
-  "wp_id": 899,
+  "wp_id": "899",
   "type": "places",
   "slug": "khoniadighi-mosque-chapainawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/01-1200.webp",
   "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/01-600.webp",
@@ -22920,17 +23118,17 @@
   "credit": "Tawkir.ahmad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:A_corner_view_of_Khania_Dighi_Mosque.jpg",
   "alt_bn": "খনিয়াদিঘি মসজিদ",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p000395",
-  "wp_id": 899,
+  "wp_id": "899",
   "type": "places",
   "slug": "khoniadighi-mosque-chapainawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/02-1200.webp",
   "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/02-600.webp",
@@ -22942,17 +23140,17 @@
   "credit": "Tosikul bd",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chamachika_Mosjid_%281%29.jpg",
   "alt_bn": "খনিয়াদিঘি মসজিদ",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000395",
-  "wp_id": 899,
+  "wp_id": "899",
   "type": "places",
   "slug": "khoniadighi-mosque-chapainawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/03-1200.webp",
   "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/03-600.webp",
@@ -22964,17 +23162,17 @@
   "credit": "Kazi Rashed Abdallah",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chapai_KhaniaDighiMosque_03Jun16_MG_4933.jpg",
   "alt_bn": "খনিয়াদিঘি মসজিদ",
-  "width": 1200,
-  "height": 801
+  "width": "1200",
+  "height": "801"
  },
  {
   "entry_id": "p000395",
-  "wp_id": 899,
+  "wp_id": "899",
   "type": "places",
   "slug": "khoniadighi-mosque-chapainawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/04-1200.webp",
   "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/04-600.webp",
@@ -22986,17 +23184,17 @@
   "credit": "Kazi Rashed Abdallah",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chapai_KhaniaDighiMosque_03Jun16_MG_4934.jpg",
   "alt_bn": "খনিয়াদিঘি মসজিদ",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p000395",
-  "wp_id": 899,
+  "wp_id": "899",
   "type": "places",
   "slug": "khoniadighi-mosque-chapainawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/05-1200.webp",
   "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/05-600.webp",
@@ -23008,17 +23206,17 @@
   "credit": "Kazi Rashed Abdallah",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chapai_KhaniaDighiMosque_03Jun16_MG_4937.jpg",
   "alt_bn": "খনিয়াদিঘি মসজিদ",
-  "width": 800,
-  "height": 1200
+  "width": "800",
+  "height": "1200"
  },
  {
   "entry_id": "p000395",
-  "wp_id": 899,
+  "wp_id": "899",
   "type": "places",
   "slug": "khoniadighi-mosque-chapainawabganj",
   "district": "Chapai Nawabganj",
   "division": "Rajshahi",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/06-1200.webp",
   "path_thumb": "places/chapai-nawabganj/khoniadighi-mosque-chapainawabganj/06-600.webp",
@@ -23030,8 +23228,8 @@
   "credit": "Kazi Rashed Abdallah",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chapai_KhaniaDighiMosque_03Jun16_MG_4940.jpg",
   "alt_bn": "খনিয়াদিঘি মসজিদ",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p002370",
@@ -24792,6 +24990,138 @@
   "alt_bn": "বাটালি হিল",
   "width": "1200",
   "height": "900"
+ },
+ {
+  "entry_id": "p002403",
+  "wp_id": "",
+  "type": "places",
+  "slug": "beas-kund-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chattogram/beas-kund-chattogram/01-1200.webp",
+  "path_thumb": "places/chattogram/beas-kund-chattogram/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Beas_Kund_%2801%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Beas_Kund_%2801%29.jpg",
+  "alt_bn": "ব্যাস কুন্ড",
+  "width": 1200,
+  "height": 798
+ },
+ {
+  "entry_id": "p002403",
+  "wp_id": "",
+  "type": "places",
+  "slug": "beas-kund-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "image_no": 2,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chattogram/beas-kund-chattogram/02-1200.webp",
+  "path_thumb": "places/chattogram/beas-kund-chattogram/02-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/02-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/02-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Beas_Kund_%2802%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Beas_Kund_%2802%29.jpg",
+  "alt_bn": "ব্যাস কুন্ড",
+  "width": 1200,
+  "height": 798
+ },
+ {
+  "entry_id": "p002403",
+  "wp_id": "",
+  "type": "places",
+  "slug": "beas-kund-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "image_no": 3,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chattogram/beas-kund-chattogram/03-1200.webp",
+  "path_thumb": "places/chattogram/beas-kund-chattogram/03-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/03-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/03-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Beas_Kund_%2803%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Beas_Kund_%2803%29.jpg",
+  "alt_bn": "ব্যাস কুন্ড",
+  "width": 1200,
+  "height": 679
+ },
+ {
+  "entry_id": "p002403",
+  "wp_id": "",
+  "type": "places",
+  "slug": "beas-kund-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "image_no": 4,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chattogram/beas-kund-chattogram/04-1200.webp",
+  "path_thumb": "places/chattogram/beas-kund-chattogram/04-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/04-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/04-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Beas_Kund_%2804%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Beas_Kund_%2804%29.jpg",
+  "alt_bn": "ব্যাস কুন্ড",
+  "width": 1200,
+  "height": 679
+ },
+ {
+  "entry_id": "p002403",
+  "wp_id": "",
+  "type": "places",
+  "slug": "beas-kund-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "image_no": 5,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chattogram/beas-kund-chattogram/05-1200.webp",
+  "path_thumb": "places/chattogram/beas-kund-chattogram/05-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/05-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/05-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Rangabala_Chowdhury%27s_grave%2C_Beas_Kund_%2801%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Rangabala_Chowdhury%27s_grave%2C_Beas_Kund_%2801%29.jpg",
+  "alt_bn": "ব্যাস কুন্ড",
+  "width": 1200,
+  "height": 798
+ },
+ {
+  "entry_id": "p002403",
+  "wp_id": "",
+  "type": "places",
+  "slug": "beas-kund-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "image_no": 6,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/chattogram/beas-kund-chattogram/06-1200.webp",
+  "path_thumb": "places/chattogram/beas-kund-chattogram/06-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/06-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/beas-kund-chattogram/06-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Unknown_graves%2C_Beas_Kund_%2801%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Unknown_graves%2C_Beas_Kund_%2801%29.jpg",
+  "alt_bn": "ব্যাস কুন্ড",
+  "width": 1200,
+  "height": 798
  },
  {
   "entry_id": "p000127",
@@ -27836,7 +28166,7 @@
   "slug": "fisheries-museum-cvasu-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/fisheries-museum-cvasu-chattogram/01-1200.webp",
   "path_thumb": "places/chattogram/fisheries-museum-cvasu-chattogram/01-600.webp",
@@ -27848,8 +28178,8 @@
   "credit": "Rafi Bin Tofa",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Fisheries_Museum_%28cropped%29.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 1133
+  "width": "1200",
+  "height": "1133"
  },
  {
   "entry_id": "p001780",
@@ -30212,7 +30542,7 @@
   "slug": "our-lady-of-the-holy-rosary-cathedral-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/our-lady-of-the-holy-rosary-cathedral-chattogram/01-1200.webp",
   "path_thumb": "places/chattogram/our-lady-of-the-holy-rosary-cathedral-chattogram/01-600.webp",
@@ -30224,8 +30554,8 @@
   "credit": "Bazaan",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Patharghatta_Catholic_Church_Chittagong.JPG",
   "alt_bn": "আওয়ার লেডি অব দ্য হলি রোজারি ক্যাথেড্রাল",
-  "width": 800,
-  "height": 1000
+  "width": "800",
+  "height": "1000"
  },
  {
   "entry_id": "p002087",
@@ -30234,7 +30564,7 @@
   "slug": "our-lady-of-the-holy-rosary-cathedral-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/our-lady-of-the-holy-rosary-cathedral-chattogram/02-1200.webp",
   "path_thumb": "places/chattogram/our-lady-of-the-holy-rosary-cathedral-chattogram/02-600.webp",
@@ -30246,8 +30576,8 @@
   "credit": "Krypto20",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chittagong_portuguese_church.JPG",
   "alt_bn": "আওয়ার লেডি অব দ্য হলি রোজারি ক্যাথেড্রাল",
-  "width": 1000,
-  "height": 800
+  "width": "1000",
+  "height": "800"
  },
  {
   "entry_id": "p002202",
@@ -30256,7 +30586,7 @@
   "slug": "oxygen-square-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/oxygen-square-chattogram/01-1200.webp",
   "path_thumb": "places/chattogram/oxygen-square-chattogram/01-600.webp",
@@ -30268,8 +30598,8 @@
   "credit": "চিত্রকথক",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Oxygen_Circle.jpg",
   "alt_bn": "অক্সিজেন মোড়",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000577",
@@ -31686,7 +32016,7 @@
   "slug": "sreepur-bura-mosque-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/sreepur-bura-mosque-chattogram/01-1200.webp",
   "path_thumb": "places/chattogram/sreepur-bura-mosque-chattogram/01-600.webp",
@@ -31698,8 +32028,8 @@
   "credit": "MustafaKamal",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Shreepur_Bura_Masjid.jpg",
   "alt_bn": "শ্রীপুর বুড়া মসজিদ",
-  "width": 480,
-  "height": 391
+  "width": "480",
+  "height": "391"
  },
  {
   "entry_id": "p002208",
@@ -31708,7 +32038,7 @@
   "slug": "sri-sri-sita-tample-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/sri-sri-sita-tample-chattogram/01-1200.webp",
   "path_thumb": "places/chattogram/sri-sri-sita-tample-chattogram/01-600.webp",
@@ -31720,8 +32050,8 @@
   "credit": "Moheen Reeyad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Sita_Temple_%2801%29.jpg",
   "alt_bn": "শ্রী শ্রী সীতা মন্দির",
-  "width": 1200,
-  "height": 798
+  "width": "1200",
+  "height": "798"
  },
  {
   "entry_id": "p002208",
@@ -31730,7 +32060,7 @@
   "slug": "sri-sri-sita-tample-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/sri-sri-sita-tample-chattogram/02-1200.webp",
   "path_thumb": "places/chattogram/sri-sri-sita-tample-chattogram/02-600.webp",
@@ -31742,8 +32072,8 @@
   "credit": "Moheen Reeyad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Inside%2C_Sri_Sri_Sita_Temple_%2801%29.jpg",
   "alt_bn": "শ্রী শ্রী সীতা মন্দির",
-  "width": 1200,
-  "height": 798
+  "width": "1200",
+  "height": "798"
  },
  {
   "entry_id": "p002208",
@@ -31752,7 +32082,7 @@
   "slug": "sri-sri-sita-tample-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/sri-sri-sita-tample-chattogram/03-1200.webp",
   "path_thumb": "places/chattogram/sri-sri-sita-tample-chattogram/03-600.webp",
@@ -31764,8 +32094,8 @@
   "credit": "Moheen Reeyad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Nameplate%2C_Sri_Sri_Sita_Temple_%2801%29.jpg",
   "alt_bn": "শ্রী শ্রী সীতা মন্দির",
-  "width": 1200,
-  "height": 798
+  "width": "1200",
+  "height": "798"
  },
  {
   "entry_id": "p002208",
@@ -31774,7 +32104,7 @@
   "slug": "sri-sri-sita-tample-chattogram",
   "district": "Chattogram",
   "division": "Chattogram",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/chattogram/sri-sri-sita-tample-chattogram/04-1200.webp",
   "path_thumb": "places/chattogram/sri-sri-sita-tample-chattogram/04-600.webp",
@@ -31786,8 +32116,8 @@
   "credit": "Moheen Reeyad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Sita_Temple_%2802%29.jpg",
   "alt_bn": "শ্রী শ্রী সীতা মন্দির",
-  "width": 1200,
-  "height": 670
+  "width": "1200",
+  "height": "670"
  },
  {
   "entry_id": "p000725",
@@ -35492,7 +35822,7 @@
   "slug": "ramkot-tirthadham-coxs-bazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/01-1200.webp",
   "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/01-600.webp",
@@ -35504,8 +35834,8 @@
   "credit": "Archaeologist Mahbub",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%97%E0%A7%8E%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%A4%E0%A6%BF-%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%A4%E0%A6%BF_%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0.jpg",
   "alt_bn": "রামকোট তীর্থধাম",
-  "width": 675,
-  "height": 1200
+  "width": "675",
+  "height": "1200"
  },
  {
   "entry_id": "p002095",
@@ -35514,7 +35844,7 @@
   "slug": "ramkot-tirthadham-coxs-bazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/02-1200.webp",
   "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/02-600.webp",
@@ -35526,8 +35856,8 @@
   "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ramkot_Tirthdham_%281%29.jpg",
   "alt_bn": "রামকোট তীর্থধাম",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002095",
@@ -35536,7 +35866,7 @@
   "slug": "ramkot-tirthadham-coxs-bazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/03-1200.webp",
   "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/03-600.webp",
@@ -35548,8 +35878,8 @@
   "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ramkot_Tirthdham_%2810%29.jpg",
   "alt_bn": "রামকোট তীর্থধাম",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002095",
@@ -35558,7 +35888,7 @@
   "slug": "ramkot-tirthadham-coxs-bazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/04-1200.webp",
   "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/04-600.webp",
@@ -35570,8 +35900,8 @@
   "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ramkot_Tirthdham_%2811%29.jpg",
   "alt_bn": "রামকোট তীর্থধাম",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002095",
@@ -35580,7 +35910,7 @@
   "slug": "ramkot-tirthadham-coxs-bazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/05-1200.webp",
   "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/05-600.webp",
@@ -35592,8 +35922,8 @@
   "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ramkot_Tirthdham_%2812%29.jpg",
   "alt_bn": "রামকোট তীর্থধাম",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002095",
@@ -35602,7 +35932,7 @@
   "slug": "ramkot-tirthadham-coxs-bazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/06-1200.webp",
   "path_thumb": "places/cox-s-bazar/ramkot-tirthadham-coxs-bazar/06-600.webp",
@@ -35614,8 +35944,8 @@
   "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ramkot_Tirthdham_%2813%29.jpg",
   "alt_bn": "রামকোট তীর্থধাম",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p001163",
@@ -35883,12 +36213,12 @@
  },
  {
   "entry_id": "p000680",
-  "wp_id": 1209,
+  "wp_id": "1209",
   "type": "places",
   "slug": "shapuree-island-coxsbazar",
   "district": "Cox's Bazar",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cox-s-bazar/shapuree-island-coxsbazar/01-1200.webp",
   "path_thumb": "places/cox-s-bazar/shapuree-island-coxsbazar/01-600.webp",
@@ -35900,8 +36230,8 @@
   "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Golar_chor%2C_Shapuree_Island_01.jpg",
   "alt_bn": "শাহপরীর দ্বীপ",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000705",
@@ -36454,6 +36784,72 @@
   "height": "900"
  },
  {
+  "entry_id": "p002405",
+  "wp_id": "",
+  "type": "places",
+  "slug": "vimutti-vipassana-meditation-centre-coxs-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/01-1200.webp",
+  "path_thumb": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Statues_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132114%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Statues_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132114%29.jpg",
+  "alt_bn": "বিমুক্তি বিদর্শন ভাবনা কেন্দ্র",
+  "width": 900,
+  "height": 1200
+ },
+ {
+  "entry_id": "p002405",
+  "wp_id": "",
+  "type": "places",
+  "slug": "vimutti-vipassana-meditation-centre-coxs-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "image_no": 2,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/02-1200.webp",
+  "path_thumb": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/02-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/02-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/02-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Statue_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132132%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132132%29.jpg",
+  "alt_bn": "বিমুক্তি বিদর্শন ভাবনা কেন্দ্র",
+  "width": 900,
+  "height": 1200
+ },
+ {
+  "entry_id": "p002405",
+  "wp_id": "",
+  "type": "places",
+  "slug": "vimutti-vipassana-meditation-centre-coxs-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "image_no": 3,
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "path_large": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/03-1200.webp",
+  "path_thumb": "places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/03-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/03-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/vimutti-vipassana-meditation-centre-coxs-bazar/03-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Statue_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132148%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Moheen Reeyad",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Gautama_Buddha%2C_Vimutti_Vipassana_Meditation_Centre_%28132148%29.jpg",
+  "alt_bn": "বিমুক্তি বিদর্শন ভাবনা কেন্দ্র",
+  "width": 900,
+  "height": 1200
+ },
+ {
   "entry_id": "p001794",
   "wp_id": "",
   "type": "places",
@@ -36812,7 +37208,7 @@
   "slug": "chandi-mura-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/chandi-mura-cumilla/01-1200.webp",
   "path_thumb": "places/cumilla/chandi-mura-cumilla/01-600.webp",
@@ -36824,8 +37220,8 @@
   "credit": "Ferdous",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%2812%29.jpg",
   "alt_bn": "চন্ডীমুড়া",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002096",
@@ -36834,7 +37230,7 @@
   "slug": "chandi-mura-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/chandi-mura-cumilla/02-1200.webp",
   "path_thumb": "places/cumilla/chandi-mura-cumilla/02-600.webp",
@@ -36846,8 +37242,8 @@
   "credit": "Ferdous",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%2810%29.jpg",
   "alt_bn": "চন্ডীমুড়া",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002096",
@@ -36856,7 +37252,7 @@
   "slug": "chandi-mura-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/chandi-mura-cumilla/03-1200.webp",
   "path_thumb": "places/cumilla/chandi-mura-cumilla/03-600.webp",
@@ -36868,8 +37264,8 @@
   "credit": "Ferdous",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%2811%29.jpg",
   "alt_bn": "চন্ডীমুড়া",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002096",
@@ -36878,7 +37274,7 @@
   "slug": "chandi-mura-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/chandi-mura-cumilla/04-1200.webp",
   "path_thumb": "places/cumilla/chandi-mura-cumilla/04-600.webp",
@@ -36890,8 +37286,8 @@
   "credit": "Ferdous",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%2813%29.jpg",
   "alt_bn": "চন্ডীমুড়া",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002096",
@@ -36900,7 +37296,7 @@
   "slug": "chandi-mura-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/chandi-mura-cumilla/05-1200.webp",
   "path_thumb": "places/cumilla/chandi-mura-cumilla/05-600.webp",
@@ -36912,8 +37308,8 @@
   "credit": "Ferdous",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%2814%29.jpg",
   "alt_bn": "চন্ডীমুড়া",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002096",
@@ -36922,7 +37318,7 @@
   "slug": "chandi-mura-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/chandi-mura-cumilla/06-1200.webp",
   "path_thumb": "places/cumilla/chandi-mura-cumilla/06-600.webp",
@@ -36934,8 +37330,8 @@
   "credit": "Ferdous",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chondimura_temple_%286%29.jpg",
   "alt_bn": "চন্ডীমুড়া",
-  "width": 882,
-  "height": 1193
+  "width": "882",
+  "height": "1193"
  },
  {
   "entry_id": "p002276",
@@ -37208,7 +37604,7 @@
   "slug": "juddho-joy-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/juddho-joy-cumilla/01-1200.webp",
   "path_thumb": "places/cumilla/juddho-joy-cumilla/01-600.webp",
@@ -37220,8 +37616,8 @@
   "credit": "Abdul Kuddus",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7_%E0%A6%9C%E0%A6%AF%E0%A6%BC_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%2C%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%2CBangladesh.jpg",
   "alt_bn": "যুদ্ধ জয়",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002161",
@@ -37230,7 +37626,7 @@
   "slug": "lalmai-hill-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/lalmai-hill-cumilla/01-1200.webp",
   "path_thumb": "places/cumilla/lalmai-hill-cumilla/01-600.webp",
@@ -37242,8 +37638,8 @@
   "credit": "Ferdous",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Lalmai%2C_comilla_%285%29.jpg",
   "alt_bn": "লালমাই পাহাড়",
-  "width": 716,
-  "height": 1200
+  "width": "716",
+  "height": "1200"
  },
  {
   "entry_id": "p002161",
@@ -37252,7 +37648,7 @@
   "slug": "lalmai-hill-cumilla",
   "district": "Cumilla",
   "division": "Chattogram",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/cumilla/lalmai-hill-cumilla/02-1200.webp",
   "path_thumb": "places/cumilla/lalmai-hill-cumilla/02-600.webp",
@@ -37264,8 +37660,8 @@
   "credit": "Shamim 737",
   "credit_url": "https://commons.wikimedia.org/wiki/File:At_lalmai_Hill.jpg",
   "alt_bn": "লালমাই পাহাড়",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p001797",
@@ -38924,7 +39320,7 @@
   "slug": "amara-tomader-vulbo-naa-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/amara-tomader-vulbo-naa-dhaka/01-1200.webp",
   "path_thumb": "places/dhaka/amara-tomader-vulbo-naa-dhaka/01-600.webp",
@@ -38936,8 +39332,8 @@
   "credit": "Nibir2738",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%86%E0%A6%AE%E0%A6%B0%E0%A6%BE_%E0%A6%A4%E0%A7%8B%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0_%E0%A6%AD%E0%A7%81%E0%A6%B2%E0%A6%AC%E0%A7%8B_%E0%A6%A8%E0%A6%BE.jpg",
   "alt_bn": "আমরা তোমাদের ভুলবো না",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p001295",
@@ -41982,7 +42378,7 @@
   "slug": "bir-sculpture-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/bir-sculpture-dhaka/01-1200.webp",
   "path_thumb": "places/dhaka/bir-sculpture-dhaka/01-600.webp",
@@ -41994,8 +42390,8 @@
   "credit": "Md Joni Hossain",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%A9.jpg",
   "alt_bn": "বীর (ভাস্কর্য)",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002383",
@@ -42004,7 +42400,7 @@
   "slug": "bir-sculpture-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/bir-sculpture-dhaka/02-1200.webp",
   "path_thumb": "places/dhaka/bir-sculpture-dhaka/02-600.webp",
@@ -42016,8 +42412,8 @@
   "credit": "Md Joni Hossain",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%A7.jpg",
   "alt_bn": "বীর (ভাস্কর্য)",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002383",
@@ -42026,7 +42422,7 @@
   "slug": "bir-sculpture-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/bir-sculpture-dhaka/03-1200.webp",
   "path_thumb": "places/dhaka/bir-sculpture-dhaka/03-600.webp",
@@ -42038,8 +42434,8 @@
   "credit": "Md Joni Hossain",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%A7%E0%A7%A6.jpg",
   "alt_bn": "বীর (ভাস্কর্য)",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002383",
@@ -42048,7 +42444,7 @@
   "slug": "bir-sculpture-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/bir-sculpture-dhaka/04-1200.webp",
   "path_thumb": "places/dhaka/bir-sculpture-dhaka/04-600.webp",
@@ -42060,8 +42456,8 @@
   "credit": "Md Joni Hossain",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%A8.jpg",
   "alt_bn": "বীর (ভাস্কর্য)",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002383",
@@ -42070,7 +42466,7 @@
   "slug": "bir-sculpture-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/bir-sculpture-dhaka/05-1200.webp",
   "path_thumb": "places/dhaka/bir-sculpture-dhaka/05-600.webp",
@@ -42082,8 +42478,8 @@
   "credit": "Md Joni Hossain",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%AB.jpg",
   "alt_bn": "বীর (ভাস্কর্য)",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002383",
@@ -42092,7 +42488,7 @@
   "slug": "bir-sculpture-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/bir-sculpture-dhaka/06-1200.webp",
   "path_thumb": "places/dhaka/bir-sculpture-dhaka/06-600.webp",
@@ -42104,8 +42500,8 @@
   "credit": "Md Joni Hossain",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A7%80%E0%A6%B0_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29_%E0%A7%AC.jpg",
   "alt_bn": "বীর (ভাস্কর্য)",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000151",
@@ -42488,7 +42884,7 @@
   "slug": "brahma-society-temple-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/brahma-society-temple-dhaka/01-1200.webp",
   "path_thumb": "places/dhaka/brahma-society-temple-dhaka/01-600.webp",
@@ -42500,8 +42896,8 @@
   "credit": "অভিজিৎ দাস",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0_%E0%A6%89%E0%A6%AA%E0%A6%BE%E0%A6%B8%E0%A6%A8%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC%2C_%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE.jpg",
   "alt_bn": "ব্রাহ্ম সমাজ মন্দির, ঢাকা",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002350",
@@ -46690,7 +47086,7 @@
   "slug": "joy-bangla-joy-tarunyo-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/joy-bangla-joy-tarunyo-dhaka/01-1200.webp",
   "path_thumb": "places/dhaka/joy-bangla-joy-tarunyo-dhaka/01-600.webp",
@@ -46702,8 +47098,8 @@
   "credit": "A.M.R.",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Dada_Chatwar_1.A.M.R.jpg",
   "alt_bn": "জয় বাংলা, জয় তারুণ্য",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p001813",
@@ -46756,7 +47152,7 @@
   "slug": "joy-of-mother-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/joy-of-mother-dhaka/01-1200.webp",
   "path_thumb": "places/dhaka/joy-of-mother-dhaka/01-600.webp",
@@ -46768,8 +47164,8 @@
   "credit": "ITeachThem",
   "credit_url": "https://commons.wikimedia.org/wiki/File:The_Joy_of_Mother_Statue_at_Hatirjheel.jpg",
   "alt_bn": "জয় অব মাদার",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p001814",
@@ -46910,7 +47306,7 @@
   "slug": "kamalapur-dharmarajika-bauddha-vihara-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/01-1200.webp",
   "path_thumb": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/01-600.webp",
@@ -46922,8 +47318,8 @@
   "credit": "Ifteebd10",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bangladesh_Bauddha_Kristi_Prachar_Sangha.jpg",
   "alt_bn": "কমলাপুর ধর্মরাজিক বৌদ্ধবিহার",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002375",
@@ -46932,7 +47328,7 @@
   "slug": "kamalapur-dharmarajika-bauddha-vihara-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/02-1200.webp",
   "path_thumb": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/02-600.webp",
@@ -46944,8 +47340,8 @@
   "credit": "Ifteebd10",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bathing_place_of_corpses%2C_Dharmarajika_Bauddha_Vihara%2C_Dhaka.jpg",
   "alt_bn": "কমলাপুর ধর্মরাজিক বৌদ্ধবিহার",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002375",
@@ -46954,7 +47350,7 @@
   "slug": "kamalapur-dharmarajika-bauddha-vihara-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/03-1200.webp",
   "path_thumb": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/03-600.webp",
@@ -46966,8 +47362,8 @@
   "credit": "Ifteebd10",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Buddha_behind_candles_dharmarajik_mahabihar.jpg",
   "alt_bn": "কমলাপুর ধর্মরাজিক বৌদ্ধবিহার",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002375",
@@ -46976,7 +47372,7 @@
   "slug": "kamalapur-dharmarajika-bauddha-vihara-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/04-1200.webp",
   "path_thumb": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/04-600.webp",
@@ -46988,8 +47384,8 @@
   "credit": "Ifteebd10",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Buddha_mural_inside_the_prayer_hall_of_Dharmarajika_Bauddha_Vihara%2C_Dhaka.jpg",
   "alt_bn": "কমলাপুর ধর্মরাজিক বৌদ্ধবিহার",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002375",
@@ -46998,7 +47394,7 @@
   "slug": "kamalapur-dharmarajika-bauddha-vihara-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/05-1200.webp",
   "path_thumb": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/05-600.webp",
@@ -47010,8 +47406,8 @@
   "credit": "Ifteebd10",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Buddha_sayings_at_Dharmarajika_Bauddha_Vihara_1.jpg",
   "alt_bn": "কমলাপুর ধর্মরাজিক বৌদ্ধবিহার",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002375",
@@ -47020,7 +47416,7 @@
   "slug": "kamalapur-dharmarajika-bauddha-vihara-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/06-1200.webp",
   "path_thumb": "places/dhaka/kamalapur-dharmarajika-bauddha-vihara-dhaka/06-600.webp",
@@ -47032,8 +47428,8 @@
   "credit": "Ifteebd10",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Buddha_sayings_at_Dharmarajika_Bauddha_Vihara%2C_Dhaka_2.jpg",
   "alt_bn": "কমলাপুর ধর্মরাজিক বৌদ্ধবিহার",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p001815",
@@ -50166,7 +50562,7 @@
   "slug": "old-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/old-dhaka/01-1200.webp",
   "path_thumb": "places/dhaka/old-dhaka/01-600.webp",
@@ -50178,8 +50574,8 @@
   "credit": "Tanvir Rahat",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC_%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%BF%E0%A6%9A%E0%A6%BE_%E0%A6%AC%E0%A6%A1%E0%A6%BC_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_%E0%A6%8F%E0%A6%B0_%E0%A6%B8%E0%A6%BF%E0%A6%A1%E0%A6%BC%E0%A6%BF_%2C_%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A6%A8_%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%2C_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6.jpg",
   "alt_bn": "পুরান ঢাকা",
-  "width": 901,
-  "height": 1200
+  "width": "901",
+  "height": "1200"
  },
  {
   "entry_id": "p002388",
@@ -50188,7 +50584,7 @@
   "slug": "old-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/old-dhaka/02-1200.webp",
   "path_thumb": "places/dhaka/old-dhaka/02-600.webp",
@@ -50200,8 +50596,8 @@
   "credit": "Tanvir Rahat",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC_%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%BF%E0%A6%9A%E0%A6%BE_%E0%A6%AC%E0%A6%A1%E0%A6%BC_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_%E0%A6%8F%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0_%2C_%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A6%A8_%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%2C_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6.jpg",
   "alt_bn": "পুরান ঢাকা",
-  "width": 901,
-  "height": 1200
+  "width": "901",
+  "height": "1200"
  },
  {
   "entry_id": "p002229",
@@ -50628,7 +51024,7 @@
   "slug": "rajosik-bihar-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/rajosik-bihar-dhaka/01-1200.webp",
   "path_thumb": "places/dhaka/rajosik-bihar-dhaka/01-600.webp",
@@ -50640,8 +51036,8 @@
   "credit": "Mrinal Haque",
   "credit_url": "https://commons.wikimedia.org/wiki/File:The_Rajoshik%2C_a_sculpture_by_Mrinal_Haque.jpg",
   "alt_bn": "রাজসিক বিহার",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002389",
@@ -50650,7 +51046,7 @@
   "slug": "rajosik-bihar-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/rajosik-bihar-dhaka/02-1200.webp",
   "path_thumb": "places/dhaka/rajosik-bihar-dhaka/02-600.webp",
@@ -50662,8 +51058,8 @@
   "credit": "Md Joni Hossain",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Rajosik_Bihar_Dhaka_1.jpg",
   "alt_bn": "রাজসিক বিহার",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002389",
@@ -50672,7 +51068,7 @@
   "slug": "rajosik-bihar-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/rajosik-bihar-dhaka/03-1200.webp",
   "path_thumb": "places/dhaka/rajosik-bihar-dhaka/03-600.webp",
@@ -50684,8 +51080,8 @@
   "credit": "Md Joni Hossain",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Rajosik_Bihar_Dhaka_3.jpg",
   "alt_bn": "রাজসিক বিহার",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002389",
@@ -50694,7 +51090,7 @@
   "slug": "rajosik-bihar-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/rajosik-bihar-dhaka/04-1200.webp",
   "path_thumb": "places/dhaka/rajosik-bihar-dhaka/04-600.webp",
@@ -50706,8 +51102,8 @@
   "credit": "Md Joni Hossain",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Rajosik_Bihar_dhaka.jpg",
   "alt_bn": "রাজসিক বিহার",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002389",
@@ -50716,7 +51112,7 @@
   "slug": "rajosik-bihar-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/rajosik-bihar-dhaka/05-1200.webp",
   "path_thumb": "places/dhaka/rajosik-bihar-dhaka/05-600.webp",
@@ -50728,8 +51124,8 @@
   "credit": "Md Joni Hossain",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Rajosik_Bihar.jpg",
   "alt_bn": "রাজসিক বিহার",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002389",
@@ -50738,7 +51134,7 @@
   "slug": "rajosik-bihar-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/rajosik-bihar-dhaka/06-1200.webp",
   "path_thumb": "places/dhaka/rajosik-bihar-dhaka/06-600.webp",
@@ -50750,8 +51146,8 @@
   "credit": "Md Joni Hossain",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B8%E0%A6%BF%E0%A6%95_%E0%A6%AC%E0%A6%BF%E0%A6%B9%E0%A6%BE%E0%A6%B0_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0_%E0%A6%AE%E0%A7%83%E0%A6%A3%E0%A6%BE%E0%A6%B2_%E0%A6%B9%E0%A6%95.jpg",
   "alt_bn": "রাজসিক বিহার",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p001823",
@@ -52344,7 +52740,7 @@
   "slug": "selim-al-deen-muktomanch-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/selim-al-deen-muktomanch-dhaka/01-1200.webp",
   "path_thumb": "places/dhaka/selim-al-deen-muktomanch-dhaka/01-600.webp",
@@ -52356,8 +52752,8 @@
   "credit": "Frameofashik",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Open_Satge_Of_JahangirNagar_University.jpg",
   "alt_bn": "সেলিম আল দীন মুক্তমঞ্চ",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002168",
@@ -52366,7 +52762,7 @@
   "slug": "selim-al-deen-muktomanch-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/selim-al-deen-muktomanch-dhaka/02-1200.webp",
   "path_thumb": "places/dhaka/selim-al-deen-muktomanch-dhaka/02-600.webp",
@@ -52378,8 +52774,8 @@
   "credit": "Frameofashik",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Open_Satge_Of_JahangirNagar_University_01.jpg",
   "alt_bn": "সেলিম আল দীন মুক্তমঞ্চ",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002168",
@@ -52388,7 +52784,7 @@
   "slug": "selim-al-deen-muktomanch-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/selim-al-deen-muktomanch-dhaka/03-1200.webp",
   "path_thumb": "places/dhaka/selim-al-deen-muktomanch-dhaka/03-600.webp",
@@ -52400,8 +52796,8 @@
   "credit": "Frameofashik",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Open_Satge_Of_JahangirNagar_University_02.jpg",
   "alt_bn": "সেলিম আল দীন মুক্তমঞ্চ",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000668",
@@ -53048,7 +53444,7 @@
   "slug": "shantir-paakhi-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/shantir-paakhi-dhaka/01-1200.webp",
   "path_thumb": "places/dhaka/shantir-paakhi-dhaka/01-600.webp",
@@ -53060,8 +53456,8 @@
   "credit": "Nuhu Abdullah",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Steel_birds.jpg",
   "alt_bn": "শান্তির পাখি",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p002390",
@@ -53070,7 +53466,7 @@
   "slug": "shantir-paakhi-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/shantir-paakhi-dhaka/02-1200.webp",
   "path_thumb": "places/dhaka/shantir-paakhi-dhaka/02-600.webp",
@@ -53082,8 +53478,8 @@
   "credit": "Ziaul Huque Jahed",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%BF_%E0%A6%95%E0%A6%AC%E0%A7%81%E0%A6%A4%E0%A6%B0_%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0_%E0%A6%AA%E0%A6%BE%E0%A6%96%E0%A6%BF.jpg",
   "alt_bn": "শান্তির পাখি",
-  "width": 1200,
-  "height": 848
+  "width": "1200",
+  "height": "848"
  },
  {
   "entry_id": "p002390",
@@ -53092,7 +53488,7 @@
   "slug": "shantir-paakhi-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/shantir-paakhi-dhaka/03-1200.webp",
   "path_thumb": "places/dhaka/shantir-paakhi-dhaka/03-600.webp",
@@ -53104,8 +53500,8 @@
   "credit": "Ziaul Huque Jahed",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0_%E0%A6%AA%E0%A6%BE%E0%A6%96%E0%A6%BF_%E0%A6%9C%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%BF_%E0%A6%95%E0%A6%AC%E0%A7%81%E0%A6%A4%E0%A6%B0.jpg",
   "alt_bn": "শান্তির পাখি",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p002390",
@@ -53114,7 +53510,7 @@
   "slug": "shantir-paakhi-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/shantir-paakhi-dhaka/04-1200.webp",
   "path_thumb": "places/dhaka/shantir-paakhi-dhaka/04-600.webp",
@@ -53126,8 +53522,8 @@
   "credit": "Ziaul Huque Jahed",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0_%E0%A6%AA%E0%A6%BE%E0%A6%96%E0%A6%BF.jpg",
   "alt_bn": "শান্তির পাখি",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p001829",
@@ -53752,7 +54148,7 @@
   "slug": "st-marys-cathedral-dhaka",
   "district": "Dhaka",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/dhaka/st-marys-cathedral-dhaka/01-1200.webp",
   "path_thumb": "places/dhaka/st-marys-cathedral-dhaka/01-600.webp",
@@ -53764,8 +54160,8 @@
   "credit": "Grentidez",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Dhaka%2C_Catholic_Cathedral_of_the_Immaculate_Conception.JPG",
   "alt_bn": "সেন্ট মেরি'স ক্যাথেড্রাল, ঢাকা",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002103",
@@ -57118,7 +57514,7 @@
   "slug": "ambikapur-railway-bridge-faridpur",
   "district": "Faridpur",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/faridpur/ambikapur-railway-bridge-faridpur/01-1200.webp",
   "path_thumb": "places/faridpur/ambikapur-railway-bridge-faridpur/01-600.webp",
@@ -57130,8 +57526,8 @@
   "credit": "মোঃ সাকিবুল হাসান",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ambikapur_Railway_Bridge_2.jpg",
   "alt_bn": "অম্বিকাপুর রেল সেতু",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p002107",
@@ -57140,7 +57536,7 @@
   "slug": "ambikapur-railway-bridge-faridpur",
   "district": "Faridpur",
   "division": "Dhaka",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/faridpur/ambikapur-railway-bridge-faridpur/02-1200.webp",
   "path_thumb": "places/faridpur/ambikapur-railway-bridge-faridpur/02-600.webp",
@@ -57152,8 +57548,8 @@
   "credit": "মোঃ সাকিবুল হাসান",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ambikapur_Railway_Bridge_3.jpg",
   "alt_bn": "অম্বিকাপুর রেল সেতু",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p002107",
@@ -57162,7 +57558,7 @@
   "slug": "ambikapur-railway-bridge-faridpur",
   "district": "Faridpur",
   "division": "Dhaka",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/faridpur/ambikapur-railway-bridge-faridpur/03-1200.webp",
   "path_thumb": "places/faridpur/ambikapur-railway-bridge-faridpur/03-600.webp",
@@ -57174,8 +57570,8 @@
   "credit": "মোঃ সাকিবুল হাসান",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ambikapur_Railway_Bridge_4.jpg",
   "alt_bn": "অম্বিকাপুর রেল সেতু",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p002107",
@@ -57184,7 +57580,7 @@
   "slug": "ambikapur-railway-bridge-faridpur",
   "district": "Faridpur",
   "division": "Dhaka",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/faridpur/ambikapur-railway-bridge-faridpur/04-1200.webp",
   "path_thumb": "places/faridpur/ambikapur-railway-bridge-faridpur/04-600.webp",
@@ -57196,8 +57592,8 @@
   "credit": "মোঃ সাকিবুল হাসান",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ambikapur_Railway_Bridge_5.jpg",
   "alt_bn": "অম্বিকাপুর রেল সেতু",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p002107",
@@ -57206,7 +57602,7 @@
   "slug": "ambikapur-railway-bridge-faridpur",
   "district": "Faridpur",
   "division": "Dhaka",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/faridpur/ambikapur-railway-bridge-faridpur/05-1200.webp",
   "path_thumb": "places/faridpur/ambikapur-railway-bridge-faridpur/05-600.webp",
@@ -57218,8 +57614,8 @@
   "credit": "মোঃ সাকিবুল হাসান",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ambikapur_Railway_Bridge_6.jpg",
   "alt_bn": "অম্বিকাপুর রেল সেতু",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p002107",
@@ -57228,7 +57624,7 @@
   "slug": "ambikapur-railway-bridge-faridpur",
   "district": "Faridpur",
   "division": "Dhaka",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/faridpur/ambikapur-railway-bridge-faridpur/06-1200.webp",
   "path_thumb": "places/faridpur/ambikapur-railway-bridge-faridpur/06-600.webp",
@@ -57240,8 +57636,8 @@
   "credit": "মোঃ সাকিবুল হাসান",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ambikapur_Railway_Bridge.jpg",
   "alt_bn": "অম্বিকাপুর রেল সেতু",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p002355",
@@ -57272,7 +57668,7 @@
   "slug": "faridpur-central-eidgah-faridpur",
   "district": "Faridpur",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/faridpur/faridpur-central-eidgah-faridpur/01-1200.webp",
   "path_thumb": "places/faridpur/faridpur-central-eidgah-faridpur/01-600.webp",
@@ -57284,8 +57680,8 @@
   "credit": "মোঃ সাকিবুল হাসান",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Kamlapur_Eidgah_Maidan%2C_Faridpur.jpg",
   "alt_bn": "ফরিদপুর কেন্দ্রীয় ঈদগাহ",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p002391",
@@ -57294,7 +57690,7 @@
   "slug": "faridpur-central-eidgah-faridpur",
   "district": "Faridpur",
   "division": "Dhaka",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/faridpur/faridpur-central-eidgah-faridpur/02-1200.webp",
   "path_thumb": "places/faridpur/faridpur-central-eidgah-faridpur/02-600.webp",
@@ -57306,8 +57702,8 @@
   "credit": "ইমন",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Faridpur_Central_Eidgah_%282%29.jpg",
   "alt_bn": "ফরিদপুর কেন্দ্রীয় ঈদগাহ",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p002391",
@@ -57316,7 +57712,7 @@
   "slug": "faridpur-central-eidgah-faridpur",
   "district": "Faridpur",
   "division": "Dhaka",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/faridpur/faridpur-central-eidgah-faridpur/03-1200.webp",
   "path_thumb": "places/faridpur/faridpur-central-eidgah-faridpur/03-600.webp",
@@ -57328,8 +57724,8 @@
   "credit": "ইমন",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Faridpur_Central_Eidgah_%283%29.jpg",
   "alt_bn": "ফরিদপুর কেন্দ্রীয় ঈদগাহ",
-  "width": 904,
-  "height": 1200
+  "width": "904",
+  "height": "1200"
  },
  {
   "entry_id": "p002391",
@@ -57338,7 +57734,7 @@
   "slug": "faridpur-central-eidgah-faridpur",
   "district": "Faridpur",
   "division": "Dhaka",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/faridpur/faridpur-central-eidgah-faridpur/04-1200.webp",
   "path_thumb": "places/faridpur/faridpur-central-eidgah-faridpur/04-600.webp",
@@ -57350,8 +57746,8 @@
   "credit": "ইমন",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Faridpur_Central_Eidgah_%284%29.jpg",
   "alt_bn": "ফরিদপুর কেন্দ্রীয় ঈদগাহ",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p002391",
@@ -57360,7 +57756,7 @@
   "slug": "faridpur-central-eidgah-faridpur",
   "district": "Faridpur",
   "division": "Dhaka",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/faridpur/faridpur-central-eidgah-faridpur/05-1200.webp",
   "path_thumb": "places/faridpur/faridpur-central-eidgah-faridpur/05-600.webp",
@@ -57372,8 +57768,8 @@
   "credit": "ইমন",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Faridpur_Central_Eidgah_%285%29.jpg",
   "alt_bn": "ফরিদপুর কেন্দ্রীয় ঈদগাহ",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p002391",
@@ -57382,7 +57778,7 @@
   "slug": "faridpur-central-eidgah-faridpur",
   "district": "Faridpur",
   "division": "Dhaka",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/faridpur/faridpur-central-eidgah-faridpur/06-1200.webp",
   "path_thumb": "places/faridpur/faridpur-central-eidgah-faridpur/06-600.webp",
@@ -57394,8 +57790,8 @@
   "credit": "Sakib8785",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Faridpur_Central_Eidgah.jpg",
   "alt_bn": "ফরিদপুর কেন্দ্রীয় ঈদগাহ",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p001096",
@@ -58614,7 +59010,7 @@
   "slug": "swadhinata-sculpture-faridpur",
   "district": "Faridpur",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/faridpur/swadhinata-sculpture-faridpur/01-1200.webp",
   "path_thumb": "places/faridpur/swadhinata-sculpture-faridpur/01-600.webp",
@@ -58626,8 +59022,8 @@
   "credit": "মোঃ সাকিবুল হাসান",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE_%28%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%29%2C_%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0.jpg",
   "alt_bn": "স্বাধীনতা (ভাস্কর্য)",
-  "width": 1200,
-  "height": 901
+  "width": "1200",
+  "height": "901"
  },
  {
   "entry_id": "p002392",
@@ -58636,7 +59032,7 @@
   "slug": "swadhinata-sculpture-faridpur",
   "district": "Faridpur",
   "division": "Dhaka",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/faridpur/swadhinata-sculpture-faridpur/02-1200.webp",
   "path_thumb": "places/faridpur/swadhinata-sculpture-faridpur/02-600.webp",
@@ -58648,8 +59044,8 @@
   "credit": "Sakib8785",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%9C%E0%A6%9C_%E0%A6%95%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F_%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87_%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF.jpg",
   "alt_bn": "স্বাধীনতা (ভাস্কর্য)",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p002392",
@@ -58658,7 +59054,7 @@
   "slug": "swadhinata-sculpture-faridpur",
   "district": "Faridpur",
   "division": "Dhaka",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/faridpur/swadhinata-sculpture-faridpur/03-1200.webp",
   "path_thumb": "places/faridpur/swadhinata-sculpture-faridpur/03-600.webp",
@@ -58670,8 +59066,8 @@
   "credit": "Sakib8785",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF.jpg",
   "alt_bn": "স্বাধীনতা (ভাস্কর্য)",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002392",
@@ -58680,7 +59076,7 @@
   "slug": "swadhinata-sculpture-faridpur",
   "district": "Faridpur",
   "division": "Dhaka",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/faridpur/swadhinata-sculpture-faridpur/04-1200.webp",
   "path_thumb": "places/faridpur/swadhinata-sculpture-faridpur/04-600.webp",
@@ -58692,8 +59088,8 @@
   "credit": "Sakib8785",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A6%BF%E0%A6%AA%E0%A6%BF%2C_%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0_%28cropped%29.jpg",
   "alt_bn": "স্বাধীনতা (ভাস্কর্য)",
-  "width": 1200,
-  "height": 898
+  "width": "1200",
+  "height": "898"
  },
  {
   "entry_id": "p002392",
@@ -58702,7 +59098,7 @@
   "slug": "swadhinata-sculpture-faridpur",
   "district": "Faridpur",
   "division": "Dhaka",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/faridpur/swadhinata-sculpture-faridpur/05-1200.webp",
   "path_thumb": "places/faridpur/swadhinata-sculpture-faridpur/05-600.webp",
@@ -58714,8 +59110,8 @@
   "credit": "Sakib8785",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A6%BF%E0%A6%AA%E0%A6%BF%2C_%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0.jpg",
   "alt_bn": "স্বাধীনতা (ভাস্কর্য)",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p000035",
@@ -59604,7 +60000,7 @@
   "slug": "sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha",
   "district": "Gaibandha",
   "division": "Rangpur",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/01-1200.webp",
   "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/01-600.webp",
@@ -59616,8 +60012,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_01.jpg",
   "alt_bn": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002113",
@@ -59626,7 +60022,7 @@
   "slug": "sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha",
   "district": "Gaibandha",
   "division": "Rangpur",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/02-1200.webp",
   "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/02-600.webp",
@@ -59638,8 +60034,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_02.jpg",
   "alt_bn": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী",
-  "width": 1200,
-  "height": 734
+  "width": "1200",
+  "height": "734"
  },
  {
   "entry_id": "p002113",
@@ -59648,7 +60044,7 @@
   "slug": "sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha",
   "district": "Gaibandha",
   "division": "Rangpur",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/03-1200.webp",
   "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/03-600.webp",
@@ -59660,8 +60056,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_03.jpg",
   "alt_bn": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী",
-  "width": 800,
-  "height": 1200
+  "width": "800",
+  "height": "1200"
  },
  {
   "entry_id": "p002113",
@@ -59670,7 +60066,7 @@
   "slug": "sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha",
   "district": "Gaibandha",
   "division": "Rangpur",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/04-1200.webp",
   "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/04-600.webp",
@@ -59682,8 +60078,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_04.jpg",
   "alt_bn": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী",
-  "width": 800,
-  "height": 1200
+  "width": "800",
+  "height": "1200"
  },
  {
   "entry_id": "p002113",
@@ -59692,7 +60088,7 @@
   "slug": "sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha",
   "district": "Gaibandha",
   "division": "Rangpur",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/05-1200.webp",
   "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/05-600.webp",
@@ -59704,8 +60100,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_05.jpg",
   "alt_bn": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী",
-  "width": 675,
-  "height": 1200
+  "width": "675",
+  "height": "1200"
  },
  {
   "entry_id": "p002113",
@@ -59714,7 +60110,7 @@
   "slug": "sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha",
   "district": "Gaibandha",
   "division": "Rangpur",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/06-1200.webp",
   "path_thumb": "places/gaibandha/sri-sri-radha-govinda-and-kali-temple-palashbari-gaibandha/06-600.webp",
@@ -59726,8 +60122,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sri_Sri_Radha_Govinda_and_Kali_Temple%2C_Palashbari_06.jpg",
   "alt_bn": "শ্রী শ্রী রাধা গোবিন্দ ও কালি মন্দির, পলাশবাড়ী",
-  "width": 675,
-  "height": 1200
+  "width": "675",
+  "height": "1200"
  },
  {
   "entry_id": "p000090",
@@ -61760,7 +62156,7 @@
   "slug": "kamalpur-battlefield-jamalpur",
   "district": "Jamalpur",
   "division": "Mymensingh",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/jamalpur/kamalpur-battlefield-jamalpur/01-1200.webp",
   "path_thumb": "places/jamalpur/kamalpur-battlefield-jamalpur/01-600.webp",
@@ -61772,8 +62168,8 @@
   "credit": "Firuz Ahmmed",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Kamalpur_Memorial%2C_Bakshigonj%2C_Jamalpur.jpg",
   "alt_bn": "কামালপুর যুদ্ধক্ষেত্র",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002295",
@@ -61980,7 +62376,7 @@
   "slug": "adamya71-jashore",
   "district": "Jashore",
   "division": "Khulna",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Khulna",
   "path_large": "places/jashore/adamya71-jashore/01-1200.webp",
   "path_thumb": "places/jashore/adamya71-jashore/01-600.webp",
@@ -61992,8 +62388,8 @@
   "credit": "Tanvir Rahat",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Irresistible_%2771_%2C_Monument_of_Jessore_University_of_Science_and_Technology_%2C_Jessore.jpg",
   "alt_bn": "অদম্য' ৭১",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002358",
@@ -62002,7 +62398,7 @@
   "slug": "adamya71-jashore",
   "district": "Jashore",
   "division": "Khulna",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Khulna",
   "path_large": "places/jashore/adamya71-jashore/02-1200.webp",
   "path_thumb": "places/jashore/adamya71-jashore/02-600.webp",
@@ -62014,8 +62410,8 @@
   "credit": "Tanvir Rahat",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Irresistible_%2771_%2C_Monument_of_Jessore_University_of_Science_and_Technology_%2C_Bangladesh.jpg",
   "alt_bn": "অদম্য' ৭১",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002358",
@@ -62024,7 +62420,7 @@
   "slug": "adamya71-jashore",
   "district": "Jashore",
   "division": "Khulna",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Khulna",
   "path_large": "places/jashore/adamya71-jashore/03-1200.webp",
   "path_thumb": "places/jashore/adamya71-jashore/03-600.webp",
@@ -62036,8 +62432,8 @@
   "credit": "Tanvir Rahat",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Irresistible_%2771_%2C_Monument_of_Jessore_University_of_Science_and_Technology.jpg",
   "alt_bn": "অদম্য' ৭১",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p001582",
@@ -67387,12 +67783,12 @@
  },
  {
   "entry_id": "p000345",
-  "wp_id": 846,
+  "wp_id": "846",
   "type": "places",
   "slug": "jangalbari-fort",
   "district": "Kishoreganj",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/kishoreganj/jangalbari-fort/01-1200.webp",
   "path_thumb": "places/kishoreganj/jangalbari-fort/01-600.webp",
@@ -67404,17 +67800,17 @@
   "credit": "Babul abdul malek",
   "credit_url": "https://commons.wikimedia.org/wiki/File:DG_18-08_EGARO_SINDUR_JANGAL_BARI_KISORE_GONJ_IMG_2667.jpg",
   "alt_bn": "জঙ্গলবাড়ি দূর্গ",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p000345",
-  "wp_id": 846,
+  "wp_id": "846",
   "type": "places",
   "slug": "jangalbari-fort",
   "district": "Kishoreganj",
   "division": "Dhaka",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/kishoreganj/jangalbari-fort/02-1200.webp",
   "path_thumb": "places/kishoreganj/jangalbari-fort/02-600.webp",
@@ -67426,17 +67822,17 @@
   "credit": "Babul abdul malek",
   "credit_url": "https://commons.wikimedia.org/wiki/File:DG_18-08_EGARO_SINDUR_JANGAL_BARI_KISORE_GONJ_IMG_2672.jpg",
   "alt_bn": "জঙ্গলবাড়ি দূর্গ",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p000345",
-  "wp_id": 846,
+  "wp_id": "846",
   "type": "places",
   "slug": "jangalbari-fort",
   "district": "Kishoreganj",
   "division": "Dhaka",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/kishoreganj/jangalbari-fort/03-1200.webp",
   "path_thumb": "places/kishoreganj/jangalbari-fort/03-600.webp",
@@ -67448,17 +67844,17 @@
   "credit": "Farhan alvee",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ishakha_fort_back_side_door.jpg",
   "alt_bn": "জঙ্গলবাড়ি দূর্গ",
-  "width": 791,
-  "height": 1200
+  "width": "791",
+  "height": "1200"
  },
  {
   "entry_id": "p000345",
-  "wp_id": 846,
+  "wp_id": "846",
   "type": "places",
   "slug": "jangalbari-fort",
   "district": "Kishoreganj",
   "division": "Dhaka",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/kishoreganj/jangalbari-fort/04-1200.webp",
   "path_thumb": "places/kishoreganj/jangalbari-fort/04-600.webp",
@@ -67470,17 +67866,17 @@
   "credit": "Farhan alvee",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ishakha_fort_back_wall.jpg",
   "alt_bn": "জঙ্গলবাড়ি দূর্গ",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p000345",
-  "wp_id": 846,
+  "wp_id": "846",
   "type": "places",
   "slug": "jangalbari-fort",
   "district": "Kishoreganj",
   "division": "Dhaka",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/kishoreganj/jangalbari-fort/05-1200.webp",
   "path_thumb": "places/kishoreganj/jangalbari-fort/05-600.webp",
@@ -67492,17 +67888,17 @@
   "credit": "Farhan alvee",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ishakha_fort_corner_view.jpg",
   "alt_bn": "জঙ্গলবাড়ি দূর্গ",
-  "width": 1200,
-  "height": 763
+  "width": "1200",
+  "height": "763"
  },
  {
   "entry_id": "p000345",
-  "wp_id": 846,
+  "wp_id": "846",
   "type": "places",
   "slug": "jangalbari-fort",
   "district": "Kishoreganj",
   "division": "Dhaka",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/kishoreganj/jangalbari-fort/06-1200.webp",
   "path_thumb": "places/kishoreganj/jangalbari-fort/06-600.webp",
@@ -67514,8 +67910,8 @@
   "credit": "Farhan alvee",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Ishakha_fort_front_entrance.jpg",
   "alt_bn": "জঙ্গলবাড়ি দূর্গ",
-  "width": 1200,
-  "height": 781
+  "width": "1200",
+  "height": "781"
  },
  {
   "entry_id": "p000417",
@@ -75070,7 +75466,7 @@
   "slug": "razkandi-reserve-forest-moulvibazar",
   "district": "Moulvibazar",
   "division": "Sylhet",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Sylhet",
   "path_large": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/01-1200.webp",
   "path_thumb": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/01-600.webp",
@@ -75082,8 +75478,8 @@
   "credit": "Nahid Sultan This work was made by Nahid Sultan and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Nahid Sultan as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Razkandi_Reserve_Forest_%282%29.jpg",
   "alt_bn": "রাজকান্দি সংরক্ষিত বনাঞ্চল",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002172",
@@ -75092,7 +75488,7 @@
   "slug": "razkandi-reserve-forest-moulvibazar",
   "district": "Moulvibazar",
   "division": "Sylhet",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Sylhet",
   "path_large": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/02-1200.webp",
   "path_thumb": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/02-600.webp",
@@ -75104,8 +75500,8 @@
   "credit": "Nahid Sultan This work was made by Nahid Sultan and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Nahid Sultan as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Razkandi_Reserve_Forest_%283%29.jpg",
   "alt_bn": "রাজকান্দি সংরক্ষিত বনাঞ্চল",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002172",
@@ -75114,7 +75510,7 @@
   "slug": "razkandi-reserve-forest-moulvibazar",
   "district": "Moulvibazar",
   "division": "Sylhet",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Sylhet",
   "path_large": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/03-1200.webp",
   "path_thumb": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/03-600.webp",
@@ -75126,8 +75522,8 @@
   "credit": "Nahid Sultan This work was made by Nahid Sultan and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Nahid Sultan as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Razkandi_Reserve_Forest_%284%29.jpg",
   "alt_bn": "রাজকান্দি সংরক্ষিত বনাঞ্চল",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002172",
@@ -75136,7 +75532,7 @@
   "slug": "razkandi-reserve-forest-moulvibazar",
   "district": "Moulvibazar",
   "division": "Sylhet",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Sylhet",
   "path_large": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/04-1200.webp",
   "path_thumb": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/04-600.webp",
@@ -75148,8 +75544,8 @@
   "credit": "Nahid Sultan This work was made by Nahid Sultan and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Nahid Sultan as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Razkandi_Reserve_Forest_%285%29.jpg",
   "alt_bn": "রাজকান্দি সংরক্ষিত বনাঞ্চল",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002172",
@@ -75158,7 +75554,7 @@
   "slug": "razkandi-reserve-forest-moulvibazar",
   "district": "Moulvibazar",
   "division": "Sylhet",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Sylhet",
   "path_large": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/05-1200.webp",
   "path_thumb": "places/moulvibazar/razkandi-reserve-forest-moulvibazar/05-600.webp",
@@ -75170,8 +75566,8 @@
   "credit": "Nahid Sultan This work was made by Nahid Sultan and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Nahid Sultan as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Razkandi_Reserve_Forest_%286%29.jpg",
   "alt_bn": "রাজকান্দি সংরক্ষিত বনাঞ্চল",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p001925",
@@ -76363,12 +76759,12 @@
  },
  {
   "entry_id": "p001628",
-  "wp_id": 5832,
+  "wp_id": "5832",
   "type": "places",
   "slug": "vikrampuri-buddhist-vihara-munshiganj",
   "district": "Munshiganj",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/01-1200.webp",
   "path_thumb": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/01-600.webp",
@@ -76380,17 +76776,17 @@
   "credit": "অভিজিৎ দাস",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bikrampur_Vihara_2.jpg",
   "alt_bn": "বিক্রমপুর বিহার",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p001628",
-  "wp_id": 5832,
+  "wp_id": "5832",
   "type": "places",
   "slug": "vikrampuri-buddhist-vihara-munshiganj",
   "district": "Munshiganj",
   "division": "Dhaka",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/02-1200.webp",
   "path_thumb": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/02-600.webp",
@@ -76402,17 +76798,17 @@
   "credit": "অভিজিৎ দাস",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bikrampur_Vihara_1.jpg",
   "alt_bn": "বিক্রমপুর বিহার",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p001628",
-  "wp_id": 5832,
+  "wp_id": "5832",
   "type": "places",
   "slug": "vikrampuri-buddhist-vihara-munshiganj",
   "district": "Munshiganj",
   "division": "Dhaka",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/03-1200.webp",
   "path_thumb": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/03-600.webp",
@@ -76424,17 +76820,17 @@
   "credit": "অভিজিৎ দাস",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bikrampur_Vihara_3.jpg",
   "alt_bn": "বিক্রমপুর বিহার",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p001628",
-  "wp_id": 5832,
+  "wp_id": "5832",
   "type": "places",
   "slug": "vikrampuri-buddhist-vihara-munshiganj",
   "district": "Munshiganj",
   "division": "Dhaka",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/04-1200.webp",
   "path_thumb": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/04-600.webp",
@@ -76446,17 +76842,17 @@
   "credit": "অভিজিৎ দাস",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bikrampur_Vihara_4.jpg",
   "alt_bn": "বিক্রমপুর বিহার",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p001628",
-  "wp_id": 5832,
+  "wp_id": "5832",
   "type": "places",
   "slug": "vikrampuri-buddhist-vihara-munshiganj",
   "district": "Munshiganj",
   "division": "Dhaka",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/05-1200.webp",
   "path_thumb": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/05-600.webp",
@@ -76468,17 +76864,17 @@
   "credit": "অভিজিৎ দাস",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bikrampur_Vihara_5.jpg",
   "alt_bn": "বিক্রমপুর বিহার",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p001628",
-  "wp_id": 5832,
+  "wp_id": "5832",
   "type": "places",
   "slug": "vikrampuri-buddhist-vihara-munshiganj",
   "district": "Munshiganj",
   "division": "Dhaka",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/06-1200.webp",
   "path_thumb": "places/munshiganj/vikrampuri-buddhist-vihara-munshiganj/06-600.webp",
@@ -76490,8 +76886,8 @@
   "credit": "অভিজিৎ দাস",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bricks_of_Bikrampur_Vihara.jpg",
   "alt_bn": "বিক্রমপুর বিহার",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p001929",
@@ -76896,7 +77292,7 @@
   "slug": "bijoy-71-mymensingh",
   "district": "Mymensingh",
   "division": "Mymensingh",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/mymensingh/bijoy-71-mymensingh/01-1200.webp",
   "path_thumb": "places/mymensingh/bijoy-71-mymensingh/01-600.webp",
@@ -76908,8 +77304,8 @@
   "credit": "No machine-readable author provided. Hermitage17 assumed (based on copyright claims).",
   "credit_url": "https://commons.wikimedia.org/wiki/File:BAU_71monument1.jpg",
   "alt_bn": "বিজয় '৭১",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002395",
@@ -76918,7 +77314,7 @@
   "slug": "bijoy-71-mymensingh",
   "district": "Mymensingh",
   "division": "Mymensingh",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/mymensingh/bijoy-71-mymensingh/02-1200.webp",
   "path_thumb": "places/mymensingh/bijoy-71-mymensingh/02-600.webp",
@@ -76930,8 +77326,8 @@
   "credit": "Wasiul Bahar",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bijoy_71_at_Bangladesh_Agricultural_University_2.jpg",
   "alt_bn": "বিজয় '৭১",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p002395",
@@ -76940,7 +77336,7 @@
   "slug": "bijoy-71-mymensingh",
   "district": "Mymensingh",
   "division": "Mymensingh",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/mymensingh/bijoy-71-mymensingh/03-1200.webp",
   "path_thumb": "places/mymensingh/bijoy-71-mymensingh/03-600.webp",
@@ -76952,8 +77348,8 @@
   "credit": "Wasiul Bahar",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bijoy_71_at_Bangladesh_Agricultural_University%28BAU%29_2.jpg",
   "alt_bn": "বিজয় '৭১",
-  "width": 1200,
-  "height": 830
+  "width": "1200",
+  "height": "830"
  },
  {
   "entry_id": "p002395",
@@ -76962,7 +77358,7 @@
   "slug": "bijoy-71-mymensingh",
   "district": "Mymensingh",
   "division": "Mymensingh",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/mymensingh/bijoy-71-mymensingh/04-1200.webp",
   "path_thumb": "places/mymensingh/bijoy-71-mymensingh/04-600.webp",
@@ -76974,8 +77370,8 @@
   "credit": "Wasiul Bahar",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bijoy_71_at_Bangladesh_Agricultural_University%28BAU%29.jpg",
   "alt_bn": "বিজয় '৭১",
-  "width": 828,
-  "height": 1200
+  "width": "828",
+  "height": "1200"
  },
  {
   "entry_id": "p002395",
@@ -76984,7 +77380,7 @@
   "slug": "bijoy-71-mymensingh",
   "district": "Mymensingh",
   "division": "Mymensingh",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/mymensingh/bijoy-71-mymensingh/05-1200.webp",
   "path_thumb": "places/mymensingh/bijoy-71-mymensingh/05-600.webp",
@@ -76996,8 +77392,8 @@
   "credit": "Wasiul Bahar",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bijoy_71_at_Bangladesh_Agricultural_University.jpg",
   "alt_bn": "বিজয় '৭১",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p002395",
@@ -77006,7 +77402,7 @@
   "slug": "bijoy-71-mymensingh",
   "district": "Mymensingh",
   "division": "Mymensingh",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/mymensingh/bijoy-71-mymensingh/06-1200.webp",
   "path_thumb": "places/mymensingh/bijoy-71-mymensingh/06-600.webp",
@@ -77018,8 +77414,8 @@
   "credit": "Mrb Rafi",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%AF%E0%A6%BC_%E0%A7%AD%E0%A7%A7%2C_%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A7%83%E0%A6%AC%E0%A6%BF.jpg",
   "alt_bn": "বিজয় '৭১",
-  "width": 930,
-  "height": 1200
+  "width": "930",
+  "height": "1200"
  },
  {
   "entry_id": "p000145",
@@ -80394,7 +80790,7 @@
   "slug": "awal-manzil-narayanganj",
   "district": "Narayanganj",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/narayanganj/awal-manzil-narayanganj/01-1200.webp",
   "path_thumb": "places/narayanganj/awal-manzil-narayanganj/01-600.webp",
@@ -80406,8 +80802,8 @@
   "credit": "Nasir Khan Saikat",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sonargaon_%28171%29.JPG",
   "alt_bn": "",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002062",
@@ -80416,7 +80812,7 @@
   "slug": "awal-manzil-narayanganj",
   "district": "Narayanganj",
   "division": "Dhaka",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/narayanganj/awal-manzil-narayanganj/02-1200.webp",
   "path_thumb": "places/narayanganj/awal-manzil-narayanganj/02-600.webp",
@@ -80428,8 +80824,8 @@
   "credit": "Nasir Khan Saikat",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sonargaon_%28172%29.JPG",
   "alt_bn": "",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002062",
@@ -80438,7 +80834,7 @@
   "slug": "awal-manzil-narayanganj",
   "district": "Narayanganj",
   "division": "Dhaka",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/narayanganj/awal-manzil-narayanganj/03-1200.webp",
   "path_thumb": "places/narayanganj/awal-manzil-narayanganj/03-600.webp",
@@ -80450,8 +80846,8 @@
   "credit": "Nasir Khan Saikat",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sonargaon_%28173%29.JPG",
   "alt_bn": "",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p002062",
@@ -80460,7 +80856,7 @@
   "slug": "awal-manzil-narayanganj",
   "district": "Narayanganj",
   "division": "Dhaka",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/narayanganj/awal-manzil-narayanganj/04-1200.webp",
   "path_thumb": "places/narayanganj/awal-manzil-narayanganj/04-600.webp",
@@ -80472,8 +80868,8 @@
   "credit": "Nasir Khan Saikat",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sonargaon_%28176%29.JPG",
   "alt_bn": "",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p001942",
@@ -81428,7 +81824,7 @@
   "slug": "langalbandh-narayanganj",
   "district": "Narayanganj",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/narayanganj/langalbandh-narayanganj/01-1200.webp",
   "path_thumb": "places/narayanganj/langalbandh-narayanganj/01-600.webp",
@@ -81440,8 +81836,8 @@
   "credit": "Anup Sadi",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Langalbandh_Bridge_%281%29.jpg",
   "alt_bn": "লাঙ্গলবন্দ",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p002364",
@@ -81450,7 +81846,7 @@
   "slug": "langalbandh-narayanganj",
   "district": "Narayanganj",
   "division": "Dhaka",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/narayanganj/langalbandh-narayanganj/02-1200.webp",
   "path_thumb": "places/narayanganj/langalbandh-narayanganj/02-600.webp",
@@ -81462,8 +81858,8 @@
   "credit": "Anup Sadi",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Langalbandh_Bridge_%282%29.jpg",
   "alt_bn": "লাঙ্গলবন্দ",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p002364",
@@ -81472,7 +81868,7 @@
   "slug": "langalbandh-narayanganj",
   "district": "Narayanganj",
   "division": "Dhaka",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/narayanganj/langalbandh-narayanganj/03-1200.webp",
   "path_thumb": "places/narayanganj/langalbandh-narayanganj/03-600.webp",
@@ -81484,8 +81880,8 @@
   "credit": "CAPTAIN RAJU",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sunset_%28Langalbandh%29_in_2021.01.jpg",
   "alt_bn": "লাঙ্গলবন্দ",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002364",
@@ -81494,7 +81890,7 @@
   "slug": "langalbandh-narayanganj",
   "district": "Narayanganj",
   "division": "Dhaka",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/narayanganj/langalbandh-narayanganj/04-1200.webp",
   "path_thumb": "places/narayanganj/langalbandh-narayanganj/04-600.webp",
@@ -81506,8 +81902,8 @@
   "credit": "CAPTAIN RAJU",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sunset_%28Langalbandh%29_in_2021.02.jpg",
   "alt_bn": "লাঙ্গলবন্দ",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002364",
@@ -81516,7 +81912,7 @@
   "slug": "langalbandh-narayanganj",
   "district": "Narayanganj",
   "division": "Dhaka",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/narayanganj/langalbandh-narayanganj/05-1200.webp",
   "path_thumb": "places/narayanganj/langalbandh-narayanganj/05-600.webp",
@@ -81528,8 +81924,8 @@
   "credit": "CAPTAIN RAJU",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sunset_%28Langalbandh%29_in_2021.03.jpg",
   "alt_bn": "লাঙ্গলবন্দ",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002364",
@@ -81538,7 +81934,7 @@
   "slug": "langalbandh-narayanganj",
   "district": "Narayanganj",
   "division": "Dhaka",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/narayanganj/langalbandh-narayanganj/06-1200.webp",
   "path_thumb": "places/narayanganj/langalbandh-narayanganj/06-600.webp",
@@ -81550,8 +81946,8 @@
   "credit": "CAPTAIN RAJU",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sunset_%28Langalbandh%29_in_2021.04.jpg",
   "alt_bn": "লাঙ্গলবন্দ",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000442",
@@ -83342,7 +83738,7 @@
   "slug": "rin-sri-sri-jayakali-mother-temple-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/01-1200.webp",
   "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/01-600.webp",
@@ -83354,8 +83750,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A7%E0%A7%A7.jpg",
   "alt_bn": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002128",
@@ -83364,7 +83760,7 @@
   "slug": "rin-sri-sri-jayakali-mother-temple-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/02-1200.webp",
   "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/02-600.webp",
@@ -83376,8 +83772,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%A7.jpg",
   "alt_bn": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002128",
@@ -83386,7 +83782,7 @@
   "slug": "rin-sri-sri-jayakali-mother-temple-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/03-1200.webp",
   "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/03-600.webp",
@@ -83398,8 +83794,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%A8.jpg",
   "alt_bn": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির",
-  "width": 675,
-  "height": 1200
+  "width": "675",
+  "height": "1200"
  },
  {
   "entry_id": "p002128",
@@ -83408,7 +83804,7 @@
   "slug": "rin-sri-sri-jayakali-mother-temple-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/04-1200.webp",
   "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/04-600.webp",
@@ -83420,8 +83816,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%A9.jpg",
   "alt_bn": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির",
-  "width": 1152,
-  "height": 864
+  "width": "1152",
+  "height": "864"
  },
  {
   "entry_id": "p002128",
@@ -83430,7 +83826,7 @@
   "slug": "rin-sri-sri-jayakali-mother-temple-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/05-1200.webp",
   "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/05-600.webp",
@@ -83442,8 +83838,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%AA.jpg",
   "alt_bn": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির",
-  "width": 1152,
-  "height": 864
+  "width": "1152",
+  "height": "864"
  },
  {
   "entry_id": "p002128",
@@ -83452,7 +83848,7 @@
   "slug": "rin-sri-sri-jayakali-mother-temple-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/06-1200.webp",
   "path_thumb": "places/natore/rin-sri-sri-jayakali-mother-temple-natore/06-600.webp",
@@ -83464,8 +83860,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A7%A6%E0%A7%AB.jpg",
   "alt_bn": "রীঁ শ্রী শ্রী জয়কালী মাতার মন্দির",
-  "width": 430,
-  "height": 640
+  "width": "430",
+  "height": "640"
  },
  {
   "entry_id": "p002064",
@@ -83474,7 +83870,7 @@
   "slug": "uttara-ganabhaban-museum-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/uttara-ganabhaban-museum-natore/01-1200.webp",
   "path_thumb": "places/natore/uttara-ganabhaban-museum-natore/01-600.webp",
@@ -83486,8 +83882,8 @@
   "credit": "ShahadatHossain",
   "credit_url": "https://commons.wikimedia.org/wiki/File:A_Monkey%2C_Mini_Zoo%2C_Uttara_Ganabhaban.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002064",
@@ -83496,7 +83892,7 @@
   "slug": "uttara-ganabhaban-museum-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/uttara-ganabhaban-museum-natore/02-1200.webp",
   "path_thumb": "places/natore/uttara-ganabhaban-museum-natore/02-600.webp",
@@ -83508,8 +83904,8 @@
   "credit": "Mzz Tanmay",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Artillery_%28_weapons_%29_of_Uttara_Gonobhaban.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002064",
@@ -83518,7 +83914,7 @@
   "slug": "uttara-ganabhaban-museum-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/uttara-ganabhaban-museum-natore/03-1200.webp",
   "path_thumb": "places/natore/uttara-ganabhaban-museum-natore/03-600.webp",
@@ -83530,8 +83926,8 @@
   "credit": "Shariful iea",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Beside_the_Building_of_Uttara_Gonobhaban_03.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002064",
@@ -83540,7 +83936,7 @@
   "slug": "uttara-ganabhaban-museum-natore",
   "district": "Natore",
   "division": "Rajshahi",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/natore/uttara-ganabhaban-museum-natore/04-1200.webp",
   "path_thumb": "places/natore/uttara-ganabhaban-museum-natore/04-600.webp",
@@ -83552,8 +83948,8 @@
   "credit": "Shariful iea",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Building_of_Uttara_Gonobhaban_02.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000773",
@@ -85366,7 +85762,7 @@
   "slug": "apratirodhyo-chatmohar-pabna",
   "district": "Pabna",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/pabna/apratirodhyo-chatmohar-pabna/01-1200.webp",
   "path_thumb": "places/pabna/apratirodhyo-chatmohar-pabna/01-600.webp",
@@ -85378,8 +85774,8 @@
   "credit": "Niriho khoka",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Opotirodh_chatmohar.jpg",
   "alt_bn": "‘অপ্রতিরোধ্য চাটমোহর",
-  "width": 1200,
-  "height": 722
+  "width": "1200",
+  "height": "722"
  },
  {
   "entry_id": "p001954",
@@ -87478,7 +87874,7 @@
   "slug": "kuakata-ecopark-patuakhali",
   "district": "Patuakhali",
   "division": "Barishal",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Barishal",
   "path_large": "places/patuakhali/kuakata-ecopark-patuakhali/01-1200.webp",
   "path_thumb": "places/patuakhali/kuakata-ecopark-patuakhali/01-600.webp",
@@ -87490,8 +87886,8 @@
   "credit": "Abdul kadirbappy",
   "credit_url": "https://commons.wikimedia.org/wiki/File:1kuakata_eco_park.jpg",
   "alt_bn": "কুয়াকাটা ইকোপার্ক",
-  "width": 960,
-  "height": 701
+  "width": "960",
+  "height": "701"
  },
  {
   "entry_id": "p002133",
@@ -87500,7 +87896,7 @@
   "slug": "kuakata-ecopark-patuakhali",
   "district": "Patuakhali",
   "division": "Barishal",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Barishal",
   "path_large": "places/patuakhali/kuakata-ecopark-patuakhali/02-1200.webp",
   "path_thumb": "places/patuakhali/kuakata-ecopark-patuakhali/02-600.webp",
@@ -87512,8 +87908,8 @@
   "credit": "Abdul kadirbappy",
   "credit_url": "https://commons.wikimedia.org/wiki/File:3kuakata_eco_park.jpg",
   "alt_bn": "কুয়াকাটা ইকোপার্ক",
-  "width": 746,
-  "height": 405
+  "width": "746",
+  "height": "405"
  },
  {
   "entry_id": "p000436",
@@ -92423,12 +92819,12 @@
  },
  {
   "entry_id": "p000634",
-  "wp_id": 1158,
+  "wp_id": "1158",
   "type": "places",
   "slug": "ru-martyrs-memorial-museum",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/ru-martyrs-memorial-museum/01-1200.webp",
   "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/01-600.webp",
@@ -92440,17 +92836,17 @@
   "credit": "Imran Ahmed",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Smrity_71_-_RU_-_3.JPG",
   "alt_bn": "শহীদ স্মৃতি সংগ্রহশালা",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p000634",
-  "wp_id": 1158,
+  "wp_id": "1158",
   "type": "places",
   "slug": "ru-martyrs-memorial-museum",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/ru-martyrs-memorial-museum/02-1200.webp",
   "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/02-600.webp",
@@ -92462,17 +92858,17 @@
   "credit": "Mmrsafy",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sahid_Smriti_Songrohosala_of_University_of_Rajshahi_01.jpg",
   "alt_bn": "শহীদ স্মৃতি সংগ্রহশালা",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000634",
-  "wp_id": 1158,
+  "wp_id": "1158",
   "type": "places",
   "slug": "ru-martyrs-memorial-museum",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/ru-martyrs-memorial-museum/03-1200.webp",
   "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/03-600.webp",
@@ -92484,17 +92880,17 @@
   "credit": "Mmrsafy",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sahid_Smriti_Songrohosala_of_University_of_Rajshahi_02.jpg",
   "alt_bn": "শহীদ স্মৃতি সংগ্রহশালা",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000634",
-  "wp_id": 1158,
+  "wp_id": "1158",
   "type": "places",
   "slug": "ru-martyrs-memorial-museum",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/ru-martyrs-memorial-museum/04-1200.webp",
   "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/04-600.webp",
@@ -92506,17 +92902,17 @@
   "credit": "Mmrsafy",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Sahid_Smriti_Songrohosala_of_University_of_Rajshahi_03.jpg",
   "alt_bn": "শহীদ স্মৃতি সংগ্রহশালা",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000634",
-  "wp_id": 1158,
+  "wp_id": "1158",
   "type": "places",
   "slug": "ru-martyrs-memorial-museum",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/ru-martyrs-memorial-museum/05-1200.webp",
   "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/05-600.webp",
@@ -92528,17 +92924,17 @@
   "credit": "Masum-al-hasan",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Shaeed_smriti_songrohosala%2C_rajshahi_university.jpg",
   "alt_bn": "শহীদ স্মৃতি সংগ্রহশালা",
-  "width": 1200,
-  "height": 788
+  "width": "1200",
+  "height": "788"
  },
  {
   "entry_id": "p000634",
-  "wp_id": 1158,
+  "wp_id": "1158",
   "type": "places",
   "slug": "ru-martyrs-memorial-museum",
   "district": "Rajshahi",
   "division": "Rajshahi",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/rajshahi/ru-martyrs-memorial-museum/06-1200.webp",
   "path_thumb": "places/rajshahi/ru-martyrs-memorial-museum/06-600.webp",
@@ -92550,8 +92946,8 @@
   "credit": "Imran Ahmed",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Smrity_71_-_RU_-_1.JPG",
   "alt_bn": "শহীদ স্মৃতি সংগ্রহশালা",
-  "width": 1200,
-  "height": 800
+  "width": "1200",
+  "height": "800"
  },
  {
   "entry_id": "p001178",
@@ -93256,6 +93652,50 @@
   "alt_bn": "শিশু পার্ক",
   "width": "1200",
   "height": "675"
+ },
+ {
+  "entry_id": "p002406",
+  "wp_id": "",
+  "type": "places",
+  "slug": "shyam-sarovar-rajshahi",
+  "district": "Rajshahi",
+  "division": "Rajshahi",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "path_large": "places/rajshahi/shyam-sarovar-rajshahi/01-1200.webp",
+  "path_thumb": "places/rajshahi/shyam-sarovar-rajshahi/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/shyam-sarovar-rajshahi/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/shyam-sarovar-rajshahi/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Fishing_At_The_Shyam_Sarovar_-_Puthia_Rajbari_Complex_-_Rajshahi_2026-11-01_08983.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY 4.0",
+  "credit": "Gangulybiswarup",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Fishing_At_The_Shyam_Sarovar_-_Puthia_Rajbari_Complex_-_Rajshahi_2026-11-01_08983.jpg",
+  "alt_bn": "শ্যাম সরোবর",
+  "width": 1200,
+  "height": 800
+ },
+ {
+  "entry_id": "p002406",
+  "wp_id": "",
+  "type": "places",
+  "slug": "shyam-sarovar-rajshahi",
+  "district": "Rajshahi",
+  "division": "Rajshahi",
+  "image_no": 2,
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "path_large": "places/rajshahi/shyam-sarovar-rajshahi/02-1200.webp",
+  "path_thumb": "places/rajshahi/shyam-sarovar-rajshahi/02-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/shyam-sarovar-rajshahi/02-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/rajshahi/shyam-sarovar-rajshahi/02-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Fishing_At_The_Shyam_Sarovar_-_Puthia_Rajbari_Complex_-_Rajshahi_2026-11-01_08977.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY 4.0",
+  "credit": "Gangulybiswarup",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Fishing_At_The_Shyam_Sarovar_-_Puthia_Rajbari_Complex_-_Rajshahi_2026-11-01_08977.jpg",
+  "alt_bn": "শ্যাম সরোবর",
+  "width": 1200,
+  "height": 800
  },
  {
   "entry_id": "p001364",
@@ -94826,7 +95266,7 @@
   "slug": "maithai-jama-haphong-rangamati",
   "district": "Rangamati",
   "division": "Chattogram",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
   "path_large": "places/rangamati/maithai-jama-haphong-rangamati/01-1200.webp",
   "path_thumb": "places/rangamati/maithai-jama-haphong-rangamati/01-600.webp",
@@ -94838,8 +95278,8 @@
   "credit": "Fahimhasan",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Maithaijama_Haphong.JPG",
   "alt_bn": "",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002182",
@@ -95618,7 +96058,7 @@
   "slug": "alokbortika-rangpur",
   "district": "Rangpur",
   "division": "Rangpur",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rangpur",
   "path_large": "places/rangpur/alokbortika-rangpur/01-1200.webp",
   "path_thumb": "places/rangpur/alokbortika-rangpur/01-600.webp",
@@ -95630,8 +96070,8 @@
   "credit": "BadhonCR",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%95%E0%A6%BE%2C_%E0%A6%AC%E0%A7%87%E0%A6%97%E0%A6%AE_%E0%A6%B0%E0%A7%8B%E0%A6%95%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%2C_%E0%A6%B0%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0.jpg",
   "alt_bn": "আলোকবর্তিকা",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p001985",
@@ -99886,7 +100326,7 @@
   "slug": "muktir-sangram-sirajganj",
   "district": "Sirajganj",
   "division": "Rajshahi",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Rajshahi",
   "path_large": "places/sirajganj/muktir-sangram-sirajganj/01-1200.webp",
   "path_thumb": "places/sirajganj/muktir-sangram-sirajganj/01-600.webp",
@@ -99898,8 +100338,8 @@
   "credit": "Jadu Debnath",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0_%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE_%E0%A6%AD%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AF.jpg",
   "alt_bn": "মুক্তির সংগ্রাম",
-  "width": 801,
-  "height": 1200
+  "width": "801",
+  "height": "1200"
  },
  {
   "entry_id": "p002005",
@@ -103604,7 +104044,7 @@
   "slug": "osmany-museum-sylhet",
   "district": "Sylhet",
   "division": "Sylhet",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Sylhet",
   "path_large": "places/sylhet/osmany-museum-sylhet/01-1200.webp",
   "path_thumb": "places/sylhet/osmany-museum-sylhet/01-600.webp",
@@ -103616,8 +104056,8 @@
   "credit": "Rafi Bin Tofa",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%93%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%80_%E0%A6%9C%E0%A6%BE%E0%A6%A6%E0%A7%81%E0%A6%98%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A6%AA%E0%A6%A5.jpg",
   "alt_bn": "",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002068",
@@ -103626,7 +104066,7 @@
   "slug": "osmany-museum-sylhet",
   "district": "Sylhet",
   "division": "Sylhet",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Sylhet",
   "path_large": "places/sylhet/osmany-museum-sylhet/02-1200.webp",
   "path_thumb": "places/sylhet/osmany-museum-sylhet/02-600.webp",
@@ -103638,8 +104078,8 @@
   "credit": "David Stanley from Nanaimo, Canada",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Osmani_Museum_%2828530961001%29.jpg",
   "alt_bn": "",
-  "width": 1024,
-  "height": 768
+  "width": "1024",
+  "height": "768"
  },
  {
   "entry_id": "p000575",
@@ -103868,7 +104308,7 @@
   "slug": "st-patricks-church-sylhet",
   "district": "Sylhet",
   "division": "Sylhet",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Sylhet",
   "path_large": "places/sylhet/st-patricks-church-sylhet/01-1200.webp",
   "path_thumb": "places/sylhet/st-patricks-church-sylhet/01-600.webp",
@@ -103880,8 +104320,8 @@
   "credit": "Moheen Reeyad",
   "credit_url": "https://commons.wikimedia.org/wiki/File:St._Patrick%27s_Church%2C_Khasia_community%2C_Jaflong.jpg",
   "alt_bn": "সেন্ট প্যাট্রিক চার্চ",
-  "width": 1200,
-  "height": 798
+  "width": "1200",
+  "height": "798"
  },
  {
   "entry_id": "p001701",
@@ -105166,7 +105606,7 @@
   "slug": "anarosh-chottor-tangail",
   "district": "Tangail",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/tangail/anarosh-chottor-tangail/01-1200.webp",
   "path_thumb": "places/tangail/anarosh-chottor-tangail/01-600.webp",
@@ -105178,8 +105618,8 @@
   "credit": "Nahid Sultan This work was made by Nahid Sultan and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Nahid Sultan as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Pineapple_monument%2C_Madhupur%2C_Tangail.jpg",
   "alt_bn": "আনারস চত্বর",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p000073",
@@ -105320,7 +105760,7 @@
   "slug": "bijoy-ekattor-tangail",
   "district": "Tangail",
   "division": "Dhaka",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/tangail/bijoy-ekattor-tangail/01-1200.webp",
   "path_thumb": "places/tangail/bijoy-ekattor-tangail/01-600.webp",
@@ -105332,8 +105772,8 @@
   "credit": "Abdullah Al Miraz",
   "credit_url": "https://commons.wikimedia.org/wiki/File:BTEC_Bijoy_71_by_miraz.jpg",
   "alt_bn": "বিজয় একাত্তর",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002369",
@@ -105342,7 +105782,7 @@
   "slug": "bijoy-ekattor-tangail",
   "district": "Tangail",
   "division": "Dhaka",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/tangail/bijoy-ekattor-tangail/02-1200.webp",
   "path_thumb": "places/tangail/bijoy-ekattor-tangail/02-600.webp",
@@ -105354,8 +105794,8 @@
   "credit": "Abdullah Al Miraz",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bijoy_Ekattor%2C_BTEC.jpg",
   "alt_bn": "বিজয় একাত্তর",
-  "width": 675,
-  "height": 1200
+  "width": "675",
+  "height": "1200"
  },
  {
   "entry_id": "p002369",
@@ -105364,7 +105804,7 @@
   "slug": "bijoy-ekattor-tangail",
   "district": "Tangail",
   "division": "Dhaka",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
   "path_large": "places/tangail/bijoy-ekattor-tangail/03-1200.webp",
   "path_thumb": "places/tangail/bijoy-ekattor-tangail/03-600.webp",
@@ -105376,8 +105816,8 @@
   "credit": "Abdullah Al Miraz",
   "credit_url": "https://commons.wikimedia.org/wiki/File:BTEC_Bijoy_71.jpg",
   "alt_bn": "বিজয় একাত্তর",
-  "width": 900,
-  "height": 1200
+  "width": "900",
+  "height": "1200"
  },
  {
   "entry_id": "p001313",

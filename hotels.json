@@ -2311,6 +2311,30 @@
   "coords_source": "rafintours-schema"
  },
  {
+  "entry_id": "h004104",
+  "slug": "hotel-saintmartin-ltd-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/chattogram/hotel-saintmartin-ltd-chattogram/01-1200.webp",
+    "path_thumb": "hotels/chattogram/hotel-saintmartin-ltd-chattogram/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/hotel-saintmartin-ltd-chattogram/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel@main/hotels/chattogram/hotel-saintmartin-ltd-chattogram/01-600.webp",
+    "credit": "Moheen Reeyad",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_Saintmartin_%2801%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Hotel_Saintmartin_%2801%29.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 22.32646,
+  "longitude": 91.81237,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "h002388",
   "slug": "hotel-sea-palace-cox-s-bazar",
   "district": "Cox's Bazar",
