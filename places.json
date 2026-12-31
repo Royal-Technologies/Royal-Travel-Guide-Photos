@@ -2916,6 +2916,30 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002408",
+  "slug": "asgar-ali-chowdhury-jame-mosque-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chattogram/asgar-ali-chowdhury-jame-mosque-chattogram/01-1200.webp",
+    "path_thumb": "places/chattogram/asgar-ali-chowdhury-jame-mosque-chattogram/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/asgar-ali-chowdhury-jame-mosque-chattogram/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/asgar-ali-chowdhury-jame-mosque-chattogram/01-600.webp",
+    "credit": "Mahmudul hz",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%86%E0%A6%9C%E0%A6%97%E0%A6%B0_%E0%A6%86%E0%A6%B2%E0%A7%80_%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A6%B0%E0%A7%80_%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A7%87_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/%E0%A6%86%E0%A6%9C%E0%A6%97%E0%A6%B0_%E0%A6%86%E0%A6%B2%E0%A7%80_%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A6%B0%E0%A7%80_%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A7%87_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
+    "alt": "আজগর আলী চৌধুরী জামে মসজিদ"
+   }
+  ],
+  "latitude": 22.3261,
+  "longitude": 91.7733,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p002048",
   "slug": "asiatic-society-heritage-museum-dhaka",
   "district": "Dhaka",
@@ -3045,6 +3069,30 @@
   ],
   "latitude": 24.279535,
   "longitude": 91.118514,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p000072",
+  "slug": "atharabari-zamidar-bari-mymensingh",
+  "district": "Mymensingh",
+  "division": "Mymensingh",
+  "repo": "Royal-Travel-Guide-Photos-Mymensingh",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/mymensingh/atharabari-zamidar-bari-mymensingh/01-1200.webp",
+    "path_thumb": "places/mymensingh/atharabari-zamidar-bari-mymensingh/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/atharabari-zamidar-bari-mymensingh/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/atharabari-zamidar-bari-mymensingh/01-600.webp",
+    "credit": "SNPanikkumarnandi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%86%E0%A6%A0%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A7%80_%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A7%80.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/%E0%A6%86%E0%A6%A0%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A7%80_%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A7%80.jpg",
+    "alt": "আঠারবাড়ী জমিদার বাড়ী"
+   }
+  ],
+  "latitude": 24.631396,
+  "longitude": 90.714992,
   "coords_source": "rafintours-rtg-api"
  },
  {
@@ -19948,6 +19996,66 @@
   "coords_source": "wikidata"
  },
  {
+  "entry_id": "p000850",
+  "slug": "fatehjangpur-fort-historical-site",
+  "district": "Shariatpur",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/shariatpur/fatehjangpur-fort-historical-site/01-1200.webp",
+    "path_thumb": "places/shariatpur/fatehjangpur-fort-historical-site/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/shariatpur/fatehjangpur-fort-historical-site/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/shariatpur/fatehjangpur-fort-historical-site/01-600.webp",
+    "credit": "Radman Siddiki",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AB%E0%A6%A4%E0%A7%87%E0%A6%B9%E0%A6%9C%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/%E0%A6%AB%E0%A6%A4%E0%A7%87%E0%A6%B9%E0%A6%9C%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97_02.jpg",
+    "alt": "ফতেহজংপুর দুর্গ ঐতিহাসিক স্থান"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/shariatpur/fatehjangpur-fort-historical-site/02-1200.webp",
+    "path_thumb": "places/shariatpur/fatehjangpur-fort-historical-site/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/shariatpur/fatehjangpur-fort-historical-site/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/shariatpur/fatehjangpur-fort-historical-site/02-600.webp",
+    "credit": "Radman Siddiki",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AB%E0%A6%A4%E0%A7%87%E0%A6%B9%E0%A6%9C%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/%E0%A6%AB%E0%A6%A4%E0%A7%87%E0%A6%B9%E0%A6%9C%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97_04.jpg",
+    "alt": "ফতেহজংপুর দুর্গ ঐতিহাসিক স্থান"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/shariatpur/fatehjangpur-fort-historical-site/03-1200.webp",
+    "path_thumb": "places/shariatpur/fatehjangpur-fort-historical-site/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/shariatpur/fatehjangpur-fort-historical-site/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/shariatpur/fatehjangpur-fort-historical-site/03-600.webp",
+    "credit": "Radman Siddiki",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AB%E0%A6%A4%E0%A7%87%E0%A6%B9%E0%A6%9C%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/%E0%A6%AB%E0%A6%A4%E0%A7%87%E0%A6%B9%E0%A6%9C%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97_01.jpg",
+    "alt": "ফতেহজংপুর দুর্গ ঐতিহাসিক স্থান"
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/shariatpur/fatehjangpur-fort-historical-site/04-1200.webp",
+    "path_thumb": "places/shariatpur/fatehjangpur-fort-historical-site/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/shariatpur/fatehjangpur-fort-historical-site/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/shariatpur/fatehjangpur-fort-historical-site/04-600.webp",
+    "credit": "Radman Siddiki",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AB%E0%A6%A4%E0%A7%87%E0%A6%B9%E0%A6%9C%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/%E0%A6%AB%E0%A6%A4%E0%A7%87%E0%A6%B9%E0%A6%9C%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97_03.jpg",
+    "alt": "ফতেহজংপুর দুর্গ ঐতিহাসিক স্থান"
+   }
+  ],
+  "latitude": 23.28,
+  "longitude": 90.35,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p001754",
   "slug": "fatema-khanom-mosque",
   "district": "Bhola",
@@ -28988,6 +29096,30 @@
   "coords_source": null
  },
  {
+  "entry_id": "p001264",
+  "slug": "justice-shahabuddin-ahmed-park-gulshan-park-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/justice-shahabuddin-ahmed-park-gulshan-park-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/justice-shahabuddin-ahmed-park-gulshan-park-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/justice-shahabuddin-ahmed-park-gulshan-park-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/justice-shahabuddin-ahmed-park-gulshan-park-dhaka/01-600.webp",
+    "credit": "Lahsim Niasoh",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Justice_Shahabuddin_Ahmed_Park%2C_Gulshan-2%2C_06.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Justice_Shahabuddin_Ahmed_Park%2C_Gulshan-2%2C_06.jpg",
+    "alt": "বিচারপতি সাহাবুদ্দিন আহমদ পার্ক"
+   }
+  ],
+  "latitude": 23.79812,
+  "longitude": 90.414872,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p001782",
   "slug": "kadam-mubarak-mosque",
   "district": "Chattogram",
@@ -32828,6 +32960,42 @@
   "coords_source": null
  },
  {
+  "entry_id": "p000405",
+  "slug": "komoldoho-waterfall-sitakunda",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chattogram/komoldoho-waterfall-sitakunda/01-1200.webp",
+    "path_thumb": "places/chattogram/komoldoho-waterfall-sitakunda/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/komoldoho-waterfall-sitakunda/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/komoldoho-waterfall-sitakunda/01-600.webp",
+    "credit": "Al Riaz Uddin",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A7%80_%E0%A6%9D%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A6%A5%2C_%E0%A6%AC%E0%A6%A1%E0%A6%BC_%E0%A6%95%E0%A6%AE%E0%A6%B2%E0%A6%A6%E0%A6%B9_%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%B8%E0%A7%80_%E0%A6%9D%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A6%BE.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A7%80_%E0%A6%9D%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A6%A5%2C_%E0%A6%AC%E0%A6%A1%E0%A6%BC_%E0%A6%95%E0%A6%AE%E0%A6%B2%E0%A6%A6%E0%A6%B9_%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%B8%E0%A7%80_%E0%A6%9D%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A6%BE.jpg",
+    "alt": "কমলদহ ঝর্ণা"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/chattogram/komoldoho-waterfall-sitakunda/02-1200.webp",
+    "path_thumb": "places/chattogram/komoldoho-waterfall-sitakunda/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/komoldoho-waterfall-sitakunda/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/komoldoho-waterfall-sitakunda/02-600.webp",
+    "credit": "Al Riaz Uddin",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A7%80_%E0%A6%AA%E0%A6%A5%2C_%E0%A6%AC%E0%A6%A1%E0%A6%BC_%E0%A6%95%E0%A6%AE%E0%A6%B2%E0%A6%A6%E0%A6%B9_%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%B8%E0%A7%80_%E0%A6%9D%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A6%BE.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A7%80_%E0%A6%AA%E0%A6%A5%2C_%E0%A6%AC%E0%A6%A1%E0%A6%BC_%E0%A6%95%E0%A6%AE%E0%A6%B2%E0%A6%A6%E0%A6%B9_%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%B8%E0%A7%80_%E0%A6%9D%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A6%BE.jpg",
+    "alt": "কমলদহ ঝর্ণা"
+   }
+  ],
+  "latitude": 22.690747,
+  "longitude": 91.639955,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p002180",
   "slug": "konglak-rangamati",
   "district": "Rangamati",
@@ -34086,6 +34254,42 @@
   "latitude": 24.27902,
   "longitude": 91.11087,
   "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p002409",
+  "slug": "kutubdia-beach-coxs-bazar",
+  "district": "Cox's Bazar",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/cox-s-bazar/kutubdia-beach-coxs-bazar/01-1200.webp",
+    "path_thumb": "places/cox-s-bazar/kutubdia-beach-coxs-bazar/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/kutubdia-beach-coxs-bazar/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/kutubdia-beach-coxs-bazar/01-600.webp",
+    "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Kutubdia_05.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Kutubdia_05.jpg",
+    "alt": "কুতুবদিয়া সমুদ্র সৈকত"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/cox-s-bazar/kutubdia-beach-coxs-bazar/02-1200.webp",
+    "path_thumb": "places/cox-s-bazar/kutubdia-beach-coxs-bazar/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/kutubdia-beach-coxs-bazar/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cox-s-bazar/kutubdia-beach-coxs-bazar/02-600.webp",
+    "credit": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks!",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Kutubdia_08.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Kutubdia_08.jpg",
+    "alt": "কুতুবদিয়া সমুদ্র সৈকত"
+   }
+  ],
+  "latitude": 21.812844,
+  "longitude": 91.844913,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p000418",
@@ -37397,6 +37601,30 @@
   ],
   "latitude": 24.929321,
   "longitude": 91.867066,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p000463",
+  "slug": "mankalir-kund-dhap-bogra",
+  "district": "Bogura",
+  "division": "Rajshahi",
+  "repo": "Royal-Travel-Guide-Photos-Rajshahi",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/bogura/mankalir-kund-dhap-bogra/01-1200.webp",
+    "path_thumb": "places/bogura/mankalir-kund-dhap-bogra/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/bogura/mankalir-kund-dhap-bogra/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi@main/places/bogura/mankalir-kund-dhap-bogra/01-600.webp",
+    "credit": "Najmul Huda",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%97%E0%A6%A1%E0%A6%BC%E0%A7%87_%E0%A6%89%E0%A6%81%E0%A6%9A%E0%A7%81_%E0%A6%9F%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A6%B0_%E0%A6%93%E0%A6%AA%E0%A6%B0_%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4_%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%B0%E0%A6%95%E0%A7%81%E0%A6%A3%E0%A7%8D%E0%A6%A1_%E0%A6%A7%E0%A6%BE%E0%A6%AA.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%97%E0%A6%A1%E0%A6%BC%E0%A7%87_%E0%A6%89%E0%A6%81%E0%A6%9A%E0%A7%81_%E0%A6%9F%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A6%B0_%E0%A6%93%E0%A6%AA%E0%A6%B0_%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4_%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%B0%E0%A6%95%E0%A7%81%E0%A6%A3%E0%A7%8D%E0%A6%A1_%E0%A6%A7%E0%A6%BE%E0%A6%AA.jpg",
+    "alt": "মানকালীর কুণ্ড"
+   }
+  ],
+  "latitude": 24.952862,
+  "longitude": 89.346343,
   "coords_source": "rafintours-rtg-api"
  },
  {
@@ -46529,6 +46757,54 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p000569",
+  "slug": "pakulla-jame-masjid-tangail",
+  "district": "Tangail",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/tangail/pakulla-jame-masjid-tangail/01-1200.webp",
+    "path_thumb": "places/tangail/pakulla-jame-masjid-tangail/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/pakulla-jame-masjid-tangail/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/pakulla-jame-masjid-tangail/01-600.webp",
+    "credit": "Anik Sarker",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Back_Side_Of_Pakulla_Jame_Mosque.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Back_Side_Of_Pakulla_Jame_Mosque.jpg",
+    "alt": "পাকুল্লা মসজিদ"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/tangail/pakulla-jame-masjid-tangail/02-1200.webp",
+    "path_thumb": "places/tangail/pakulla-jame-masjid-tangail/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/pakulla-jame-masjid-tangail/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/pakulla-jame-masjid-tangail/02-600.webp",
+    "credit": "Anik Sarker",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Side_View_Of_Pakulla_Jame_Mosque_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Side_View_Of_Pakulla_Jame_Mosque_1.jpg",
+    "alt": "পাকুল্লা মসজিদ"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/tangail/pakulla-jame-masjid-tangail/03-1200.webp",
+    "path_thumb": "places/tangail/pakulla-jame-masjid-tangail/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/pakulla-jame-masjid-tangail/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/pakulla-jame-masjid-tangail/03-600.webp",
+    "credit": "Anik Sarker",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Side_View_Of_Pakulla_Jame_Mosque.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Side_View_Of_Pakulla_Jame_Mosque.jpg",
+    "alt": "পাকুল্লা মসজিদ"
+   }
+  ],
+  "latitude": 24.140214,
+  "longitude": 90.018114,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p000024",
   "slug": "pakulla-zamindar-bari-2kgbx",
   "district": "Tangail",
@@ -53214,6 +53490,30 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null
+ },
+ {
+  "entry_id": "p001722",
+  "slug": "sangu-matamuhuri-reserve-forest-bandarban",
+  "district": "Bandarban",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/bandarban/sangu-matamuhuri-reserve-forest-bandarban/01-1200.webp",
+    "path_thumb": "places/bandarban/sangu-matamuhuri-reserve-forest-bandarban/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/sangu-matamuhuri-reserve-forest-bandarban/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/sangu-matamuhuri-reserve-forest-bandarban/01-600.webp",
+    "credit": "Nisad.nhn",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Red-headed_Trogon%2C_Sangu-Matamuhuri_Reserve_Forest%2C_Bangladesh_0A5A8156.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Red-headed_Trogon%2C_Sangu-Matamuhuri_Reserve_Forest%2C_Bangladesh_0A5A8156.jpg",
+    "alt": "সাঙ্গু মাতামুহুরী সংরক্ষিত বনাঞ্চল"
+   }
+  ],
+  "latitude": 21.435054,
+  "longitude": 92.547118,
+  "coords_source": "rafintours-rtg-api"
  },
  {
   "entry_id": "p001617",

@@ -1,7 +1,7 @@
 {
- "last_updated": "2026-12-30",
- "total_photos": 4894,
- "total_entries_covered": 1302,
+ "last_updated": "2026-12-31",
+ "total_photos": 4910,
+ "total_entries_covered": 1311,
  "unique_entries_after_dedupe": 4374,
  "unique_entries_covered_after_dedupe": 817,
  "duplicate_groups_merged": 30,
@@ -132,11 +132,11 @@
    ]
   }
  ],
- "total_entries_in_library_index": 4819,
+ "total_entries_in_library_index": 4824,
  "places": {
-  "entries_with_photos": 1147,
-  "photos": 4468,
-  "total_place_entries": 2405
+  "entries_with_photos": 1156,
+  "photos": 4484,
+  "total_place_entries": 2410
  },
  "hotels": {
   "entries_with_photos": 155,
@@ -144,11 +144,11 @@
   "total_hotel_entries": 2414
  },
  "entries_by_photo_count": {
-  "0": 3523,
-  "1": 357,
-  "2": 154,
-  "3": 98,
-  "4": 67,
+  "0": 3519,
+  "1": 362,
+  "2": 156,
+  "3": 99,
+  "4": 68,
   "5": 79,
   "6": 541
  },
@@ -162,28 +162,28 @@
    "entries": 37
   },
   "Royal-Travel-Guide-Photos-Chattogram-Place": {
-   "photos": 1105,
-   "entries": 291
+   "photos": 1111,
+   "entries": 295
   },
   "Royal-Travel-Guide-Photos-Dhaka-Hotel": {
    "photos": 132,
    "entries": 43
   },
   "Royal-Travel-Guide-Photos-Dhaka-Place": {
-   "photos": 1288,
-   "entries": 328
+   "photos": 1296,
+   "entries": 331
   },
   "Royal-Travel-Guide-Photos-Khulna": {
    "photos": 511,
    "entries": 138
   },
   "Royal-Travel-Guide-Photos-Mymensingh": {
-   "photos": 191,
-   "entries": 54
+   "photos": 192,
+   "entries": 55
   },
   "Royal-Travel-Guide-Photos-Rajshahi": {
-   "photos": 657,
-   "entries": 161
+   "photos": 658,
+   "entries": 162
   },
   "Royal-Travel-Guide-Photos-Rangpur": {
    "photos": 344,
@@ -194,10 +194,10 @@
    "entries": 91
   }
  },
- "unique_source_photos": 4887,
- "wikimedia_commons_photos": 4894,
- "photos_with_license": 4894,
- "photos_with_author_credit": 4887,
+ "unique_source_photos": 4903,
+ "wikimedia_commons_photos": 4910,
+ "photos_with_license": 4910,
+ "photos_with_author_credit": 4903,
  "duplicates_merged": [
   {
    "canonical": "dusai-resort-spa-moulvibazar",

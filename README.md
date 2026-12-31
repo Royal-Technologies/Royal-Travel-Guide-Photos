@@ -8,26 +8,26 @@ or service that needs place and hotel photos with stable URLs.
 
 ## Library summary
 
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 
-- **Total photos:** 4894
-- **Entries with photos:** 1302 of 4819
-- **Places:** 1147 entries, 4468 photos
+- **Total photos:** 4910
+- **Entries with photos:** 1311 of 4824
+- **Places:** 1156 entries, 4484 photos
 - **Hotels:** 155 entries, 426 photos
-- **Photos per entry:** 0 photos: 3523 entries, 1 photos: 357 entries, 2 photos: 154 entries, 3 photos: 98 entries, 4 photos: 67 entries, 5 photos: 79 entries, 6 photos: 541 entries
-- **Unique source photos:** 4887
-- **Wikimedia Commons photos:** 4894 (author credit recorded for 4887 photos)
+- **Photos per entry:** 0 photos: 3519 entries, 1 photos: 362 entries, 2 photos: 156 entries, 3 photos: 99 entries, 4 photos: 68 entries, 5 photos: 79 entries, 6 photos: 541 entries
+- **Unique source photos:** 4903
+- **Wikimedia Commons photos:** 4910 (author credit recorded for 4903 photos)
 
 | Repository | Entries | Photos |
 |---|---:|---:|
 | [Royal-Travel-Guide-Photos-Barishal](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Barishal) | 68 | 228 |
 | [Royal-Travel-Guide-Photos-Chattogram-Hotel](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Hotel) | 37 | 102 |
-| [Royal-Travel-Guide-Photos-Chattogram-Place](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place) | 291 | 1105 |
+| [Royal-Travel-Guide-Photos-Chattogram-Place](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place) | 295 | 1111 |
 | [Royal-Travel-Guide-Photos-Dhaka-Hotel](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel) | 43 | 132 |
-| [Royal-Travel-Guide-Photos-Dhaka-Place](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place) | 328 | 1288 |
+| [Royal-Travel-Guide-Photos-Dhaka-Place](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place) | 331 | 1296 |
 | [Royal-Travel-Guide-Photos-Khulna](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna) | 138 | 511 |
-| [Royal-Travel-Guide-Photos-Mymensingh](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh) | 54 | 191 |
-| [Royal-Travel-Guide-Photos-Rajshahi](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi) | 161 | 657 |
+| [Royal-Travel-Guide-Photos-Mymensingh](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh) | 55 | 192 |
+| [Royal-Travel-Guide-Photos-Rajshahi](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Rajshahi) | 162 | 658 |
 | [Royal-Travel-Guide-Photos-Rangpur](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur) | 91 | 344 |
 | [Royal-Travel-Guide-Photos-Sylhet](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet) | 91 | 336 |
 
