@@ -5983,6 +5983,30 @@
   "coords_source": "rafintours-schema"
  },
  {
+  "entry_id": "h002552",
+  "slug": "shakuni-lake-resort-madaripur",
+  "district": "Madaripur",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Hotel",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "hotels/madaripur/shakuni-lake-resort-madaripur/01-1200.webp",
+    "path_thumb": "hotels/madaripur/shakuni-lake-resort-madaripur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/madaripur/shakuni-lake-resort-madaripur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Hotel@main/hotels/madaripur/shakuni-lake-resort-madaripur/01-600.webp",
+    "credit": "Tarif001",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B6%E0%A6%95%E0%A7%81%E0%A6%A8%E0%A7%80_%E0%A6%B2%E0%A7%87%E0%A6%95%2C_%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%2C%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/%E0%A6%B6%E0%A6%95%E0%A7%81%E0%A6%A8%E0%A7%80_%E0%A6%B2%E0%A7%87%E0%A6%95%2C_%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%2C%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE.jpg",
+    "alt": "শকুনী লেক রিসোর্ট মাদারীপুর"
+   }
+  ],
+  "latitude": 23.168,
+  "longitude": 90.201,
+  "coords_source": "rafintours-schema"
+ },
+ {
   "entry_id": "h002454",
   "slug": "shat-gombuj-parjatan-rest-house-bagerhat",
   "district": "Bagerhat",

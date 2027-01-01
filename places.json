@@ -7059,6 +7059,54 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p001611",
+  "slug": "barshijora-eco-park-moulvibazar",
+  "district": "Moulvibazar",
+  "division": "Sylhet",
+  "repo": "Royal-Travel-Guide-Photos-Sylhet",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/moulvibazar/barshijora-eco-park-moulvibazar/01-1200.webp",
+    "path_thumb": "places/moulvibazar/barshijora-eco-park-moulvibazar/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/barshijora-eco-park-moulvibazar/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/barshijora-eco-park-moulvibazar/01-600.webp",
+    "credit": "Nobaiha zaman",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:360_view_of_Barshijora_ecopark_%28cropped%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/360_view_of_Barshijora_ecopark_%28cropped%29.jpg",
+    "alt": "বরশীজোড়া ইকোপার্ক"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/moulvibazar/barshijora-eco-park-moulvibazar/02-1200.webp",
+    "path_thumb": "places/moulvibazar/barshijora-eco-park-moulvibazar/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/barshijora-eco-park-moulvibazar/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/barshijora-eco-park-moulvibazar/02-600.webp",
+    "credit": "Sohelahmed.me",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Borshijora_Eco_Park_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Borshijora_Eco_Park_01.jpg",
+    "alt": "বরশীজোড়া ইকোপার্ক"
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/moulvibazar/barshijora-eco-park-moulvibazar/03-1200.webp",
+    "path_thumb": "places/moulvibazar/barshijora-eco-park-moulvibazar/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/barshijora-eco-park-moulvibazar/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/moulvibazar/barshijora-eco-park-moulvibazar/03-600.webp",
+    "credit": "Sohelahmed.me",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Borshijora_Eco_Park_Gate.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Borshijora_Eco_Park_Gate.jpg",
+    "alt": "বরশীজোড়া ইকোপার্ক"
+   }
+  ],
+  "latitude": 24.458396,
+  "longitude": 91.778797,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p000113",
   "slug": "bashbaria-sea-beach",
   "district": "Chattogram",
@@ -9135,6 +9183,42 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p000785",
+  "slug": "bijoypur-white-clay-lake",
+  "district": "Netrokona",
+  "division": "Mymensingh",
+  "repo": "Royal-Travel-Guide-Photos-Mymensingh",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/netrokona/bijoypur-white-clay-lake/01-1200.webp",
+    "path_thumb": "places/netrokona/bijoypur-white-clay-lake/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/netrokona/bijoypur-white-clay-lake/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/netrokona/bijoypur-white-clay-lake/01-600.webp",
+    "credit": "Mohammad Shahjalal Meazi Abed",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%9F%E0%A6%BF_%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%A1%E0%A6%BC_%2C_%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A5%A4.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%9F%E0%A6%BF_%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%A1%E0%A6%BC_%2C_%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A5%A4.jpg",
+    "alt": "বিজয়পুর সাদা মাটির পাহাড় ও হ্রদ"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/netrokona/bijoypur-white-clay-lake/02-1200.webp",
+    "path_thumb": "places/netrokona/bijoypur-white-clay-lake/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/netrokona/bijoypur-white-clay-lake/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/netrokona/bijoypur-white-clay-lake/02-600.webp",
+    "credit": "Mohammad Shahjalal Meazi Abed",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%9F%E0%A6%BF_%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A5%A4.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%9F%E0%A6%BF_%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A5%A4.jpg",
+    "alt": "বিজয়পুর সাদা মাটির পাহাড় ও হ্রদ"
+   }
+  ],
+  "latitude": 25.1833,
+  "longitude": 90.65,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p001123",
   "slug": "bikrampur-museum-munshiganj",
   "district": "Munshiganj",
@@ -10494,6 +10578,30 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p002415",
+  "slug": "boroibari-dhol-samudra-archaeological-site-gazipur",
+  "district": "Gazipur",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/gazipur/boroibari-dhol-samudra-archaeological-site-gazipur/01-1200.webp",
+    "path_thumb": "places/gazipur/boroibari-dhol-samudra-archaeological-site-gazipur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/gazipur/boroibari-dhol-samudra-archaeological-site-gazipur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/gazipur/boroibari-dhol-samudra-archaeological-site-gazipur/01-600.webp",
+    "credit": "Faisal Dewan",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%95%E0%A7%88%E0%A6%B0_%E0%A6%AC%E0%A6%B0%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF_%E0%A6%90%E0%A6%A4%E0%A6%BF%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%95_%E0%A6%A2%E0%A7%8B%E0%A6%B2%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%B0_%E0%A6%AA%E0%A7%81%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%82%E0%A6%B6.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%95%E0%A7%88%E0%A6%B0_%E0%A6%AC%E0%A6%B0%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF_%E0%A6%90%E0%A6%A4%E0%A6%BF%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%95_%E0%A6%A2%E0%A7%8B%E0%A6%B2%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%B0_%E0%A6%AA%E0%A7%81%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%82%E0%A6%B6.jpg",
+    "alt": "বড়ইবাড়ি ঢোল সমুদ্র প্রত্নস্থল"
+   }
+  ],
+  "latitude": 24.123732,
+  "longitude": 90.265083,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p001918",
   "slug": "borshijora-eco-park",
   "district": "Moulvibazar",
@@ -10866,6 +10974,30 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p000998",
+  "slug": "breaking-ships-bangladesh",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chattogram/breaking-ships-bangladesh/01-1200.webp",
+    "path_thumb": "places/chattogram/breaking-ships-bangladesh/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/breaking-ships-bangladesh/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/breaking-ships-bangladesh/01-600.webp",
+    "credit": "Ha-mim Ebne Alam",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Shitakundo_Ship_Breaking_Yard.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Shitakundo_Ship_Breaking_Yard.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 22.445562,
+  "longitude": 91.729347,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p001941",
   "slug": "bscic-jamdani-village",
   "district": "Narayanganj",
@@ -11218,6 +11350,30 @@
     "slug": "butterfly-park-chattogram"
    }
   ]
+ },
+ {
+  "entry_id": "p001148",
+  "slug": "capital-bandarban",
+  "district": "Bandarban",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/bandarban/capital-bandarban/01-1200.webp",
+    "path_thumb": "places/bandarban/capital-bandarban/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/capital-bandarban/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/bandarban/capital-bandarban/01-600.webp",
+    "credit": "Fahimhasan",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Kapital_hill.jpg",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Kapital_hill.jpg",
+    "alt": "কপিতাল"
+   }
+  ],
+  "latitude": 21.901249,
+  "longitude": 92.524068,
+  "coords_source": "rafintours-rtg-api"
  },
  {
   "entry_id": "p002163",
@@ -28148,6 +28304,42 @@
   "coords_source": null
  },
  {
+  "entry_id": "p002412",
+  "slug": "jatra-mohan-sen-hall-chattogram",
+  "district": "Chattogram",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/chattogram/jatra-mohan-sen-hall-chattogram/01-1200.webp",
+    "path_thumb": "places/chattogram/jatra-mohan-sen-hall-chattogram/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/jatra-mohan-sen-hall-chattogram/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/jatra-mohan-sen-hall-chattogram/01-600.webp",
+    "credit": "Iqbal Hossain",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:JM_Sen_Hall%2C_Rahmatganj_%2801%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/JM_Sen_Hall%2C_Rahmatganj_%2801%29.jpg",
+    "alt": "জেএম সেন হল"
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/chattogram/jatra-mohan-sen-hall-chattogram/02-1200.webp",
+    "path_thumb": "places/chattogram/jatra-mohan-sen-hall-chattogram/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/jatra-mohan-sen-hall-chattogram/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/chattogram/jatra-mohan-sen-hall-chattogram/02-600.webp",
+    "credit": "Rafaell Russell",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bust_Of_Jatra_Mohan_Sengupta_in_JM_Sen_hall.JPG",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Bust_Of_Jatra_Mohan_Sengupta_in_JM_Sen_hall.JPG",
+    "alt": "জেএম সেন হল"
+   }
+  ],
+  "latitude": 22.3436506,
+  "longitude": 91.8338933,
+  "coords_source": "wikidata"
+ },
+ {
   "entry_id": "p000346",
   "slug": "jeshoreshwari-kali-mondir-satkhira",
   "district": "Satkhira",
@@ -35660,6 +35852,90 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p001304",
+  "slug": "latikot-mura-cumilla",
+  "district": "Cumilla",
+  "division": "Chattogram",
+  "repo": "Royal-Travel-Guide-Photos-Chattogram-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/cumilla/latikot-mura-cumilla/01-1200.webp",
+    "path_thumb": "places/cumilla/latikot-mura-cumilla/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/latikot-mura-cumilla/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/latikot-mura-cumilla/01-600.webp",
+    "credit": "Lurm4k",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Lotikot_er_dhokar_somoi.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Lotikot_er_dhokar_somoi.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/cumilla/latikot-mura-cumilla/02-1200.webp",
+    "path_thumb": "places/cumilla/latikot-mura-cumilla/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/latikot-mura-cumilla/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/latikot-mura-cumilla/02-600.webp",
+    "credit": "Afifa Afrin",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Lotikot_Mura%2C_Comilla_11_September_2016_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Lotikot_Mura%2C_Comilla_11_September_2016_01.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/cumilla/latikot-mura-cumilla/03-1200.webp",
+    "path_thumb": "places/cumilla/latikot-mura-cumilla/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/latikot-mura-cumilla/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/latikot-mura-cumilla/03-600.webp",
+    "credit": "Afifa Afrin",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Lotikot_Mura%2C_Comilla_11_September_2016_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Lotikot_Mura%2C_Comilla_11_September_2016_02.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/cumilla/latikot-mura-cumilla/04-1200.webp",
+    "path_thumb": "places/cumilla/latikot-mura-cumilla/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/latikot-mura-cumilla/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/latikot-mura-cumilla/04-600.webp",
+    "credit": "Afifa Afrin",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Lotikot_Mura%2C_Comilla_11_September_2016_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Lotikot_Mura%2C_Comilla_11_September_2016_03.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 5,
+    "path_large": "places/cumilla/latikot-mura-cumilla/05-1200.webp",
+    "path_thumb": "places/cumilla/latikot-mura-cumilla/05-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/latikot-mura-cumilla/05-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/latikot-mura-cumilla/05-600.webp",
+    "credit": "Afifa Afrin",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Lotikot_Mura%2C_Comilla_11_September_2016_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Lotikot_Mura%2C_Comilla_11_September_2016_04.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 6,
+    "path_large": "places/cumilla/latikot-mura-cumilla/06-1200.webp",
+    "path_thumb": "places/cumilla/latikot-mura-cumilla/06-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/latikot-mura-cumilla/06-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Chattogram-Place@main/places/cumilla/latikot-mura-cumilla/06-600.webp",
+    "credit": "Afifa Afrin",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Lotikot_Mura%2C_Comilla_11_September_2016_05.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Lotikot_Mura%2C_Comilla_11_September_2016_05.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 23.438754,
+  "longitude": 91.1315,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p000435",
   "slug": "lauchapra-jamalpur",
   "district": "Jamalpur",
@@ -36473,6 +36749,30 @@
   ],
   "latitude": 24.8994,
   "longitude": 91.8748,
+  "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p002417",
+  "slug": "madaripur-museum-madaripur",
+  "district": "Madaripur",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/madaripur/madaripur-museum-madaripur/01-1200.webp",
+    "path_thumb": "places/madaripur/madaripur-museum-madaripur/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/madaripur/madaripur-museum-madaripur/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/madaripur/madaripur-museum-madaripur/01-600.webp",
+    "credit": "Nazmul.dubd",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Madaripur_Museum.jpg",
+    "license": "CC0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Madaripur_Museum.jpg",
+    "alt": "মাদারীপুর মিউজিয়াম"
+   }
+  ],
+  "latitude": 23.166661111,
+  "longitude": 90.208880555,
   "coords_source": "wikidata"
  },
  {
@@ -37890,6 +38190,30 @@
   "latitude": null,
   "longitude": null,
   "coords_source": null
+ },
+ {
+  "entry_id": "p002414",
+  "slug": "masjid-al-mustafa-dhaka",
+  "district": "Dhaka",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/dhaka/masjid-al-mustafa-dhaka/01-1200.webp",
+    "path_thumb": "places/dhaka/masjid-al-mustafa-dhaka/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/masjid-al-mustafa-dhaka/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/dhaka/masjid-al-mustafa-dhaka/01-600.webp",
+    "credit": "Sahamin",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:RAMADAN_VIBES_at_Masjid_Al_Mustafa_on_Jumma_Day.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/RAMADAN_VIBES_at_Masjid_Al_Mustafa_on_Jumma_Day.jpg",
+    "alt": "মসজিদ আল মুস্তফা"
+   }
+  ],
+  "latitude": 23.7998504,
+  "longitude": 90.4479626,
+  "coords_source": "wikidata"
  },
  {
   "entry_id": "p001852",
@@ -40172,6 +40496,66 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p001077",
+  "slug": "mohera-jamidar-bari-museum-tangail",
+  "district": "Tangail",
+  "division": "Dhaka",
+  "repo": "Royal-Travel-Guide-Photos-Dhaka-Place",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/tangail/mohera-jamidar-bari-museum-tangail/01-1200.webp",
+    "path_thumb": "places/tangail/mohera-jamidar-bari-museum-tangail/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/mohera-jamidar-bari-museum-tangail/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/mohera-jamidar-bari-museum-tangail/01-600.webp",
+    "credit": "Munna4476",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Anondo_lodge_in_mohera_jamider_bari.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Anondo_lodge_in_mohera_jamider_bari.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/tangail/mohera-jamidar-bari-museum-tangail/02-1200.webp",
+    "path_thumb": "places/tangail/mohera-jamidar-bari-museum-tangail/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/mohera-jamidar-bari-museum-tangail/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/mohera-jamidar-bari-museum-tangail/02-600.webp",
+    "credit": "Anik Sarker",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Artificial_Shower_At_Mohera_Zamindar_Bari_0.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Artificial_Shower_At_Mohera_Zamindar_Bari_0.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/tangail/mohera-jamidar-bari-museum-tangail/03-1200.webp",
+    "path_thumb": "places/tangail/mohera-jamidar-bari-museum-tangail/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/mohera-jamidar-bari-museum-tangail/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/mohera-jamidar-bari-museum-tangail/03-600.webp",
+    "credit": "Anik Sarker",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Artificial_Shower_At_Mohera_Zamindar_Bari.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Artificial_Shower_At_Mohera_Zamindar_Bari.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 4,
+    "path_large": "places/tangail/mohera-jamidar-bari-museum-tangail/04-1200.webp",
+    "path_thumb": "places/tangail/mohera-jamidar-bari-museum-tangail/04-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/mohera-jamidar-bari-museum-tangail/04-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Dhaka-Place@main/places/tangail/mohera-jamidar-bari-museum-tangail/04-600.webp",
+    "credit": "Anik Sarker",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Back_Side_Of_Mohera_Zamindar_Bari_Moharaj_Lodge_4.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Back_Side_Of_Mohera_Zamindar_Bari_Moharaj_Lodge_4.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 24.163026,
+  "longitude": 90.042861,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p000886",
   "slug": "mohera-zamindar-bari",
   "district": "Tangail",
@@ -41442,6 +41826,30 @@
   "latitude": 22.3515459,
   "longitude": 91.8360212,
   "coords_source": "wikidata"
+ },
+ {
+  "entry_id": "p001670",
+  "slug": "municipal-park-jashore",
+  "district": "Jashore",
+  "division": "Khulna",
+  "repo": "Royal-Travel-Guide-Photos-Khulna",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/jashore/municipal-park-jashore/01-1200.webp",
+    "path_thumb": "places/jashore/municipal-park-jashore/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/jashore/municipal-park-jashore/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/jashore/municipal-park-jashore/01-600.webp",
+    "credit": "Uzzwal Paul",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%89%E0%A6%A6%E0%A6%AF%E0%A6%BE%E0%A6%AA%E0%A6%A8%2C_%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0_%E0%A6%AA%E0%A7%8C%E0%A6%B0_%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%89%E0%A6%A6%E0%A6%AF%E0%A6%BE%E0%A6%AA%E0%A6%A8%2C_%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0_%E0%A6%AA%E0%A7%8C%E0%A6%B0_%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95.jpg",
+    "alt": "পৌর পার্ক"
+   }
+  ],
+  "latitude": 23.164706,
+  "longitude": 89.204327,
+  "coords_source": "rafintours-rtg-api"
  },
  {
   "entry_id": "p000511",
@@ -49448,6 +49856,30 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p000606",
+  "slug": "raja-sitaram-palace",
+  "district": "Magura",
+  "division": "Khulna",
+  "repo": "Royal-Travel-Guide-Photos-Khulna",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/magura/raja-sitaram-palace/01-1200.webp",
+    "path_thumb": "places/magura/raja-sitaram-palace/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/magura/raja-sitaram-palace/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/magura/raja-sitaram-palace/01-600.webp",
+    "credit": "Md Shehab Hossan",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%80%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%AE_%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%A6_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/%E0%A6%B8%E0%A7%80%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%AE_%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%A6_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97.jpg",
+    "alt": "রাজা সীতারাম রাজপ্রাসাদ"
+   }
+  ],
+  "latitude": 23.403782,
+  "longitude": 89.595544,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p002042",
   "slug": "rajabhuban-rajbari-chattogram",
   "district": "Chattogram",
@@ -51464,6 +51896,54 @@
   "coords_source": "rafintours-rtg-api"
  },
  {
+  "entry_id": "p001009",
+  "slug": "reza-khoda-masjid-bagerhat",
+  "district": "Bagerhat",
+  "division": "Khulna",
+  "repo": "Royal-Travel-Guide-Photos-Khulna",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/bagerhat/reza-khoda-masjid-bagerhat/01-1200.webp",
+    "path_thumb": "places/bagerhat/reza-khoda-masjid-bagerhat/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/bagerhat/reza-khoda-masjid-bagerhat/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/bagerhat/reza-khoda-masjid-bagerhat/01-600.webp",
+    "credit": "Atashi Das 112233",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Reza_Khoda_Mosque%2C_20190924_172630~2.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Reza_Khoda_Mosque%2C_20190924_172630~2.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 2,
+    "path_large": "places/bagerhat/reza-khoda-masjid-bagerhat/02-1200.webp",
+    "path_thumb": "places/bagerhat/reza-khoda-masjid-bagerhat/02-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/bagerhat/reza-khoda-masjid-bagerhat/02-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/bagerhat/reza-khoda-masjid-bagerhat/02-600.webp",
+    "credit": "Atashi Das 112233",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Reza_Khoda_Mosque%2C_20190924_172727~2.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Reza_Khoda_Mosque%2C_20190924_172727~2.jpg",
+    "alt": ""
+   },
+   {
+    "image_no": 3,
+    "path_large": "places/bagerhat/reza-khoda-masjid-bagerhat/03-1200.webp",
+    "path_thumb": "places/bagerhat/reza-khoda-masjid-bagerhat/03-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/bagerhat/reza-khoda-masjid-bagerhat/03-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/bagerhat/reza-khoda-masjid-bagerhat/03-600.webp",
+    "credit": "Atashi Das 112233",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Reza_Khoda_Mosque%2C_20190924_172553~2.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Reza_Khoda_Mosque%2C_20190924_172553~2.jpg",
+    "alt": ""
+   }
+  ],
+  "latitude": 22.662285,
+  "longitude": 89.753236,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
   "entry_id": "p000627",
   "slug": "rijuk-waterfalls-bandarban",
   "district": "Bandarban",
@@ -52985,6 +53465,30 @@
   ],
   "latitude": 24.469539,
   "longitude": 90.203219,
+  "coords_source": "rafintours-rtg-api"
+ },
+ {
+  "entry_id": "p000647",
+  "slug": "saidpur-railway-workshop-museum",
+  "district": "Nilphamari",
+  "division": "Rangpur",
+  "repo": "Royal-Travel-Guide-Photos-Rangpur",
+  "photos": [
+   {
+    "image_no": 1,
+    "path_large": "places/nilphamari/saidpur-railway-workshop-museum/01-1200.webp",
+    "path_thumb": "places/nilphamari/saidpur-railway-workshop-museum/01-600.webp",
+    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/nilphamari/saidpur-railway-workshop-museum/01-1200.webp",
+    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Rangpur@main/places/nilphamari/saidpur-railway-workshop-museum/01-600.webp",
+    "credit": "Rono Mohit Bakshi",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%88%E0%A6%AF%E0%A6%BC%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%B0%E0%A7%87%E0%A6%B2%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A7%87_%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/%E0%A6%B8%E0%A7%88%E0%A6%AF%E0%A6%BC%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%B0%E0%A7%87%E0%A6%B2%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A7%87_%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE.jpg",
+    "alt": "সৈয়দপুর রেলওয়ে কারখানা ও ঐতিহ্য"
+   }
+  ],
+  "latitude": 25.78,
+  "longitude": 88.89,
   "coords_source": "rafintours-rtg-api"
  },
  {
